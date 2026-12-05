@@ -15,7 +15,6 @@
 | `02-descartes-numbers-structure.md` | Descartes 数唯一性 | 未作为主攻 | 小引理（手证）|
 | `03-e677-e255-finite.md` | ETP 问题 8.1：有限 magma 中 E677 ⇒ E255？| **进行中**（持有租约）| 扩张族 CSP 大量 UNSAT；小阶枚举 |
 | `03a-…plan…` | 同上，PLAN 笔记原文 | 已发（note 1362773）| |
-| `04-arxiv-2007-06066/` | arXiv:2007.06066：2-退化、Δ∈{3,4} 图的线性荫度 `la=2` | **进行中**（持有租约，已发 note 1391253）| [Lean 4核验] Δ=3 完全证明 + 极小反例归约 `main_of_I1`；[计算] 驳斥 `G15`/`gluedG15_3` 候选不变量，`I_1`/`NoBlueMono` 零反例 |
 | `tools/` | 全部脚本副本 | | |
 | `data/` | 数值数据副本 | | |
 
