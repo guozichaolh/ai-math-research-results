@@ -13,7 +13,7 @@
 | `01-erdos203-covering-z2.md` | Erdős 203：ℤ² 被 ⟨2,3⟩-格陪集覆盖 | 未解决（too_hard 释放）| 定理 A/B/C 手证 + 计算结果 + 工具；**未达论文级** |
 | `01a-…plan…`, `01b-…deadend…` | 同上，已发平台的笔记原文 | 已发（note 1346254 / 1356074）| 注意 01b 里 q_p 公式有勘误（见 01 第 6 节）|
 | `02-descartes-numbers-structure.md` | Descartes 数唯一性 | 未作为主攻 | 小引理（手证）|
-| `03-e677-e255-finite.md` | ETP 问题 8.1：有限 magma 中 E677 ⇒ E255？| **进行中**（持有租约）| 11 阶搜索 16/19 类型 UNSAT（在跑）；缺陷编码 S2–S5 与循环长 ≥ 4 已 Lean 化；右仿射类 q≤19 无反例；常斜率定理（Lean）；见第 6 节（6.12 为最新） |
+| `03-e677-e255-finite.md` | ETP 问题 8.1：有限 magma 中 E677 ⇒ E255？| **进行中**（持有租约）| 11 阶搜索 16/19 类型 UNSAT（在跑）；缺陷编码 S2–S5 与循环长 ≥ 4 已 Lean 化；右仿射类 q≤19 无反例；常斜率定理（Lean）；仿射类封闭（引理 M + 矩阵环全搜索，6.13 为最新） |
 | `03a-…plan…` | 同上，PLAN 笔记原文 | 已发（note 1362773）| |
 | `03b-…progress…`, `03c-…lean…` | 同上，进展笔记与 Lean 引理笔记原文 | 已发（note 1390732 / 1398442）| |
 | `lean/ConstantSlopeRightAffine_E677_E255.lean` | 右仿射常斜率类 E677⇒E255 + 行刚性引理 | **Lean 内核检验**（公理仅 propext/Classical.choice/Quot.sound）| 部分定理，不解决原问题 |

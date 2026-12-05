@@ -20,6 +20,7 @@ cells = [tuple(int(z) for z in c.split(",")) for c in sys.argv[4].split(";")]
 workers, windex = int(sys.argv[5]), int(sys.argv[6])
 limit = int(sys.argv[7]) if len(sys.argv) > 7 else 600
 seed = int(sys.argv[8]) if len(sys.argv) > 8 else 1
+SOLVER = sys.argv[9] if len(sys.argv) > 9 else "cadical195"
 assert sum(part) == n - k and part == sorted(part, reverse=True)
 TAG = "o%d_k%d_%s_%s" % (n, k, "-".join(map(str, part)) if part else "full", "-".join("%d.%d" % c for c in cells))
 RESDIR = "E:/oma/jobs/cubes"; os.makedirs(RESDIR, exist_ok=True)
@@ -154,11 +155,37 @@ for cv in mine:
 print("CUBE %s cells=%s: %d cubes, worker %d/%d has %d, done %d, todo %d (vars %d clauses %d; %d cell-preserving symmetries)" % (
     TAG, cells, len(cubes), windex, workers, len(mine), len(mine) - len(todo), len(todo), c[0], len(cls), len(vg)), flush=True)
 
+# --- coordination: skip cubes that another worker of the same type has already solved -----------------------
+# (lets extra workers be added to a long type at any time; the other workers' result files are re-read every 20 s)
+def solved_elsewhere():
+    res = {}
+    for fn in os.listdir(RESDIR):
+        if fn.startswith(TAG + "_w") and fn.endswith(".txt") and fn != os.path.basename(RES):
+            try:
+                for line in open(os.path.join(RESDIR, fn)):
+                    z = line.split()
+                    if len(z) >= 2:
+                        res[tuple(int(t) for t in z[0].split(","))] = z[1]
+            except (OSError, ValueError):
+                pass                      # a line another worker is just writing
+    return res
+
 t_all = time.time(); stats = {"SAT": 0, "UNSAT": 0, "UNKNOWN": 0}
 timer = None
+other = solved_elsewhere(); last_scan = time.time(); skipped = 0
 for cv in todo:
-    # a FRESH solver per cube: incremental solving under assumptions turned out ~10x slower here
-    s = Solver(name="cadical195", bootstrap_with=cls)
+    if cv in other:
+        skipped += 1
+        continue
+    if time.time() - last_scan > 20:
+        other = solved_elsewhere(); last_scan = time.time()
+        if cv in other:
+            skipped += 1
+            continue
+    # a FRESH solver per cube: incremental solving under assumptions turned out ~10x slower here.
+    # NOTE: the per-cube time limit is INEFFECTIVE on this machine (pysat's solve() holds the GIL, so the
+    # Timer thread only runs after solve() returns); every cube runs until it is solved.
+    s = Solver(name=SOLVER, bootstrap_with=cls)
     for (i, j), v in zip(cells, cv):
         s.add_clause([V(i, j, v)])
     t0 = time.time()
@@ -170,7 +197,7 @@ for cv in todo:
     st = "SAT" if r is True else ("UNSAT" if r is False else "UNKNOWN")
     stats[st] += 1
     with open(RES, "a") as f:
-        f.write("%s %s %.1f\n" % (",".join(map(str, cv)), st, dt)); f.flush(); os.fsync(f.fileno())
+        f.write("%s %s %.1f %s\n" % (",".join(map(str, cv)), st, dt, SOLVER)); f.flush(); os.fsync(f.fileno())
     if r is True:
         m = s.get_model(); posv = set(l for l in m if l > 0)
         T = tuple(tuple(next(kk for kk in range(n) if var[(i, j, kk)] in posv) for j in range(n)) for i in range(n))
@@ -186,4 +213,4 @@ for cv in todo:
             s.delete()
             break
     s.delete()
-print("CUBE DONE %s worker %d: SAT %d UNSAT %d UNKNOWN %d in %.0fs" % (TAG, windex, stats["SAT"], stats["UNSAT"], stats["UNKNOWN"], time.time() - t_all), flush=True)
+print("CUBE DONE %s worker %d: SAT %d UNSAT %d UNKNOWN %d (skipped %d solved elsewhere) in %.0fs" % (TAG, windex, stats["SAT"], stats["UNSAT"], stats["UNKNOWN"], skipped, time.time() - t_all), flush=True)
