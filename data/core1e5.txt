@@ -1,0 +1,2452 @@
+primes with joint order <= 1000000000: 9590
+peeled: 7142  core size: 2448
+5 alpha 4 beta 4 d 4 fac {2: 2}
+7 alpha 3 beta 6 d 6 fac {2: 1, 3: 1}
+11 alpha 10 beta 5 d 10 fac {2: 1, 5: 1}
+23 alpha 11 beta 11 d 11 fac {11: 1}
+13 alpha 12 beta 3 d 12 fac {2: 2, 3: 1}
+17 alpha 8 beta 16 d 16 fac {2: 4}
+19 alpha 18 beta 18 d 18 fac {2: 1, 3: 2}
+47 alpha 23 beta 23 d 23 fac {23: 1}
+29 alpha 28 beta 28 d 28 fac {2: 2, 7: 1}
+31 alpha 5 beta 30 d 30 fac {2: 1, 3: 1, 5: 1}
+71 alpha 35 beta 35 d 35 fac {5: 1, 7: 1}
+37 alpha 36 beta 18 d 36 fac {2: 2, 3: 2}
+73 alpha 9 beta 12 d 36 fac {2: 2, 3: 2}
+41 alpha 20 beta 8 d 40 fac {2: 3, 5: 1}
+43 alpha 14 beta 42 d 42 fac {2: 1, 3: 1, 7: 1}
+431 alpha 43 beta 43 d 43 fac {43: 1}
+97 alpha 48 beta 48 d 48 fac {2: 4, 3: 1}
+53 alpha 52 beta 52 d 52 fac {2: 2, 13: 1}
+59 alpha 58 beta 29 d 58 fac {2: 1, 29: 1}
+61 alpha 60 beta 10 d 60 fac {2: 2, 3: 1, 5: 1}
+67 alpha 66 beta 22 d 66 fac {2: 1, 3: 1, 11: 1}
+601 alpha 25 beta 75 d 75 fac {3: 1, 5: 2}
+79 alpha 39 beta 78 d 78 fac {2: 1, 3: 1, 13: 1}
+83 alpha 82 beta 41 d 82 fac {2: 1, 41: 1}
+167 alpha 83 beta 83 d 83 fac {83: 1}
+89 alpha 11 beta 88 d 88 fac {2: 3, 11: 1}
+191 alpha 95 beta 95 d 95 fac {5: 1, 19: 1}
+193 alpha 96 beta 16 d 96 fac {2: 5, 3: 1}
+101 alpha 100 beta 100 d 100 fac {2: 2, 5: 2}
+103 alpha 51 beta 34 d 102 fac {2: 1, 3: 1, 17: 1}
+307 alpha 102 beta 34 d 102 fac {2: 1, 3: 1, 17: 1}
+107 alpha 106 beta 53 d 106 fac {2: 1, 53: 1}
+109 alpha 36 beta 27 d 108 fac {2: 2, 3: 3}
+113 alpha 28 beta 112 d 112 fac {2: 4, 7: 1}
+6553 alpha 117 beta 39 d 117 fac {3: 2, 13: 1}
+239 alpha 119 beta 119 d 119 fac {7: 1, 17: 1}
+241 alpha 24 beta 120 d 120 fac {2: 3, 3: 1, 5: 1}
+127 alpha 7 beta 126 d 126 fac {2: 1, 3: 2, 7: 1}
+131 alpha 130 beta 65 d 130 fac {2: 1, 5: 1, 13: 1}
+137 alpha 68 beta 136 d 136 fac {2: 3, 17: 1}
+139 alpha 138 beta 138 d 138 fac {2: 1, 3: 1, 23: 1}
+577 alpha 144 beta 48 d 144 fac {2: 4, 3: 2}
+439 alpha 73 beta 146 d 146 fac {2: 1, 73: 1}
+149 alpha 148 beta 148 d 148 fac {2: 2, 37: 1}
+151 alpha 15 beta 50 d 150 fac {2: 1, 3: 1, 5: 2}
+311 alpha 155 beta 155 d 155 fac {5: 1, 31: 1}
+157 alpha 52 beta 78 d 156 fac {2: 2, 3: 1, 13: 1}
+313 alpha 156 beta 39 d 156 fac {2: 2, 3: 1, 13: 1}
+163 alpha 162 beta 162 d 162 fac {2: 1, 3: 4}
+499 alpha 166 beta 166 d 166 fac {2: 1, 83: 1}
+337 alpha 21 beta 168 d 168 fac {2: 3, 3: 1, 7: 1}
+173 alpha 172 beta 172 d 172 fac {2: 2, 43: 1}
+181 alpha 180 beta 45 d 180 fac {2: 2, 3: 2, 5: 1}
+197 alpha 196 beta 196 d 196 fac {2: 2, 7: 2}
+199 alpha 99 beta 198 d 198 fac {2: 1, 3: 2, 11: 1}
+409 alpha 204 beta 204 d 204 fac {2: 2, 3: 1, 17: 1}
+211 alpha 210 beta 210 d 210 fac {2: 1, 3: 1, 5: 1, 7: 1}
+433 alpha 72 beta 27 d 216 fac {2: 3, 3: 3}
+223 alpha 37 beta 222 d 222 fac {2: 1, 3: 1, 37: 1}
+229 alpha 76 beta 57 d 228 fac {2: 2, 3: 1, 19: 1}
+457 alpha 76 beta 228 d 228 fac {2: 2, 3: 1, 19: 1}
+233 alpha 29 beta 232 d 232 fac {2: 3, 29: 1}
+937 alpha 117 beta 234 d 234 fac {2: 1, 3: 2, 13: 1}
+727 alpha 121 beta 242 d 242 fac {2: 1, 11: 2}
+251 alpha 50 beta 125 d 250 fac {2: 1, 5: 3}
+257 alpha 16 beta 256 d 256 fac {2: 8}
+269 alpha 268 beta 268 d 268 fac {2: 2, 67: 1}
+271 alpha 135 beta 30 d 270 fac {2: 1, 3: 3, 5: 1}
+277 alpha 92 beta 69 d 276 fac {2: 2, 3: 1, 23: 1}
+281 alpha 70 beta 280 d 280 fac {2: 3, 5: 1, 7: 1}
+283 alpha 94 beta 282 d 282 fac {2: 1, 3: 1, 47: 1}
+293 alpha 292 beta 292 d 292 fac {2: 2, 73: 1}
+599 alpha 299 beta 299 d 299 fac {13: 1, 23: 1}
+1201 alpha 300 beta 300 d 300 fac {2: 2, 3: 1, 5: 2}
+919 alpha 153 beta 306 d 306 fac {2: 1, 3: 2, 17: 1}
+317 alpha 316 beta 316 d 316 fac {2: 2, 79: 1}
+647 alpha 323 beta 323 d 323 fac {17: 1, 19: 1}
+331 alpha 30 beta 330 d 330 fac {2: 1, 3: 1, 5: 1, 11: 1}
+997 alpha 332 beta 166 d 332 fac {2: 2, 83: 1}
+673 alpha 48 beta 168 d 336 fac {2: 4, 3: 1, 7: 1}
+4057 alpha 169 beta 338 d 338 fac {2: 1, 13: 2}
+1021 alpha 340 beta 34 d 340 fac {2: 2, 5: 1, 17: 1}
+349 alpha 348 beta 174 d 348 fac {2: 2, 3: 1, 29: 1}
+353 alpha 88 beta 352 d 352 fac {2: 5, 11: 1}
+1093 alpha 364 beta 7 d 364 fac {2: 2, 7: 1, 13: 1}
+367 alpha 183 beta 122 d 366 fac {2: 1, 3: 1, 61: 1}
+743 alpha 371 beta 371 d 371 fac {7: 1, 53: 1}
+373 alpha 372 beta 186 d 372 fac {2: 2, 3: 1, 31: 1}
+4513 alpha 47 beta 376 d 376 fac {2: 3, 47: 1}
+379 alpha 378 beta 378 d 378 fac {2: 1, 3: 3, 7: 1}
+769 alpha 384 beta 48 d 384 fac {2: 7, 3: 1}
+397 alpha 44 beta 198 d 396 fac {2: 2, 3: 2, 11: 1}
+401 alpha 200 beta 400 d 400 fac {2: 4, 5: 2}
+419 alpha 418 beta 209 d 418 fac {2: 1, 11: 1, 19: 1}
+421 alpha 420 beta 105 d 420 fac {2: 2, 3: 1, 5: 1, 7: 1}
+5113 alpha 426 beta 213 d 426 fac {2: 1, 3: 1, 71: 1}
+443 alpha 442 beta 221 d 442 fac {2: 1, 13: 1, 17: 1}
+449 alpha 224 beta 448 d 448 fac {2: 6, 7: 1}
+1801 alpha 25 beta 450 d 450 fac {2: 1, 3: 2, 5: 2}
+911 alpha 91 beta 455 d 455 fac {5: 1, 7: 1, 13: 1}
+461 alpha 460 beta 460 d 460 fac {2: 2, 5: 1, 23: 1}
+463 alpha 231 beta 462 d 462 fac {2: 1, 3: 1, 7: 1, 11: 1}
+487 alpha 243 beta 486 d 486 fac {2: 1, 3: 5}
+491 alpha 490 beta 49 d 490 fac {2: 1, 5: 1, 7: 2}
+1009 alpha 504 beta 168 d 504 fac {2: 3, 3: 2, 7: 1}
+1033 alpha 258 beta 516 d 516 fac {2: 2, 3: 1, 43: 1}
+521 alpha 260 beta 520 d 520 fac {2: 3, 5: 1, 13: 1}
+523 alpha 522 beta 58 d 522 fac {2: 1, 3: 2, 29: 1}
+1597 alpha 532 beta 19 d 532 fac {2: 2, 7: 1, 19: 1}
+541 alpha 540 beta 135 d 540 fac {2: 2, 3: 3, 5: 1}
+547 alpha 546 beta 14 d 546 fac {2: 1, 3: 1, 7: 1, 13: 1}
+1103 alpha 29 beta 551 d 551 fac {19: 1, 29: 1}
+1129 alpha 564 beta 564 d 564 fac {2: 2, 3: 1, 47: 1}
+569 alpha 284 beta 568 d 568 fac {2: 3, 71: 1}
+571 alpha 114 beta 570 d 570 fac {2: 1, 3: 1, 5: 1, 19: 1}
+1151 alpha 575 beta 575 d 575 fac {5: 2, 23: 1}
+1153 alpha 288 beta 576 d 576 fac {2: 6, 3: 2}
+593 alpha 148 beta 592 d 592 fac {2: 4, 37: 1}
+34511 alpha 595 beta 17 d 595 fac {5: 1, 7: 1, 17: 1}
+1223 alpha 611 beta 47 d 611 fac {13: 1, 47: 1}
+613 alpha 612 beta 102 d 612 fac {2: 2, 3: 2, 17: 1}
+617 alpha 154 beta 616 d 616 fac {2: 3, 7: 1, 11: 1}
+1249 alpha 156 beta 208 d 624 fac {2: 4, 3: 1, 13: 1}
+631 alpha 45 beta 630 d 630 fac {2: 1, 3: 2, 5: 1, 7: 1}
+641 alpha 64 beta 640 d 640 fac {2: 7, 5: 1}
+1933 alpha 644 beta 322 d 644 fac {2: 2, 7: 1, 23: 1}
+3221 alpha 644 beta 644 d 644 fac {2: 2, 7: 1, 23: 1}
+1297 alpha 648 beta 162 d 648 fac {2: 3, 3: 4}
+2593 alpha 81 beta 648 d 648 fac {2: 3, 3: 4}
+3889 alpha 648 beta 81 d 648 fac {2: 3, 3: 4}
+659 alpha 658 beta 329 d 658 fac {2: 1, 7: 1, 47: 1}
+661 alpha 660 beta 22 d 660 fac {2: 2, 3: 1, 5: 1, 11: 1}
+1321 alpha 60 beta 55 d 660 fac {2: 2, 3: 1, 5: 1, 11: 1}
+677 alpha 676 beta 676 d 676 fac {2: 2, 13: 2}
+683 alpha 22 beta 31 d 682 fac {2: 1, 11: 1, 31: 1}
+25309 alpha 684 beta 342 d 684 fac {2: 2, 3: 2, 19: 1}
+691 alpha 230 beta 690 d 690 fac {2: 1, 3: 1, 5: 1, 23: 1}
+4177 alpha 87 beta 232 d 696 fac {2: 3, 3: 1, 29: 1}
+701 alpha 700 beta 700 d 700 fac {2: 2, 5: 2, 7: 1}
+709 alpha 708 beta 177 d 708 fac {2: 2, 3: 1, 59: 1}
+2833 alpha 118 beta 708 d 708 fac {2: 2, 3: 1, 59: 1}
+2179 alpha 726 beta 242 d 726 fac {2: 1, 3: 1, 11: 2}
+733 alpha 244 beta 183 d 732 fac {2: 2, 3: 1, 61: 1}
+739 alpha 246 beta 738 d 738 fac {2: 1, 3: 2, 41: 1}
+1489 alpha 744 beta 744 d 744 fac {2: 3, 3: 1, 31: 1}
+751 alpha 375 beta 750 d 750 fac {2: 1, 3: 1, 5: 3}
+2251 alpha 750 beta 250 d 750 fac {2: 1, 3: 1, 5: 3}
+757 alpha 756 beta 9 d 756 fac {2: 2, 3: 3, 7: 1}
+761 alpha 380 beta 152 d 760 fac {2: 3, 5: 1, 19: 1}
+1559 alpha 779 beta 779 d 779 fac {19: 1, 41: 1}
+2341 alpha 780 beta 195 d 780 fac {2: 2, 3: 1, 5: 1, 13: 1}
+5531 alpha 790 beta 395 d 790 fac {2: 1, 5: 1, 79: 1}
+1607 alpha 803 beta 803 d 803 fac {11: 1, 73: 1}
+1609 alpha 201 beta 268 d 804 fac {2: 2, 3: 1, 67: 1}
+811 alpha 270 beta 810 d 810 fac {2: 1, 3: 4, 5: 1}
+6529 alpha 102 beta 816 d 816 fac {2: 4, 3: 1, 17: 1}
+821 alpha 820 beta 820 d 820 fac {2: 2, 5: 1, 41: 1}
+827 alpha 826 beta 413 d 826 fac {2: 1, 7: 1, 59: 1}
+829 alpha 828 beta 207 d 828 fac {2: 2, 3: 2, 23: 1}
+1657 alpha 92 beta 207 d 828 fac {2: 2, 3: 2, 23: 1}
+853 alpha 852 beta 142 d 852 fac {2: 2, 3: 1, 71: 1}
+859 alpha 858 beta 858 d 858 fac {2: 1, 3: 1, 11: 1, 13: 1}
+877 alpha 876 beta 438 d 876 fac {2: 2, 3: 1, 73: 1}
+1753 alpha 146 beta 876 d 876 fac {2: 2, 3: 1, 73: 1}
+881 alpha 55 beta 880 d 880 fac {2: 4, 5: 1, 11: 1}
+883 alpha 882 beta 126 d 882 fac {2: 1, 3: 2, 7: 2}
+3529 alpha 882 beta 294 d 882 fac {2: 1, 3: 2, 7: 2}
+1777 alpha 74 beta 888 d 888 fac {2: 3, 3: 1, 37: 1}
+8191 alpha 13 beta 910 d 910 fac {2: 1, 5: 1, 7: 1, 13: 1}
+3673 alpha 918 beta 459 d 918 fac {2: 1, 3: 3, 17: 1}
+1847 alpha 923 beta 923 d 923 fac {13: 1, 71: 1}
+929 alpha 464 beta 928 d 928 fac {2: 5, 29: 1}
+5569 alpha 464 beta 928 d 928 fac {2: 5, 29: 1}
+67033 alpha 931 beta 931 d 931 fac {7: 2, 19: 1}
+1871 alpha 935 beta 17 d 935 fac {5: 1, 11: 1, 17: 1}
+1873 alpha 936 beta 936 d 936 fac {2: 3, 3: 2, 13: 1}
+941 alpha 940 beta 940 d 940 fac {2: 2, 5: 1, 47: 1}
+947 alpha 946 beta 473 d 946 fac {2: 1, 11: 1, 43: 1}
+953 alpha 68 beta 952 d 952 fac {2: 3, 7: 1, 17: 1}
+6679 alpha 159 beta 954 d 954 fac {2: 1, 3: 2, 53: 1}
+967 alpha 483 beta 322 d 966 fac {2: 1, 3: 1, 7: 1, 23: 1}
+977 alpha 488 beta 976 d 976 fac {2: 4, 61: 1}
+991 alpha 495 beta 330 d 990 fac {2: 1, 3: 2, 5: 1, 11: 1}
+2971 alpha 110 beta 990 d 990 fac {2: 1, 3: 2, 5: 1, 11: 1}
+1993 alpha 996 beta 498 d 996 fac {2: 2, 3: 1, 83: 1}
+2017 alpha 336 beta 1008 d 1008 fac {2: 4, 3: 2, 7: 1}
+1013 alpha 92 beta 1012 d 1012 fac {2: 2, 11: 1, 23: 1}
+2089 alpha 29 beta 1044 d 1044 fac {2: 2, 3: 2, 29: 1}
+1051 alpha 350 beta 210 d 1050 fac {2: 1, 3: 1, 5: 2, 7: 1}
+2113 alpha 44 beta 1056 d 1056 fac {2: 5, 3: 1, 11: 1}
+1061 alpha 1060 beta 1060 d 1060 fac {2: 2, 5: 1, 53: 1}
+3181 alpha 1060 beta 265 d 1060 fac {2: 2, 5: 1, 53: 1}
+1063 alpha 531 beta 1062 d 1062 fac {2: 1, 3: 2, 59: 1}
+2161 alpha 1080 beta 216 d 1080 fac {2: 3, 3: 3, 5: 1}
+15121 alpha 270 beta 216 d 1080 fac {2: 3, 3: 3, 5: 1}
+1117 alpha 1116 beta 93 d 1116 fac {2: 2, 3: 2, 31: 1}
+1123 alpha 1122 beta 1122 d 1122 fac {2: 1, 3: 1, 11: 1, 17: 1}
+2281 alpha 190 beta 228 d 1140 fac {2: 2, 3: 1, 5: 1, 19: 1}
+1163 alpha 166 beta 581 d 1162 fac {2: 1, 7: 1, 83: 1}
+1171 alpha 1170 beta 234 d 1170 fac {2: 1, 3: 2, 5: 1, 13: 1}
+2351 alpha 47 beta 1175 d 1175 fac {5: 2, 47: 1}
+1181 alpha 236 beta 20 d 1180 fac {2: 2, 5: 1, 59: 1}
+2377 alpha 1188 beta 1188 d 1188 fac {2: 2, 3: 3, 11: 1}
+23761 alpha 594 beta 1188 d 1188 fac {2: 2, 3: 3, 11: 1}
+4801 alpha 1200 beta 240 d 1200 fac {2: 4, 3: 1, 5: 2}
+55201 alpha 1200 beta 300 d 1200 fac {2: 4, 3: 1, 5: 2}
+3631 alpha 605 beta 1210 d 1210 fac {2: 1, 5: 1, 11: 2}
+1217 alpha 152 beta 1216 d 1216 fac {2: 6, 19: 1}
+1231 alpha 615 beta 1230 d 1230 fac {2: 1, 3: 1, 5: 1, 41: 1}
+8681 alpha 124 beta 1240 d 1240 fac {2: 3, 5: 1, 31: 1}
+1259 alpha 1258 beta 629 d 1258 fac {2: 1, 17: 1, 37: 1}
+2521 alpha 1260 beta 126 d 1260 fac {2: 2, 3: 2, 5: 1, 7: 1}
+2543 alpha 1271 beta 1271 d 1271 fac {31: 1, 41: 1}
+1277 alpha 1276 beta 1276 d 1276 fac {2: 2, 11: 1, 29: 1}
+1279 alpha 639 beta 1278 d 1278 fac {2: 1, 3: 2, 71: 1}
+1289 alpha 161 beta 184 d 1288 fac {2: 3, 7: 1, 23: 1}
+1291 alpha 1290 beta 1290 d 1290 fac {2: 1, 3: 1, 5: 1, 43: 1}
+2591 alpha 1295 beta 259 d 1295 fac {5: 1, 7: 1, 37: 1}
+1301 alpha 1300 beta 1300 d 1300 fac {2: 2, 5: 2, 13: 1}
+1303 alpha 651 beta 434 d 1302 fac {2: 1, 3: 1, 7: 1, 31: 1}
+5209 alpha 217 beta 1302 d 1302 fac {2: 1, 3: 1, 7: 1, 31: 1}
+6581 alpha 1316 beta 1316 d 1316 fac {2: 2, 7: 1, 47: 1}
+1327 alpha 221 beta 1326 d 1326 fac {2: 1, 3: 1, 13: 1, 17: 1}
+2687 alpha 79 beta 1343 d 1343 fac {17: 1, 79: 1}
+2689 alpha 224 beta 1344 d 1344 fac {2: 6, 3: 1, 7: 1}
+1361 alpha 680 beta 1360 d 1360 fac {2: 4, 5: 1, 17: 1}
+1373 alpha 1372 beta 1372 d 1372 fac {2: 2, 7: 3}
+13751 alpha 1375 beta 1375 d 1375 fac {5: 3, 11: 1}
+1381 alpha 1380 beta 345 d 1380 fac {2: 2, 3: 1, 5: 1, 23: 1}
+1409 alpha 704 beta 1408 d 1408 fac {2: 7, 11: 1}
+1423 alpha 237 beta 1422 d 1422 fac {2: 1, 3: 2, 79: 1}
+1427 alpha 1426 beta 713 d 1426 fac {2: 1, 23: 1, 31: 1}
+1429 alpha 84 beta 714 d 1428 fac {2: 2, 3: 1, 7: 1, 17: 1}
+2857 alpha 102 beta 84 d 1428 fac {2: 2, 3: 1, 7: 1, 17: 1}
+12853 alpha 1428 beta 51 d 1428 fac {2: 2, 3: 1, 7: 1, 17: 1}
+1451 alpha 1450 beta 725 d 1450 fac {2: 1, 5: 2, 29: 1}
+1453 alpha 1452 beta 363 d 1452 fac {2: 2, 3: 1, 11: 2}
+11617 alpha 1452 beta 121 d 1452 fac {2: 2, 3: 1, 11: 2}
+1459 alpha 486 beta 1458 d 1458 fac {2: 1, 3: 6}
+2927 alpha 1463 beta 209 d 1463 fac {7: 1, 11: 1, 19: 1}
+1471 alpha 245 beta 294 d 1470 fac {2: 1, 3: 1, 5: 1, 7: 2}
+2953 alpha 492 beta 738 d 1476 fac {2: 2, 3: 2, 41: 1}
+1481 alpha 370 beta 1480 d 1480 fac {2: 3, 5: 1, 37: 1}
+1483 alpha 1482 beta 1482 d 1482 fac {2: 1, 3: 1, 13: 1, 19: 1}
+8929 alpha 496 beta 744 d 1488 fac {2: 4, 3: 1, 31: 1}
+3001 alpha 1500 beta 500 d 1500 fac {2: 2, 3: 1, 5: 3}
+1531 alpha 1530 beta 170 d 1530 fac {2: 1, 3: 2, 5: 1, 17: 1}
+1549 alpha 1548 beta 258 d 1548 fac {2: 2, 3: 2, 43: 1}
+12409 alpha 1551 beta 1551 d 1551 fac {3: 1, 11: 1, 47: 1}
+3121 alpha 156 beta 1560 d 1560 fac {2: 3, 3: 1, 5: 1, 13: 1}
+1567 alpha 783 beta 1566 d 1566 fac {2: 1, 3: 3, 29: 1}
+3169 alpha 1584 beta 792 d 1584 fac {2: 4, 3: 2, 11: 1}
+3191 alpha 55 beta 319 d 1595 fac {5: 1, 11: 1, 29: 1}
+1601 alpha 400 beta 1600 d 1600 fac {2: 6, 5: 2}
+11243 alpha 1606 beta 73 d 1606 fac {2: 1, 11: 1, 73: 1}
+3217 alpha 804 beta 536 d 1608 fac {2: 3, 3: 1, 67: 1}
+1613 alpha 52 beta 1612 d 1612 fac {2: 2, 13: 1, 31: 1}
+1621 alpha 1620 beta 45 d 1620 fac {2: 2, 3: 4, 5: 1}
+3313 alpha 828 beta 1656 d 1656 fac {2: 3, 3: 2, 23: 1}
+1667 alpha 1666 beta 833 d 1666 fac {2: 1, 7: 2, 17: 1}
+3359 alpha 1679 beta 1679 d 1679 fac {23: 1, 73: 1}
+3361 alpha 168 beta 1680 d 1680 fac {2: 4, 3: 1, 5: 1, 7: 1}
+13441 alpha 1680 beta 336 d 1680 fac {2: 4, 3: 1, 5: 1, 7: 1}
+1693 alpha 1692 beta 846 d 1692 fac {2: 2, 3: 2, 47: 1}
+1697 alpha 848 beta 1696 d 1696 fac {2: 5, 53: 1}
+1709 alpha 244 beta 1708 d 1708 fac {2: 2, 7: 1, 61: 1}
+3433 alpha 1716 beta 1716 d 1716 fac {2: 2, 3: 1, 11: 1, 13: 1}
+1721 alpha 215 beta 1720 d 1720 fac {2: 3, 5: 1, 43: 1}
+1723 alpha 574 beta 1722 d 1722 fac {2: 1, 3: 1, 7: 1, 41: 1}
+3457 alpha 576 beta 1728 d 1728 fac {2: 6, 3: 3}
+1741 alpha 1740 beta 870 d 1740 fac {2: 2, 3: 1, 5: 1, 29: 1}
+3527 alpha 1763 beta 1763 d 1763 fac {41: 1, 43: 1}
+1783 alpha 891 beta 594 d 1782 fac {2: 1, 3: 4, 11: 1}
+1787 alpha 1786 beta 893 d 1786 fac {2: 1, 19: 1, 47: 1}
+21577 alpha 1798 beta 899 d 1798 fac {2: 1, 29: 1, 31: 1}
+1831 alpha 305 beta 1830 d 1830 fac {2: 1, 3: 1, 5: 1, 61: 1}
+3697 alpha 1848 beta 231 d 1848 fac {2: 3, 3: 1, 7: 1, 11: 1}
+7393 alpha 264 beta 616 d 1848 fac {2: 3, 3: 1, 7: 1, 11: 1}
+3719 alpha 1859 beta 1859 d 1859 fac {11: 1, 13: 2}
+1861 alpha 1860 beta 310 d 1860 fac {2: 2, 3: 1, 5: 1, 31: 1}
+22441 alpha 1870 beta 1870 d 1870 fac {2: 1, 5: 1, 11: 1, 17: 1}
+1877 alpha 1876 beta 268 d 1876 fac {2: 2, 7: 1, 67: 1}
+1889 alpha 472 beta 1888 d 1888 fac {2: 5, 59: 1}
+3793 alpha 1896 beta 1896 d 1896 fac {2: 3, 3: 1, 79: 1}
+22777 alpha 949 beta 1898 d 1898 fac {2: 1, 13: 1, 73: 1}
+1901 alpha 1900 beta 1900 d 1900 fac {2: 2, 5: 2, 19: 1}
+1951 alpha 975 beta 1950 d 1950 fac {2: 1, 3: 1, 5: 2, 13: 1}
+3911 alpha 1955 beta 1955 d 1955 fac {5: 1, 17: 1, 23: 1}
+1973 alpha 1972 beta 1972 d 1972 fac {2: 2, 17: 1, 29: 1}
+1979 alpha 1978 beta 989 d 1978 fac {2: 1, 23: 1, 43: 1}
+1999 alpha 333 beta 1998 d 1998 fac {2: 1, 3: 3, 37: 1}
+7993 alpha 999 beta 1998 d 1998 fac {2: 1, 3: 3, 37: 1}
+2003 alpha 286 beta 1001 d 2002 fac {2: 1, 7: 1, 11: 1, 13: 1}
+2011 alpha 402 beta 2010 d 2010 fac {2: 1, 3: 1, 5: 1, 67: 1}
+20231 alpha 119 beta 2023 d 2023 fac {7: 1, 17: 2}
+2029 alpha 2028 beta 169 d 2028 fac {2: 2, 3: 1, 13: 2}
+6091 alpha 2030 beta 58 d 2030 fac {2: 1, 5: 1, 7: 1, 29: 1}
+2053 alpha 2052 beta 1026 d 2052 fac {2: 2, 3: 3, 19: 1}
+8209 alpha 2052 beta 27 d 2052 fac {2: 2, 3: 3, 19: 1}
+8233 alpha 2058 beta 49 d 2058 fac {2: 1, 3: 1, 7: 3}
+4129 alpha 688 beta 129 d 2064 fac {2: 4, 3: 1, 43: 1}
+2069 alpha 2068 beta 2068 d 2068 fac {2: 2, 11: 1, 47: 1}
+49633 alpha 2068 beta 2068 d 2068 fac {2: 2, 11: 1, 47: 1}
+16633 alpha 2079 beta 2079 d 2079 fac {3: 3, 7: 1, 11: 1}
+2081 alpha 1040 beta 2080 d 2080 fac {2: 5, 5: 1, 13: 1}
+6271 alpha 1045 beta 2090 d 2090 fac {2: 1, 5: 1, 11: 1, 19: 1}
+4201 alpha 525 beta 420 d 2100 fac {2: 2, 3: 1, 5: 2, 7: 1}
+6301 alpha 2100 beta 105 d 2100 fac {2: 2, 3: 1, 5: 2, 7: 1}
+2129 alpha 532 beta 2128 d 2128 fac {2: 4, 7: 1, 19: 1}
+2131 alpha 2130 beta 142 d 2130 fac {2: 1, 3: 1, 5: 1, 71: 1}
+4271 alpha 305 beta 2135 d 2135 fac {5: 1, 7: 1, 61: 1}
+2143 alpha 51 beta 2142 d 2142 fac {2: 1, 3: 2, 7: 1, 17: 1}
+17137 alpha 2142 beta 1071 d 2142 fac {2: 1, 3: 2, 7: 1, 17: 1}
+21841 alpha 156 beta 2184 d 2184 fac {2: 3, 3: 1, 7: 1, 13: 1}
+2213 alpha 2212 beta 2212 d 2212 fac {2: 2, 7: 1, 79: 1}
+2221 alpha 2220 beta 185 d 2220 fac {2: 2, 3: 1, 5: 1, 37: 1}
+4441 alpha 2220 beta 1110 d 2220 fac {2: 2, 3: 1, 5: 1, 37: 1}
+2237 alpha 2236 beta 2236 d 2236 fac {2: 2, 13: 1, 43: 1}
+2243 alpha 2242 beta 1121 d 2242 fac {2: 1, 19: 1, 59: 1}
+11251 alpha 2250 beta 2250 d 2250 fac {2: 1, 3: 2, 5: 3}
+2269 alpha 2268 beta 42 d 2268 fac {2: 2, 3: 4, 7: 1}
+2273 alpha 568 beta 2272 d 2272 fac {2: 5, 71: 1}
+4561 alpha 2280 beta 15 d 2280 fac {2: 3, 3: 1, 5: 1, 19: 1}
+4583 alpha 2291 beta 2291 d 2291 fac {29: 1, 79: 1}
+2297 alpha 1148 beta 328 d 2296 fac {2: 3, 7: 1, 41: 1}
+2311 alpha 1155 beta 2310 d 2310 fac {2: 1, 3: 1, 5: 1, 7: 1, 11: 1}
+9241 alpha 2310 beta 1155 d 2310 fac {2: 1, 3: 1, 5: 1, 7: 1, 11: 1}
+6967 alpha 1161 beta 2322 d 2322 fac {2: 1, 3: 3, 43: 1}
+2333 alpha 2332 beta 2332 d 2332 fac {2: 2, 11: 1, 53: 1}
+2347 alpha 782 beta 2346 d 2346 fac {2: 1, 3: 1, 17: 1, 23: 1}
+2357 alpha 2356 beta 2356 d 2356 fac {2: 2, 19: 1, 31: 1}
+2371 alpha 2370 beta 2370 d 2370 fac {2: 1, 3: 1, 5: 1, 79: 1}
+4751 alpha 475 beta 2375 d 2375 fac {5: 3, 19: 1}
+28537 alpha 2378 beta 29 d 2378 fac {2: 1, 29: 1, 41: 1}
+2381 alpha 476 beta 2380 d 2380 fac {2: 2, 5: 1, 7: 1, 17: 1}
+2393 alpha 598 beta 2392 d 2392 fac {2: 3, 13: 1, 23: 1}
+9601 alpha 2400 beta 75 d 2400 fac {2: 5, 3: 1, 5: 2}
+2437 alpha 2436 beta 1218 d 2436 fac {2: 2, 3: 1, 7: 1, 29: 1}
+2441 alpha 305 beta 488 d 2440 fac {2: 3, 5: 1, 61: 1}
+21997 alpha 2444 beta 47 d 2444 fac {2: 2, 13: 1, 47: 1}
+4969 alpha 2484 beta 207 d 2484 fac {2: 2, 3: 3, 23: 1}
+4993 alpha 624 beta 832 d 2496 fac {2: 6, 3: 1, 13: 1}
+2531 alpha 2530 beta 1265 d 2530 fac {2: 1, 5: 1, 11: 1, 23: 1}
+2539 alpha 2538 beta 2538 d 2538 fac {2: 1, 3: 3, 47: 1}
+10177 alpha 636 beta 848 d 2544 fac {2: 4, 3: 1, 53: 1}
+7639 alpha 1273 beta 2546 d 2546 fac {2: 1, 19: 1, 67: 1}
+2549 alpha 2548 beta 2548 d 2548 fac {2: 2, 7: 2, 13: 1}
+2551 alpha 1275 beta 150 d 2550 fac {2: 1, 3: 1, 5: 2, 17: 1}
+2557 alpha 2556 beta 639 d 2556 fac {2: 2, 3: 2, 71: 1}
+15601 alpha 2600 beta 2600 d 2600 fac {2: 3, 5: 2, 13: 1}
+20809 alpha 2601 beta 867 d 2601 fac {3: 2, 17: 2}
+13121 alpha 328 beta 2624 d 2624 fac {2: 6, 41: 1}
+10513 alpha 2628 beta 2628 d 2628 fac {2: 2, 3: 2, 73: 1}
+2633 alpha 1316 beta 2632 d 2632 fac {2: 3, 7: 1, 47: 1}
+5279 alpha 377 beta 2639 d 2639 fac {7: 1, 13: 1, 29: 1}
+5281 alpha 2640 beta 1320 d 2640 fac {2: 4, 3: 1, 5: 1, 11: 1}
+2647 alpha 1323 beta 2646 d 2646 fac {2: 1, 3: 3, 7: 2}
+15913 alpha 2652 beta 884 d 2652 fac {2: 2, 3: 1, 13: 1, 17: 1}
+2657 alpha 166 beta 2656 d 2656 fac {2: 5, 83: 1}
+13421 alpha 2684 beta 2684 d 2684 fac {2: 2, 11: 1, 61: 1}
+2699 alpha 2698 beta 1349 d 2698 fac {2: 1, 19: 1, 71: 1}
+2707 alpha 2706 beta 2706 d 2706 fac {2: 1, 3: 1, 11: 1, 41: 1}
+32713 alpha 1363 beta 2726 d 2726 fac {2: 1, 29: 1, 47: 1}
+2729 alpha 1364 beta 2728 d 2728 fac {2: 3, 11: 1, 31: 1}
+2731 alpha 26 beta 2730 d 2730 fac {2: 1, 3: 1, 5: 1, 7: 1, 13: 1}
+27361 alpha 304 beta 1368 d 2736 fac {2: 4, 3: 2, 19: 1}
+65929 alpha 2747 beta 2747 d 2747 fac {41: 1, 67: 1}
+2753 alpha 1376 beta 2752 d 2752 fac {2: 6, 43: 1}
+27551 alpha 551 beta 2755 d 2755 fac {5: 1, 19: 1, 29: 1}
+13781 alpha 2756 beta 2756 d 2756 fac {2: 2, 13: 1, 53: 1}
+5521 alpha 2760 beta 460 d 2760 fac {2: 3, 3: 1, 5: 1, 23: 1}
+38711 alpha 2765 beta 2765 d 2765 fac {5: 1, 7: 1, 79: 1}
+2789 alpha 2788 beta 2788 d 2788 fac {2: 2, 17: 1, 41: 1}
+2791 alpha 465 beta 558 d 2790 fac {2: 1, 3: 2, 5: 1, 31: 1}
+5591 alpha 2795 beta 559 d 2795 fac {5: 1, 13: 1, 43: 1}
+2801 alpha 1400 beta 2800 d 2800 fac {2: 4, 5: 2, 7: 1}
+14071 alpha 1407 beta 2814 d 2814 fac {2: 1, 3: 1, 7: 1, 67: 1}
+5641 alpha 564 beta 2820 d 2820 fac {2: 2, 3: 1, 5: 1, 47: 1}
+16921 alpha 2820 beta 94 d 2820 fac {2: 2, 3: 1, 5: 1, 47: 1}
+11329 alpha 472 beta 2832 d 2832 fac {2: 4, 3: 1, 59: 1}
+2843 alpha 2842 beta 203 d 2842 fac {2: 1, 7: 2, 29: 1}
+5689 alpha 711 beta 2844 d 2844 fac {2: 2, 3: 2, 79: 1}
+2851 alpha 2850 beta 38 d 2850 fac {2: 1, 3: 1, 5: 2, 19: 1}
+2861 alpha 2860 beta 2860 d 2860 fac {2: 2, 5: 1, 11: 1, 13: 1}
+2887 alpha 1443 beta 78 d 2886 fac {2: 1, 3: 1, 13: 1, 37: 1}
+72251 alpha 578 beta 1445 d 2890 fac {2: 1, 5: 1, 17: 2}
+5783 alpha 2891 beta 2891 d 2891 fac {7: 2, 59: 1}
+17401 alpha 580 beta 2900 d 2900 fac {2: 2, 5: 2, 29: 1}
+2917 alpha 972 beta 1458 d 2916 fac {2: 2, 3: 6}
+8779 alpha 2926 beta 418 d 2926 fac {2: 1, 7: 1, 11: 1, 19: 1}
+5857 alpha 2928 beta 2928 d 2928 fac {2: 4, 3: 1, 61: 1}
+5881 alpha 1470 beta 2940 d 2940 fac {2: 2, 3: 1, 5: 1, 7: 2}
+17761 alpha 2960 beta 185 d 2960 fac {2: 4, 5: 1, 37: 1}
+8893 alpha 2964 beta 494 d 2964 fac {2: 2, 3: 1, 13: 1, 19: 1}
+2969 alpha 371 beta 2968 d 2968 fac {2: 3, 7: 1, 53: 1}
+5953 alpha 992 beta 2976 d 2976 fac {2: 5, 3: 1, 31: 1}
+23857 alpha 2982 beta 994 d 2982 fac {2: 1, 3: 1, 7: 1, 71: 1}
+18049 alpha 3008 beta 1504 d 3008 fac {2: 6, 47: 1}
+3011 alpha 3010 beta 1505 d 3010 fac {2: 1, 5: 1, 7: 1, 43: 1}
+3037 alpha 3036 beta 1518 d 3036 fac {2: 2, 3: 1, 11: 1, 23: 1}
+6073 alpha 3036 beta 759 d 3036 fac {2: 2, 3: 1, 11: 1, 23: 1}
+9109 alpha 3036 beta 138 d 3036 fac {2: 2, 3: 1, 11: 1, 23: 1}
+3041 alpha 1520 beta 3040 d 3040 fac {2: 5, 5: 1, 19: 1}
+3061 alpha 204 beta 1530 d 3060 fac {2: 2, 3: 2, 5: 1, 17: 1}
+6121 alpha 1530 beta 3060 d 3060 fac {2: 2, 3: 2, 5: 1, 17: 1}
+12241 alpha 510 beta 3060 d 3060 fac {2: 2, 3: 2, 5: 1, 17: 1}
+3067 alpha 3066 beta 1022 d 3066 fac {2: 1, 3: 1, 7: 1, 73: 1}
+6143 alpha 3071 beta 3071 d 3071 fac {37: 1, 83: 1}
+3079 alpha 1539 beta 114 d 3078 fac {2: 1, 3: 4, 19: 1}
+3083 alpha 3082 beta 1541 d 3082 fac {2: 1, 23: 1, 67: 1}
+37201 alpha 620 beta 775 d 3100 fac {2: 2, 5: 2, 31: 1}
+3109 alpha 444 beta 518 d 3108 fac {2: 2, 3: 1, 7: 1, 37: 1}
+6217 alpha 1036 beta 3108 d 3108 fac {2: 2, 3: 1, 7: 1, 37: 1}
+3137 alpha 784 beta 3136 d 3136 fac {2: 6, 7: 2}
+9439 alpha 1573 beta 3146 d 3146 fac {2: 1, 11: 2, 13: 1}
+3163 alpha 1054 beta 3162 d 3162 fac {2: 1, 3: 1, 17: 1, 31: 1}
+6337 alpha 288 beta 1584 d 3168 fac {2: 5, 3: 2, 11: 1}
+6359 alpha 3179 beta 187 d 3179 fac {11: 1, 17: 2}
+6361 alpha 53 beta 3180 d 3180 fac {2: 2, 3: 1, 5: 1, 53: 1}
+3187 alpha 3186 beta 118 d 3186 fac {2: 1, 3: 3, 59: 1}
+19273 alpha 3212 beta 1606 d 3212 fac {2: 2, 11: 1, 73: 1}
+6481 alpha 810 beta 24 d 3240 fac {2: 3, 3: 4, 5: 1}
+3251 alpha 650 beta 1625 d 3250 fac {2: 1, 5: 3, 13: 1}
+3257 alpha 407 beta 3256 d 3256 fac {2: 3, 11: 1, 37: 1}
+16451 alpha 3290 beta 329 d 3290 fac {2: 1, 5: 1, 7: 1, 47: 1}
+3301 alpha 660 beta 1650 d 3300 fac {2: 2, 3: 1, 5: 2, 11: 1}
+3307 alpha 3306 beta 3306 d 3306 fac {2: 1, 3: 1, 19: 1, 29: 1}
+3319 alpha 1659 beta 1106 d 3318 fac {2: 1, 3: 1, 7: 1, 79: 1}
+3329 alpha 1664 beta 3328 d 3328 fac {2: 8, 13: 1}
+3331 alpha 222 beta 3330 d 3330 fac {2: 1, 3: 2, 5: 1, 37: 1}
+16661 alpha 3332 beta 196 d 3332 fac {2: 2, 7: 2, 17: 1}
+3389 alpha 484 beta 3388 d 3388 fac {2: 2, 7: 1, 11: 2}
+6841 alpha 1710 beta 3420 d 3420 fac {2: 2, 3: 2, 5: 1, 19: 1}
+6863 alpha 3431 beta 3431 d 3431 fac {47: 1, 73: 1}
+20593 alpha 3432 beta 858 d 3432 fac {2: 3, 3: 1, 11: 1, 13: 1}
+44851 alpha 3450 beta 3450 d 3450 fac {2: 1, 3: 1, 5: 2, 23: 1}
+3469 alpha 3468 beta 867 d 3468 fac {2: 2, 3: 1, 17: 2}
+10429 alpha 3476 beta 1738 d 3476 fac {2: 2, 11: 1, 79: 1}
+6959 alpha 497 beta 3479 d 3479 fac {7: 2, 71: 1}
+6961 alpha 1160 beta 3480 d 3480 fac {2: 3, 3: 1, 5: 1, 29: 1}
+3499 alpha 3498 beta 1166 d 3498 fac {2: 1, 3: 1, 11: 1, 53: 1}
+3511 alpha 1755 beta 270 d 3510 fac {2: 1, 3: 3, 5: 1, 13: 1}
+7057 alpha 392 beta 882 d 3528 fac {2: 3, 3: 2, 7: 2}
+3539 alpha 3538 beta 1769 d 3538 fac {2: 1, 29: 1, 61: 1}
+3541 alpha 236 beta 1770 d 3540 fac {2: 2, 3: 1, 5: 1, 59: 1}
+10651 alpha 3550 beta 3550 d 3550 fac {2: 1, 5: 2, 71: 1}
+7103 alpha 3551 beta 3551 d 3551 fac {53: 1, 67: 1}
+7129 alpha 1782 beta 3564 d 3564 fac {2: 2, 3: 4, 11: 1}
+3571 alpha 3570 beta 3570 d 3570 fac {2: 1, 3: 1, 5: 1, 7: 1, 17: 1}
+7151 alpha 325 beta 3575 d 3575 fac {5: 2, 11: 1, 13: 1}
+7177 alpha 3588 beta 598 d 3588 fac {2: 2, 3: 1, 13: 1, 23: 1}
+14401 alpha 3600 beta 80 d 3600 fac {2: 4, 3: 2, 5: 2}
+3613 alpha 3612 beta 1806 d 3612 fac {2: 2, 3: 1, 7: 1, 43: 1}
+14449 alpha 84 beta 3612 d 3612 fac {2: 2, 3: 1, 7: 1, 43: 1}
+86857 alpha 3619 beta 3619 d 3619 fac {7: 1, 11: 1, 47: 1}
+18131 alpha 3626 beta 259 d 3626 fac {2: 1, 7: 2, 37: 1}
+7297 alpha 3648 beta 192 d 3648 fac {2: 6, 3: 1, 19: 1}
+14593 alpha 1216 beta 3648 d 3648 fac {2: 6, 3: 1, 19: 1}
+10957 alpha 3652 beta 913 d 3652 fac {2: 2, 11: 1, 83: 1}
+3659 alpha 3658 beta 1829 d 3658 fac {2: 1, 31: 1, 59: 1}
+7321 alpha 1220 beta 1830 d 3660 fac {2: 2, 3: 1, 5: 1, 61: 1}
+3691 alpha 3690 beta 738 d 3690 fac {2: 1, 3: 2, 5: 1, 41: 1}
+3701 alpha 3700 beta 3700 d 3700 fac {2: 2, 5: 2, 37: 1}
+59281 alpha 3705 beta 1235 d 3705 fac {3: 1, 5: 1, 13: 1, 19: 1}
+11173 alpha 3724 beta 266 d 3724 fac {2: 2, 7: 2, 19: 1}
+3727 alpha 1863 beta 3726 d 3726 fac {2: 1, 3: 4, 23: 1}
+7489 alpha 468 beta 3744 d 3744 fac {2: 5, 3: 2, 13: 1}
+3761 alpha 188 beta 3760 d 3760 fac {2: 4, 5: 1, 47: 1}
+7561 alpha 3780 beta 1260 d 3780 fac {2: 2, 3: 3, 5: 1, 7: 1}
+3797 alpha 3796 beta 3796 d 3796 fac {2: 2, 13: 1, 73: 1}
+3823 alpha 637 beta 3822 d 3822 fac {2: 1, 3: 1, 7: 2, 13: 1}
+7681 alpha 3840 beta 640 d 3840 fac {2: 8, 3: 1, 5: 1}
+15361 alpha 3840 beta 640 d 3840 fac {2: 8, 3: 1, 5: 1}
+3851 alpha 3850 beta 11 d 3850 fac {2: 1, 5: 2, 7: 1, 11: 1}
+11551 alpha 1925 beta 3850 d 3850 fac {2: 1, 5: 2, 7: 1, 11: 1}
+46441 alpha 645 beta 3870 d 3870 fac {2: 1, 3: 2, 5: 1, 43: 1}
+3877 alpha 3876 beta 1938 d 3876 fac {2: 2, 3: 1, 17: 1, 19: 1}
+7753 alpha 323 beta 228 d 3876 fac {2: 2, 3: 1, 17: 1, 19: 1}
+19471 alpha 1947 beta 3894 d 3894 fac {2: 1, 3: 1, 11: 1, 59: 1}
+3907 alpha 3906 beta 1302 d 3906 fac {2: 1, 3: 2, 7: 1, 31: 1}
+3923 alpha 3922 beta 1961 d 3922 fac {2: 1, 37: 1, 53: 1}
+7873 alpha 1312 beta 3936 d 3936 fac {2: 5, 3: 1, 41: 1}
+3943 alpha 219 beta 3942 d 3942 fac {2: 1, 3: 3, 73: 1}
+11971 alpha 3990 beta 570 d 3990 fac {2: 1, 3: 1, 5: 1, 7: 1, 19: 1}
+4001 alpha 1000 beta 4000 d 4000 fac {2: 5, 5: 3}
+4003 alpha 4002 beta 4002 d 4002 fac {2: 1, 3: 1, 23: 1, 29: 1}
+12007 alpha 667 beta 4002 d 4002 fac {2: 1, 3: 1, 23: 1, 29: 1}
+4013 alpha 4012 beta 4012 d 4012 fac {2: 2, 17: 1, 59: 1}
+4019 alpha 4018 beta 49 d 4018 fac {2: 1, 7: 2, 41: 1}
+4021 alpha 4020 beta 1005 d 4020 fac {2: 2, 3: 1, 5: 1, 67: 1}
+4027 alpha 1342 beta 4026 d 4026 fac {2: 1, 3: 1, 11: 1, 61: 1}
+48313 alpha 1342 beta 2013 d 4026 fac {2: 1, 3: 1, 11: 1, 61: 1}
+68443 alpha 4026 beta 1342 d 4026 fac {2: 1, 3: 1, 11: 1, 61: 1}
+4049 alpha 506 beta 4048 d 4048 fac {2: 4, 11: 1, 23: 1}
+4051 alpha 50 beta 810 d 4050 fac {2: 1, 3: 4, 5: 2}
+24337 alpha 4056 beta 2028 d 4056 fac {2: 3, 3: 1, 13: 2}
+8161 alpha 408 beta 1360 d 4080 fac {2: 4, 3: 1, 5: 1, 17: 1}
+4093 alpha 4092 beta 341 d 4092 fac {2: 2, 3: 1, 11: 1, 31: 1}
+12343 alpha 2057 beta 4114 d 4114 fac {2: 1, 11: 2, 17: 1}
+12391 alpha 2065 beta 4130 d 4130 fac {2: 1, 5: 1, 7: 1, 59: 1}
+12421 alpha 4140 beta 1035 d 4140 fac {2: 2, 3: 2, 5: 1, 23: 1}
+4159 alpha 2079 beta 4158 d 4158 fac {2: 1, 3: 3, 7: 1, 11: 1}
+8353 alpha 464 beta 4176 d 4176 fac {2: 4, 3: 2, 29: 1}
+21061 alpha 468 beta 2106 d 4212 fac {2: 2, 3: 4, 13: 1}
+4217 alpha 1054 beta 4216 d 4216 fac {2: 3, 17: 1, 31: 1}
+4219 alpha 4218 beta 4218 d 4218 fac {2: 1, 3: 1, 19: 1, 37: 1}
+4231 alpha 2115 beta 4230 d 4230 fac {2: 1, 3: 2, 5: 1, 47: 1}
+4241 alpha 2120 beta 4240 d 4240 fac {2: 4, 5: 1, 53: 1}
+4261 alpha 4260 beta 2130 d 4260 fac {2: 2, 3: 1, 5: 1, 71: 1}
+8521 alpha 4260 beta 1065 d 4260 fac {2: 2, 3: 1, 5: 1, 71: 1}
+12799 alpha 2133 beta 4266 d 4266 fac {2: 1, 3: 3, 79: 1}
+4289 alpha 1072 beta 4288 d 4288 fac {2: 6, 67: 1}
+8641 alpha 4320 beta 2160 d 4320 fac {2: 5, 3: 3, 5: 1}
+12973 alpha 4324 beta 2162 d 4324 fac {2: 2, 23: 1, 47: 1}
+8663 alpha 4331 beta 4331 d 4331 fac {61: 1, 71: 1}
+4357 alpha 4356 beta 198 d 4356 fac {2: 2, 3: 2, 11: 2}
+8713 alpha 363 beta 4356 d 4356 fac {2: 2, 3: 2, 11: 2}
+8737 alpha 4368 beta 182 d 4368 fac {2: 4, 3: 1, 7: 1, 13: 1}
+17497 alpha 4374 beta 729 d 4374 fac {2: 1, 3: 7}
+8761 alpha 365 beta 4380 d 4380 fac {2: 2, 3: 1, 5: 1, 73: 1}
+8807 alpha 4403 beta 4403 d 4403 fac {7: 1, 17: 1, 37: 1}
+4409 alpha 551 beta 4408 d 4408 fac {2: 3, 19: 1, 29: 1}
+4421 alpha 340 beta 4420 d 4420 fac {2: 2, 5: 1, 13: 1, 17: 1}
+4423 alpha 737 beta 4422 d 4422 fac {2: 1, 3: 1, 11: 1, 67: 1}
+4447 alpha 2223 beta 4446 d 4446 fac {2: 1, 3: 2, 13: 1, 19: 1}
+4481 alpha 560 beta 4480 d 4480 fac {2: 7, 5: 1, 7: 1}
+4483 alpha 4482 beta 1494 d 4482 fac {2: 1, 3: 3, 83: 1}
+17929 alpha 4482 beta 4482 d 4482 fac {2: 1, 3: 3, 83: 1}
+71761 alpha 1495 beta 4485 d 4485 fac {3: 1, 5: 1, 13: 1, 23: 1}
+9001 alpha 2250 beta 1500 d 4500 fac {2: 2, 3: 2, 5: 3}
+4523 alpha 266 beta 2261 d 4522 fac {2: 1, 7: 1, 17: 1, 19: 1}
+9049 alpha 4524 beta 4524 d 4524 fac {2: 2, 3: 1, 13: 1, 29: 1}
+4591 alpha 2295 beta 270 d 4590 fac {2: 1, 3: 3, 5: 1, 17: 1}
+4603 alpha 4602 beta 4602 d 4602 fac {2: 1, 3: 1, 13: 1, 59: 1}
+23011 alpha 4602 beta 1534 d 4602 fac {2: 1, 3: 1, 13: 1, 59: 1}
+18433 alpha 2304 beta 4608 d 4608 fac {2: 9, 3: 2}
+4621 alpha 4620 beta 2310 d 4620 fac {2: 2, 3: 1, 5: 1, 7: 1, 11: 1}
+55441 alpha 385 beta 4620 d 4620 fac {2: 2, 3: 1, 5: 1, 7: 1, 11: 1}
+4637 alpha 4636 beta 4636 d 4636 fac {2: 2, 19: 1, 61: 1}
+4649 alpha 2324 beta 4648 d 4648 fac {2: 3, 7: 1, 83: 1}
+4651 alpha 1550 beta 4650 d 4650 fac {2: 1, 3: 1, 5: 2, 31: 1}
+9311 alpha 4655 beta 4655 d 4655 fac {5: 1, 7: 2, 19: 1}
+4663 alpha 777 beta 4662 d 4662 fac {2: 1, 3: 2, 7: 1, 37: 1}
+4673 alpha 2336 beta 4672 d 4672 fac {2: 6, 73: 1}
+37489 alpha 4686 beta 2343 d 4686 fac {2: 1, 3: 1, 11: 1, 71: 1}
+4691 alpha 4690 beta 2345 d 4690 fac {2: 1, 5: 1, 7: 1, 67: 1}
+9431 alpha 943 beta 4715 d 4715 fac {5: 1, 23: 1, 41: 1}
+4721 alpha 295 beta 944 d 4720 fac {2: 4, 5: 1, 59: 1}
+4733 alpha 364 beta 676 d 4732 fac {2: 2, 7: 1, 13: 2}
+14197 alpha 4732 beta 2366 d 4732 fac {2: 2, 7: 1, 13: 2}
+4759 alpha 793 beta 4758 d 4758 fac {2: 1, 3: 1, 13: 1, 61: 1}
+4789 alpha 4788 beta 2394 d 4788 fac {2: 2, 3: 2, 7: 1, 19: 1}
+4817 alpha 1204 beta 4816 d 4816 fac {2: 4, 7: 1, 43: 1}
+9649 alpha 402 beta 4824 d 4824 fac {2: 3, 3: 2, 67: 1}
+4831 alpha 2415 beta 4830 d 4830 fac {2: 1, 3: 1, 5: 1, 7: 1, 23: 1}
+91961 alpha 484 beta 4840 d 4840 fac {2: 3, 5: 1, 11: 2}
+4861 alpha 972 beta 1215 d 4860 fac {2: 2, 3: 5, 5: 1}
+9721 alpha 810 beta 4860 d 4860 fac {2: 2, 3: 5, 5: 1}
+19441 alpha 4860 beta 54 d 4860 fac {2: 2, 3: 5, 5: 1}
+4877 alpha 4876 beta 4876 d 4876 fac {2: 2, 23: 1, 53: 1}
+9769 alpha 1221 beta 444 d 4884 fac {2: 2, 3: 1, 11: 1, 37: 1}
+4889 alpha 2444 beta 4888 d 4888 fac {2: 3, 13: 1, 47: 1}
+4903 alpha 2451 beta 4902 d 4902 fac {2: 1, 3: 1, 19: 1, 43: 1}
+53923 alpha 4902 beta 114 d 4902 fac {2: 1, 3: 1, 19: 1, 43: 1}
+4931 alpha 986 beta 2465 d 4930 fac {2: 1, 5: 1, 17: 1, 29: 1}
+4951 alpha 2475 beta 330 d 4950 fac {2: 1, 3: 2, 5: 2, 11: 1}
+4957 alpha 4956 beta 413 d 4956 fac {2: 2, 3: 1, 7: 1, 59: 1}
+4999 alpha 357 beta 4998 d 4998 fac {2: 1, 3: 1, 7: 2, 17: 1}
+19993 alpha 4998 beta 714 d 4998 fac {2: 1, 3: 1, 7: 2, 17: 1}
+5003 alpha 5002 beta 2501 d 5002 fac {2: 1, 41: 1, 61: 1}
+5023 alpha 2511 beta 5022 d 5022 fac {2: 1, 3: 4, 31: 1}
+10151 alpha 5075 beta 5075 d 5075 fac {5: 2, 7: 1, 29: 1}
+5077 alpha 5076 beta 846 d 5076 fac {2: 2, 3: 3, 47: 1}
+5101 alpha 1700 beta 1275 d 5100 fac {2: 2, 3: 1, 5: 2, 17: 1}
+5107 alpha 5106 beta 138 d 5106 fac {2: 1, 3: 1, 23: 1, 37: 1}
+71569 alpha 5112 beta 1704 d 5112 fac {2: 3, 3: 2, 71: 1}
+10271 alpha 5135 beta 1027 d 5135 fac {5: 1, 13: 1, 79: 1}
+5147 alpha 5146 beta 2573 d 5146 fac {2: 1, 31: 1, 83: 1}
+5153 alpha 112 beta 736 d 5152 fac {2: 5, 7: 1, 23: 1}
+10321 alpha 5160 beta 860 d 5160 fac {2: 3, 3: 1, 5: 1, 43: 1}
+20641 alpha 5160 beta 1720 d 5160 fac {2: 3, 3: 1, 5: 1, 43: 1}
+5167 alpha 861 beta 738 d 5166 fac {2: 1, 3: 2, 7: 1, 41: 1}
+5171 alpha 5170 beta 235 d 5170 fac {2: 1, 5: 1, 11: 1, 47: 1}
+10369 alpha 1296 beta 5184 d 5184 fac {2: 6, 3: 4}
+15643 alpha 1738 beta 5214 d 5214 fac {2: 1, 3: 1, 11: 1, 79: 1}
+20857 alpha 66 beta 2607 d 5214 fac {2: 1, 3: 1, 11: 1, 79: 1}
+5227 alpha 5226 beta 1742 d 5226 fac {2: 1, 3: 1, 13: 1, 67: 1}
+15679 alpha 871 beta 5226 d 5226 fac {2: 1, 3: 1, 13: 1, 67: 1}
+5237 alpha 748 beta 5236 d 5236 fac {2: 2, 7: 1, 11: 1, 17: 1}
+47791 alpha 2655 beta 5310 d 5310 fac {2: 1, 3: 2, 5: 1, 59: 1}
+10657 alpha 333 beta 1776 d 5328 fac {2: 4, 3: 2, 37: 1}
+21313 alpha 5328 beta 5328 d 5328 fac {2: 4, 3: 2, 37: 1}
+5333 alpha 5332 beta 5332 d 5332 fac {2: 2, 31: 1, 43: 1}
+5347 alpha 198 beta 5346 d 5346 fac {2: 1, 3: 5, 11: 1}
+10753 alpha 1792 beta 2688 d 5376 fac {2: 8, 3: 1, 7: 1}
+21601 alpha 1080 beta 2700 d 5400 fac {2: 3, 3: 3, 5: 2}
+5407 alpha 2703 beta 5406 d 5406 fac {2: 1, 3: 1, 17: 1, 53: 1}
+5413 alpha 1804 beta 1353 d 5412 fac {2: 2, 3: 1, 11: 1, 41: 1}
+5419 alpha 42 beta 5418 d 5418 fac {2: 1, 3: 2, 7: 1, 43: 1}
+10847 alpha 5423 beta 5423 d 5423 fac {11: 1, 17: 1, 29: 1}
+5441 alpha 544 beta 5440 d 5440 fac {2: 6, 5: 1, 17: 1}
+5479 alpha 2739 beta 5478 d 5478 fac {2: 1, 3: 1, 11: 1, 83: 1}
+21961 alpha 5490 beta 915 d 5490 fac {2: 1, 3: 2, 5: 1, 61: 1}
+5501 alpha 5500 beta 44 d 5500 fac {2: 2, 5: 3, 11: 1}
+5581 alpha 124 beta 2790 d 5580 fac {2: 2, 3: 2, 5: 1, 31: 1}
+11161 alpha 310 beta 5580 d 5580 fac {2: 2, 3: 2, 5: 1, 31: 1}
+11257 alpha 1407 beta 268 d 5628 fac {2: 2, 3: 1, 7: 1, 67: 1}
+5659 alpha 5658 beta 1886 d 5658 fac {2: 1, 3: 1, 23: 1, 41: 1}
+11353 alpha 5676 beta 5676 d 5676 fac {2: 2, 3: 1, 11: 1, 43: 1}
+17029 alpha 516 beta 946 d 5676 fac {2: 2, 3: 1, 11: 1, 43: 1}
+5701 alpha 5700 beta 1425 d 5700 fac {2: 2, 3: 1, 5: 2, 19: 1}
+28621 alpha 1908 beta 2862 d 5724 fac {2: 2, 3: 3, 53: 1}
+11471 alpha 155 beta 5735 d 5735 fac {5: 1, 31: 1, 37: 1}
+5741 alpha 5740 beta 5740 d 5740 fac {2: 2, 5: 1, 7: 1, 41: 1}
+5743 alpha 2871 beta 522 d 5742 fac {2: 1, 3: 2, 11: 1, 29: 1}
+11593 alpha 5796 beta 2898 d 5796 fac {2: 2, 3: 2, 7: 1, 23: 1}
+5801 alpha 2900 beta 5800 d 5800 fac {2: 3, 5: 2, 29: 1}
+5849 alpha 2924 beta 5848 d 5848 fac {2: 3, 17: 1, 43: 1}
+5851 alpha 5850 beta 1950 d 5850 fac {2: 1, 3: 2, 5: 2, 13: 1}
+58631 alpha 5863 beta 5863 d 5863 fac {11: 1, 13: 1, 41: 1}
+35281 alpha 1960 beta 1176 d 5880 fac {2: 3, 3: 1, 5: 1, 7: 2}
+5897 alpha 2948 beta 5896 d 5896 fac {2: 3, 11: 1, 67: 1}
+11831 alpha 5915 beta 5915 d 5915 fac {5: 1, 7: 1, 13: 2}
+11833 alpha 5916 beta 986 d 5916 fac {2: 2, 3: 1, 17: 1, 29: 1}
+35521 alpha 5920 beta 185 d 5920 fac {2: 5, 5: 1, 37: 1}
+5923 alpha 5922 beta 5922 d 5922 fac {2: 1, 3: 2, 7: 1, 47: 1}
+35617 alpha 5936 beta 2968 d 5936 fac {2: 4, 7: 1, 53: 1}
+71233 alpha 5936 beta 5936 d 5936 fac {2: 4, 7: 1, 53: 1}
+11953 alpha 664 beta 2988 d 5976 fac {2: 3, 3: 2, 83: 1}
+5981 alpha 460 beta 5980 d 5980 fac {2: 2, 5: 1, 13: 1, 23: 1}
+47881 alpha 5985 beta 5985 d 5985 fac {3: 2, 5: 1, 7: 1, 19: 1}
+5987 alpha 5986 beta 2993 d 5986 fac {2: 1, 41: 1, 73: 1}
+6007 alpha 1001 beta 6006 d 6006 fac {2: 1, 3: 1, 7: 1, 11: 1, 13: 1}
+30091 alpha 6018 beta 102 d 6018 fac {2: 1, 3: 1, 17: 1, 59: 1}
+12071 alpha 6035 beta 6035 d 6035 fac {5: 1, 17: 1, 71: 1}
+6043 alpha 318 beta 2014 d 6042 fac {2: 1, 3: 1, 19: 1, 53: 1}
+12097 alpha 6048 beta 504 d 6048 fac {2: 5, 3: 3, 7: 1}
+12119 alpha 6059 beta 83 d 6059 fac {73: 1, 83: 1}
+6101 alpha 6100 beta 1220 d 6100 fac {2: 2, 5: 2, 61: 1}
+6133 alpha 2044 beta 3066 d 6132 fac {2: 2, 3: 1, 7: 1, 73: 1}
+12289 alpha 6144 beta 512 d 6144 fac {2: 11, 3: 1}
+6151 alpha 1025 beta 6150 d 6150 fac {2: 1, 3: 1, 5: 2, 41: 1}
+6163 alpha 2054 beta 6162 d 6162 fac {2: 1, 3: 1, 13: 1, 79: 1}
+49297 alpha 237 beta 6162 d 6162 fac {2: 1, 3: 1, 13: 1, 79: 1}
+49369 alpha 6171 beta 363 d 6171 fac {3: 1, 11: 2, 17: 1}
+49417 alpha 6177 beta 2059 d 6177 fac {3: 1, 29: 1, 71: 1}
+6211 alpha 6210 beta 230 d 6210 fac {2: 1, 3: 3, 5: 1, 23: 1}
+24841 alpha 6210 beta 6210 d 6210 fac {2: 1, 3: 3, 5: 1, 23: 1}
+12433 alpha 6216 beta 6216 d 6216 fac {2: 3, 3: 1, 7: 1, 37: 1}
+12503 alpha 329 beta 6251 d 6251 fac {7: 1, 19: 1, 47: 1}
+6257 alpha 3128 beta 6256 d 6256 fac {2: 4, 17: 1, 23: 1}
+6299 alpha 6298 beta 3149 d 6298 fac {2: 1, 47: 1, 67: 1}
+12601 alpha 6300 beta 6300 d 6300 fac {2: 2, 3: 2, 5: 2, 7: 1}
+31721 alpha 793 beta 6344 d 6344 fac {2: 3, 13: 1, 61: 1}
+12721 alpha 1272 beta 6360 d 6360 fac {2: 3, 3: 1, 5: 1, 53: 1}
+76369 alpha 1591 beta 6364 d 6364 fac {2: 2, 37: 1, 43: 1}
+6373 alpha 6372 beta 3186 d 6372 fac {2: 2, 3: 3, 59: 1}
+83071 alpha 3195 beta 1278 d 6390 fac {2: 1, 3: 2, 5: 1, 71: 1}
+6397 alpha 6396 beta 3198 d 6396 fac {2: 2, 3: 1, 13: 1, 41: 1}
+6427 alpha 2142 beta 6426 d 6426 fac {2: 1, 3: 3, 7: 1, 17: 1}
+6449 alpha 806 beta 6448 d 6448 fac {2: 4, 13: 1, 31: 1}
+6451 alpha 2150 beta 6450 d 6450 fac {2: 1, 3: 1, 5: 2, 43: 1}
+6469 alpha 6468 beta 1617 d 6468 fac {2: 2, 3: 1, 7: 2, 11: 1}
+12959 alpha 6479 beta 6479 d 6479 fac {11: 1, 19: 1, 31: 1}
+6491 alpha 6490 beta 3245 d 6490 fac {2: 1, 5: 1, 11: 1, 59: 1}
+19531 alpha 6510 beta 6510 d 6510 fac {2: 1, 3: 1, 5: 1, 7: 1, 31: 1}
+39217 alpha 6536 beta 6536 d 6536 fac {2: 3, 19: 1, 43: 1}
+26209 alpha 2184 beta 6552 d 6552 fac {2: 3, 3: 2, 7: 1, 13: 1}
+19699 alpha 6566 beta 6566 d 6566 fac {2: 1, 7: 2, 67: 1}
+6571 alpha 1314 beta 6570 d 6570 fac {2: 1, 3: 2, 5: 1, 73: 1}
+13177 alpha 2196 beta 1647 d 6588 fac {2: 2, 3: 3, 61: 1}
+13249 alpha 6624 beta 6624 d 6624 fac {2: 5, 3: 2, 23: 1}
+26497 alpha 2208 beta 3312 d 6624 fac {2: 5, 3: 2, 23: 1}
+6637 alpha 6636 beta 1106 d 6636 fac {2: 2, 3: 1, 7: 1, 79: 1}
+6661 alpha 2220 beta 1665 d 6660 fac {2: 2, 3: 2, 5: 1, 37: 1}
+46649 alpha 3332 beta 6664 d 6664 fac {2: 3, 7: 2, 17: 1}
+6689 alpha 836 beta 6688 d 6688 fac {2: 5, 11: 1, 19: 1}
+6701 alpha 6700 beta 1340 d 6700 fac {2: 2, 5: 2, 67: 1}
+6709 alpha 6708 beta 1118 d 6708 fac {2: 2, 3: 1, 13: 1, 43: 1}
+13417 alpha 1677 beta 6708 d 6708 fac {2: 2, 3: 1, 13: 1, 43: 1}
+6733 alpha 6732 beta 1683 d 6732 fac {2: 2, 3: 2, 11: 1, 17: 1}
+6761 alpha 1690 beta 6760 d 6760 fac {2: 3, 5: 1, 13: 2}
+6763 alpha 6762 beta 6762 d 6762 fac {2: 1, 3: 1, 7: 2, 23: 1}
+13537 alpha 6768 beta 6768 d 6768 fac {2: 4, 3: 2, 47: 1}
+20359 alpha 3393 beta 754 d 6786 fac {2: 1, 3: 2, 13: 1, 29: 1}
+13633 alpha 1704 beta 2272 d 6816 fac {2: 5, 3: 1, 71: 1}
+6833 alpha 3416 beta 6832 d 6832 fac {2: 4, 7: 1, 61: 1}
+13681 alpha 6840 beta 2280 d 6840 fac {2: 3, 3: 2, 5: 1, 19: 1}
+13729 alpha 6864 beta 208 d 6864 fac {2: 4, 3: 1, 11: 1, 13: 1}
+6883 alpha 6882 beta 62 d 6882 fac {2: 1, 3: 1, 31: 1, 37: 1}
+82657 alpha 3444 beta 2296 d 6888 fac {2: 3, 3: 1, 7: 1, 41: 1}
+20707 alpha 6902 beta 6902 d 6902 fac {2: 1, 7: 1, 17: 1, 29: 1}
+6917 alpha 6916 beta 6916 d 6916 fac {2: 2, 7: 1, 13: 1, 19: 1}
+13873 alpha 6936 beta 3468 d 6936 fac {2: 3, 3: 1, 17: 2}
+83233 alpha 3468 beta 6936 d 6936 fac {2: 3, 3: 1, 17: 2}
+13921 alpha 3480 beta 240 d 6960 fac {2: 4, 3: 1, 5: 1, 29: 1}
+6971 alpha 6970 beta 205 d 6970 fac {2: 1, 5: 1, 17: 1, 41: 1}
+6997 alpha 2332 beta 1749 d 6996 fac {2: 2, 3: 1, 11: 1, 53: 1}
+7001 alpha 500 beta 7000 d 7000 fac {2: 3, 5: 3, 7: 1}
+7019 alpha 7018 beta 3509 d 7018 fac {2: 1, 11: 2, 29: 1}
+7039 alpha 3519 beta 7038 d 7038 fac {2: 1, 3: 2, 17: 1, 23: 1}
+7069 alpha 7068 beta 589 d 7068 fac {2: 2, 3: 1, 19: 1, 31: 1}
+28393 alpha 1183 beta 546 d 7098 fac {2: 1, 3: 1, 7: 1, 13: 2}
+28513 alpha 7128 beta 1188 d 7128 fac {2: 3, 3: 4, 11: 1}
+64171 alpha 7130 beta 7130 d 7130 fac {2: 1, 5: 1, 23: 1, 31: 1}
+14281 alpha 2380 beta 3570 d 7140 fac {2: 2, 3: 1, 5: 1, 7: 1, 17: 1}
+14327 alpha 551 beta 247 d 7163 fac {13: 1, 19: 1, 29: 1}
+7193 alpha 3596 beta 7192 d 7192 fac {2: 3, 29: 1, 31: 1}
+7237 alpha 7236 beta 1809 d 7236 fac {2: 2, 3: 3, 67: 1}
+7243 alpha 7242 beta 7242 d 7242 fac {2: 1, 3: 1, 17: 1, 71: 1}
+7253 alpha 7252 beta 7252 d 7252 fac {2: 2, 7: 2, 37: 1}
+29017 alpha 2418 beta 7254 d 7254 fac {2: 1, 3: 2, 13: 1, 31: 1}
+14519 alpha 7259 beta 7259 d 7259 fac {7: 1, 17: 1, 61: 1}
+7309 alpha 1044 beta 3654 d 7308 fac {2: 2, 3: 2, 7: 1, 29: 1}
+7333 alpha 2444 beta 39 d 7332 fac {2: 2, 3: 1, 13: 1, 47: 1}
+7351 alpha 525 beta 2450 d 7350 fac {2: 1, 3: 1, 5: 2, 7: 2}
+7411 alpha 7410 beta 7410 d 7410 fac {2: 1, 3: 1, 5: 1, 13: 1, 19: 1}
+29761 alpha 744 beta 2480 d 7440 fac {2: 4, 3: 1, 5: 1, 31: 1}
+14951 alpha 115 beta 7475 d 7475 fac {5: 2, 13: 1, 23: 1}
+7481 alpha 1870 beta 440 d 7480 fac {2: 3, 5: 1, 11: 1, 17: 1}
+7541 alpha 7540 beta 7540 d 7540 fac {2: 2, 5: 1, 13: 1, 29: 1}
+7547 alpha 7546 beta 3773 d 7546 fac {2: 1, 7: 3, 11: 1}
+7549 alpha 7548 beta 3774 d 7548 fac {2: 2, 3: 1, 17: 1, 37: 1}
+30241 alpha 540 beta 1512 d 7560 fac {2: 3, 3: 3, 5: 1, 7: 1}
+7591 alpha 3795 beta 506 d 7590 fac {2: 1, 3: 1, 5: 1, 11: 1, 23: 1}
+30529 alpha 7632 beta 3816 d 7632 fac {2: 4, 3: 2, 53: 1}
+15289 alpha 637 beta 7644 d 7644 fac {2: 2, 3: 1, 7: 2, 13: 1}
+15313 alpha 3828 beta 2552 d 7656 fac {2: 3, 3: 1, 11: 1, 29: 1}
+7669 alpha 7668 beta 639 d 7668 fac {2: 2, 3: 3, 71: 1}
+7687 alpha 3843 beta 854 d 7686 fac {2: 1, 3: 2, 7: 1, 61: 1}
+23143 alpha 3857 beta 7714 d 7714 fac {2: 1, 7: 1, 19: 1, 29: 1}
+7723 alpha 2574 beta 7722 d 7722 fac {2: 1, 3: 3, 11: 1, 13: 1}
+7741 alpha 2580 beta 1935 d 7740 fac {2: 2, 3: 2, 5: 1, 43: 1}
+38861 alpha 7772 beta 7772 d 7772 fac {2: 2, 29: 1, 67: 1}
+7789 alpha 7788 beta 3894 d 7788 fac {2: 2, 3: 1, 11: 1, 59: 1}
+31249 alpha 868 beta 558 d 7812 fac {2: 2, 3: 2, 7: 1, 31: 1}
+7841 alpha 1960 beta 1120 d 7840 fac {2: 5, 5: 1, 7: 2}
+7867 alpha 874 beta 7866 d 7866 fac {2: 1, 3: 2, 19: 1, 23: 1}
+7901 alpha 7900 beta 7900 d 7900 fac {2: 2, 5: 2, 79: 1}
+63241 alpha 2635 beta 7905 d 7905 fac {3: 1, 5: 1, 17: 1, 31: 1}
+7907 alpha 7906 beta 3953 d 7906 fac {2: 1, 59: 1, 67: 1}
+7937 alpha 3968 beta 7936 d 7936 fac {2: 8, 31: 1}
+15887 alpha 7943 beta 611 d 7943 fac {13: 2, 47: 1}
+7951 alpha 3975 beta 2650 d 7950 fac {2: 1, 3: 1, 5: 2, 53: 1}
+15937 alpha 2656 beta 996 d 7968 fac {2: 5, 3: 1, 83: 1}
+63841 alpha 798 beta 7980 d 7980 fac {2: 2, 3: 1, 5: 1, 7: 1, 19: 1}
+8009 alpha 4004 beta 8008 d 8008 fac {2: 3, 7: 1, 11: 1, 13: 1}
+24091 alpha 8030 beta 8030 d 8030 fac {2: 1, 5: 1, 11: 1, 73: 1}
+8053 alpha 8052 beta 671 d 8052 fac {2: 2, 3: 1, 11: 1, 61: 1}
+8059 alpha 2686 beta 8058 d 8058 fac {2: 1, 3: 1, 17: 1, 79: 1}
+32233 alpha 8058 beta 2686 d 8058 fac {2: 1, 3: 1, 17: 1, 79: 1}
+8093 alpha 8092 beta 8092 d 8092 fac {2: 2, 7: 1, 17: 2}
+8101 alpha 100 beta 810 d 8100 fac {2: 2, 3: 4, 5: 2}
+40591 alpha 1353 beta 8118 d 8118 fac {2: 1, 3: 2, 11: 1, 41: 1}
+24421 alpha 1628 beta 2035 d 8140 fac {2: 2, 5: 1, 11: 1, 37: 1}
+8171 alpha 8170 beta 4085 d 8170 fac {2: 1, 5: 1, 19: 1, 43: 1}
+8179 alpha 8178 beta 8178 d 8178 fac {2: 1, 3: 1, 29: 1, 47: 1}
+16369 alpha 2728 beta 4092 d 8184 fac {2: 3, 3: 1, 11: 1, 31: 1}
+24571 alpha 8190 beta 8190 d 8190 fac {2: 1, 3: 2, 5: 1, 7: 1, 13: 1}
+16417 alpha 2052 beta 8208 d 8208 fac {2: 4, 3: 3, 19: 1}
+8237 alpha 8236 beta 8236 d 8236 fac {2: 2, 29: 1, 71: 1}
+8263 alpha 4131 beta 8262 d 8262 fac {2: 1, 3: 5, 17: 1}
+8269 alpha 8268 beta 4134 d 8268 fac {2: 2, 3: 1, 13: 1, 53: 1}
+33073 alpha 8268 beta 2067 d 8268 fac {2: 2, 3: 1, 13: 1, 53: 1}
+8273 alpha 2068 beta 8272 d 8272 fac {2: 4, 11: 1, 47: 1}
+16561 alpha 2760 beta 8280 d 8280 fac {2: 3, 3: 2, 5: 1, 23: 1}
+8297 alpha 4148 beta 8296 d 8296 fac {2: 3, 17: 1, 61: 1}
+16607 alpha 8303 beta 8303 d 8303 fac {19: 2, 23: 1}
+8317 alpha 308 beta 594 d 8316 fac {2: 2, 3: 3, 7: 1, 11: 1}
+16729 alpha 697 beta 8364 d 8364 fac {2: 2, 3: 1, 17: 1, 41: 1}
+8419 alpha 2806 beta 8418 d 8418 fac {2: 1, 3: 1, 23: 1, 61: 1}
+8429 alpha 8428 beta 8428 d 8428 fac {2: 2, 7: 2, 43: 1}
+8443 alpha 8442 beta 8442 d 8442 fac {2: 1, 3: 2, 7: 1, 67: 1}
+8461 alpha 1692 beta 1410 d 8460 fac {2: 2, 3: 2, 5: 1, 47: 1}
+8467 alpha 8466 beta 8466 d 8466 fac {2: 1, 3: 1, 17: 1, 83: 1}
+16993 alpha 8496 beta 4248 d 8496 fac {2: 4, 3: 2, 59: 1}
+8501 alpha 1700 beta 500 d 8500 fac {2: 2, 5: 3, 17: 1}
+8513 alpha 4256 beta 448 d 8512 fac {2: 6, 7: 1, 19: 1}
+17041 alpha 2840 beta 8520 d 8520 fac {2: 3, 3: 1, 5: 1, 71: 1}
+8527 alpha 4263 beta 2842 d 8526 fac {2: 1, 3: 1, 7: 2, 29: 1}
+68209 alpha 4263 beta 8526 d 8526 fac {2: 1, 3: 1, 7: 2, 29: 1}
+25621 alpha 8540 beta 2135 d 8540 fac {2: 2, 5: 1, 7: 1, 61: 1}
+8581 alpha 660 beta 1430 d 8580 fac {2: 2, 3: 1, 5: 1, 11: 1, 13: 1}
+17183 alpha 8591 beta 781 d 8591 fac {11: 2, 71: 1}
+8693 alpha 8692 beta 8692 d 8692 fac {2: 2, 41: 1, 53: 1}
+52153 alpha 8692 beta 4346 d 8692 fac {2: 2, 41: 1, 53: 1}
+26083 alpha 8694 beta 8694 d 8694 fac {2: 1, 3: 3, 7: 1, 23: 1}
+34849 alpha 8712 beta 484 d 8712 fac {2: 3, 3: 2, 11: 2}
+8741 alpha 8740 beta 8740 d 8740 fac {2: 2, 5: 1, 19: 1, 23: 1}
+17569 alpha 8784 beta 976 d 8784 fac {2: 4, 3: 2, 61: 1}
+8821 alpha 8820 beta 4410 d 8820 fac {2: 2, 3: 2, 5: 1, 7: 2}
+8849 alpha 4424 beta 8848 d 8848 fac {2: 4, 7: 1, 79: 1}
+17713 alpha 8856 beta 1476 d 8856 fac {2: 3, 3: 3, 41: 1}
+8867 alpha 8866 beta 4433 d 8866 fac {2: 1, 11: 1, 13: 1, 31: 1}
+8933 alpha 8932 beta 1276 d 8932 fac {2: 2, 7: 1, 11: 1, 29: 1}
+26893 alpha 8964 beta 4482 d 8964 fac {2: 2, 3: 3, 83: 1}
+8969 alpha 1121 beta 8968 d 8968 fac {2: 3, 19: 1, 59: 1}
+8971 alpha 8970 beta 8970 d 8970 fac {2: 1, 3: 1, 5: 1, 13: 1, 23: 1}
+9007 alpha 4503 beta 9006 d 9006 fac {2: 1, 3: 1, 19: 1, 79: 1}
+9011 alpha 9010 beta 901 d 9010 fac {2: 1, 5: 1, 17: 1, 53: 1}
+9029 alpha 9028 beta 9028 d 9028 fac {2: 2, 37: 1, 61: 1}
+18097 alpha 9048 beta 9048 d 9048 fac {2: 3, 3: 1, 13: 1, 29: 1}
+9103 alpha 4551 beta 3034 d 9102 fac {2: 1, 3: 1, 37: 1, 41: 1}
+18217 alpha 828 beta 9108 d 9108 fac {2: 2, 3: 2, 11: 1, 23: 1}
+9127 alpha 4563 beta 9126 d 9126 fac {2: 1, 3: 3, 13: 2}
+9151 alpha 4575 beta 9150 d 9150 fac {2: 1, 3: 1, 5: 2, 61: 1}
+73417 alpha 399 beta 9177 d 9177 fac {3: 1, 7: 1, 19: 1, 23: 1}
+9181 alpha 9180 beta 1530 d 9180 fac {2: 2, 3: 3, 5: 1, 17: 1}
+27541 alpha 1836 beta 4590 d 9180 fac {2: 2, 3: 3, 5: 1, 17: 1}
+9199 alpha 4599 beta 9198 d 9198 fac {2: 1, 3: 2, 7: 1, 73: 1}
+18481 alpha 2310 beta 280 d 9240 fac {2: 3, 3: 1, 5: 1, 7: 1, 11: 1}
+9281 alpha 1160 beta 9280 d 9280 fac {2: 6, 5: 1, 29: 1}
+9283 alpha 9282 beta 9282 d 9282 fac {2: 1, 3: 1, 7: 1, 13: 1, 17: 1}
+9323 alpha 9322 beta 4661 d 9322 fac {2: 1, 59: 1, 79: 1}
+9349 alpha 9348 beta 4674 d 9348 fac {2: 2, 3: 1, 19: 1, 41: 1}
+9397 alpha 9396 beta 4698 d 9396 fac {2: 2, 3: 4, 29: 1}
+18793 alpha 3132 beta 2349 d 9396 fac {2: 2, 3: 4, 29: 1}
+37633 alpha 9408 beta 4704 d 9408 fac {2: 6, 3: 1, 7: 2}
+18911 alpha 9455 beta 9455 d 9455 fac {5: 1, 31: 1, 61: 1}
+9461 alpha 1892 beta 9460 d 9460 fac {2: 2, 5: 1, 11: 1, 43: 1}
+9463 alpha 1577 beta 9462 d 9462 fac {2: 1, 3: 1, 19: 1, 83: 1}
+9473 alpha 2368 beta 9472 d 9472 fac {2: 8, 37: 1}
+9491 alpha 9490 beta 4745 d 9490 fac {2: 1, 5: 1, 13: 1, 73: 1}
+19009 alpha 9504 beta 352 d 9504 fac {2: 5, 3: 3, 11: 1}
+9521 alpha 476 beta 9520 d 9520 fac {2: 4, 5: 1, 7: 1, 17: 1}
+19081 alpha 3180 beta 9540 d 9540 fac {2: 2, 3: 2, 5: 1, 53: 1}
+9547 alpha 9546 beta 9546 d 9546 fac {2: 1, 3: 1, 37: 1, 43: 1}
+9629 alpha 9628 beta 9628 d 9628 fac {2: 2, 29: 1, 83: 1}
+57793 alpha 4816 beta 1376 d 9632 fac {2: 5, 7: 1, 43: 1}
+9661 alpha 9660 beta 345 d 9660 fac {2: 2, 3: 1, 5: 1, 7: 1, 23: 1}
+9677 alpha 9676 beta 9676 d 9676 fac {2: 2, 41: 1, 59: 1}
+19489 alpha 9744 beta 112 d 9744 fac {2: 4, 3: 1, 7: 1, 29: 1}
+77977 alpha 9747 beta 9747 d 9747 fac {3: 3, 19: 2}
+9803 alpha 9802 beta 4901 d 9802 fac {2: 1, 13: 2, 29: 1}
+19609 alpha 9804 beta 3268 d 9804 fac {2: 2, 3: 1, 19: 1, 43: 1}
+9829 alpha 1404 beta 2457 d 9828 fac {2: 2, 3: 3, 7: 1, 13: 1}
+19681 alpha 3280 beta 9840 d 9840 fac {2: 4, 3: 1, 5: 1, 41: 1}
+9857 alpha 4928 beta 896 d 9856 fac {2: 7, 7: 1, 11: 1}
+9859 alpha 9858 beta 3286 d 9858 fac {2: 1, 3: 1, 31: 1, 53: 1}
+9871 alpha 4935 beta 9870 d 9870 fac {2: 1, 3: 1, 5: 1, 7: 1, 47: 1}
+19751 alpha 9875 beta 9875 d 9875 fac {5: 3, 79: 1}
+9883 alpha 9882 beta 9882 d 9882 fac {2: 1, 3: 4, 61: 1}
+49451 alpha 1978 beta 4945 d 9890 fac {2: 1, 5: 1, 23: 1, 43: 1}
+9901 alpha 9900 beta 825 d 9900 fac {2: 2, 3: 2, 5: 2, 11: 1}
+19801 alpha 9900 beta 3300 d 9900 fac {2: 2, 3: 2, 5: 2, 11: 1}
+9923 alpha 9922 beta 4961 d 9922 fac {2: 1, 11: 2, 41: 1}
+9929 alpha 292 beta 9928 d 9928 fac {2: 3, 17: 1, 73: 1}
+9941 alpha 9940 beta 1420 d 9940 fac {2: 2, 5: 1, 7: 1, 71: 1}
+29863 alpha 1659 beta 9954 d 9954 fac {2: 1, 3: 2, 7: 1, 79: 1}
+39841 alpha 4980 beta 9960 d 9960 fac {2: 3, 3: 1, 5: 1, 83: 1}
+20089 alpha 5022 beta 10044 d 10044 fac {2: 2, 3: 4, 31: 1}
+40177 alpha 10044 beta 10044 d 10044 fac {2: 2, 3: 4, 31: 1}
+30187 alpha 10062 beta 10062 d 10062 fac {2: 1, 3: 2, 13: 1, 43: 1}
+20161 alpha 10080 beta 2016 d 10080 fac {2: 5, 3: 2, 5: 1, 7: 1}
+10099 alpha 10098 beta 10098 d 10098 fac {2: 1, 3: 3, 11: 1, 17: 1}
+10141 alpha 10140 beta 78 d 10140 fac {2: 2, 3: 1, 5: 1, 13: 2}
+60913 alpha 10152 beta 10152 d 10152 fac {2: 3, 3: 3, 47: 1}
+10169 alpha 164 beta 10168 d 10168 fac {2: 3, 31: 1, 41: 1}
+20353 alpha 2544 beta 10176 d 10176 fac {2: 6, 3: 1, 53: 1}
+10193 alpha 5096 beta 10192 d 10192 fac {2: 4, 7: 2, 13: 1}
+20399 alpha 1457 beta 217 d 10199 fac {7: 1, 31: 1, 47: 1}
+40993 alpha 10248 beta 5124 d 10248 fac {2: 3, 3: 1, 7: 1, 61: 1}
+20521 alpha 2565 beta 10260 d 10260 fac {2: 2, 3: 3, 5: 1, 19: 1}
+61561 alpha 10260 beta 2052 d 10260 fac {2: 2, 3: 3, 5: 1, 19: 1}
+10267 alpha 10266 beta 3422 d 10266 fac {2: 1, 3: 1, 29: 1, 59: 1}
+10333 alpha 1148 beta 2583 d 10332 fac {2: 2, 3: 2, 7: 1, 41: 1}
+10337 alpha 1292 beta 10336 d 10336 fac {2: 5, 17: 1, 19: 1}
+31219 alpha 10406 beta 10406 d 10406 fac {2: 1, 11: 2, 43: 1}
+62497 alpha 217 beta 10416 d 10416 fac {2: 4, 3: 1, 7: 1, 31: 1}
+83449 alpha 10431 beta 3477 d 10431 fac {3: 2, 19: 1, 61: 1}
+20879 alpha 10439 beta 803 d 10439 fac {11: 1, 13: 1, 73: 1}
+41761 alpha 5220 beta 1160 d 10440 fac {2: 3, 3: 2, 5: 1, 29: 1}
+10453 alpha 804 beta 5226 d 10452 fac {2: 2, 3: 1, 13: 1, 67: 1}
+10459 alpha 10458 beta 1162 d 10458 fac {2: 1, 3: 2, 7: 1, 83: 1}
+10501 alpha 10500 beta 5250 d 10500 fac {2: 2, 3: 1, 5: 3, 7: 1}
+21001 alpha 3500 beta 10500 d 10500 fac {2: 2, 3: 1, 5: 3, 7: 1}
+10529 alpha 5264 beta 10528 d 10528 fac {2: 5, 7: 1, 47: 1}
+10531 alpha 3510 beta 10530 d 10530 fac {2: 1, 3: 4, 5: 1, 13: 1}
+21121 alpha 10560 beta 10560 d 10560 fac {2: 6, 3: 1, 5: 1, 11: 1}
+21169 alpha 504 beta 5292 d 10584 fac {2: 3, 3: 3, 7: 2}
+84673 alpha 1176 beta 378 d 10584 fac {2: 3, 3: 3, 7: 2}
+10601 alpha 5300 beta 10600 d 10600 fac {2: 3, 5: 2, 53: 1}
+42433 alpha 10608 beta 10608 d 10608 fac {2: 4, 3: 1, 13: 1, 17: 1}
+10627 alpha 1518 beta 462 d 10626 fac {2: 1, 3: 1, 7: 1, 11: 1, 23: 1}
+10711 alpha 1071 beta 10710 d 10710 fac {2: 1, 3: 2, 5: 1, 7: 1, 17: 1}
+21433 alpha 2679 beta 3572 d 10716 fac {2: 2, 3: 1, 19: 1, 47: 1}
+10739 alpha 1534 beta 5369 d 10738 fac {2: 1, 7: 1, 13: 1, 59: 1}
+21529 alpha 1794 beta 10764 d 10764 fac {2: 2, 3: 2, 13: 1, 23: 1}
+10781 alpha 2156 beta 980 d 10780 fac {2: 2, 5: 1, 7: 2, 11: 1}
+10789 alpha 10788 beta 5394 d 10788 fac {2: 2, 3: 1, 29: 1, 31: 1}
+21649 alpha 10824 beta 2706 d 10824 fac {2: 3, 3: 1, 11: 1, 41: 1}
+10831 alpha 5415 beta 3610 d 10830 fac {2: 1, 3: 1, 5: 1, 19: 2}
+10837 alpha 10836 beta 5418 d 10836 fac {2: 2, 3: 2, 7: 1, 43: 1}
+21673 alpha 2709 beta 10836 d 10836 fac {2: 2, 3: 2, 7: 1, 43: 1}
+10891 alpha 10890 beta 3630 d 10890 fac {2: 1, 3: 2, 5: 1, 11: 2}
+10903 alpha 1817 beta 10902 d 10902 fac {2: 1, 3: 1, 23: 1, 79: 1}
+10949 alpha 10948 beta 10948 d 10948 fac {2: 2, 7: 1, 17: 1, 23: 1}
+99181 alpha 2204 beta 2755 d 11020 fac {2: 2, 5: 1, 19: 1, 29: 1}
+22079 alpha 11039 beta 11039 d 11039 fac {7: 1, 19: 1, 83: 1}
+11071 alpha 5535 beta 11070 d 11070 fac {2: 1, 3: 3, 5: 1, 41: 1}
+22153 alpha 11076 beta 11076 d 11076 fac {2: 2, 3: 1, 13: 1, 71: 1}
+11093 alpha 11092 beta 11092 d 11092 fac {2: 2, 47: 1, 59: 1}
+11131 alpha 11130 beta 11130 d 11130 fac {2: 1, 3: 1, 5: 1, 7: 1, 53: 1}
+22273 alpha 11136 beta 928 d 11136 fac {2: 7, 3: 1, 29: 1}
+56101 alpha 2244 beta 2805 d 11220 fac {2: 2, 3: 1, 5: 1, 11: 1, 17: 1}
+67537 alpha 11256 beta 5628 d 11256 fac {2: 3, 3: 1, 7: 1, 67: 1}
+33811 alpha 11270 beta 11270 d 11270 fac {2: 1, 5: 1, 7: 2, 23: 1}
+11287 alpha 627 beta 11286 d 11286 fac {2: 1, 3: 3, 11: 1, 19: 1}
+11311 alpha 5655 beta 11310 d 11310 fac {2: 1, 3: 1, 5: 1, 13: 1, 29: 1}
+11317 alpha 11316 beta 2829 d 11316 fac {2: 2, 3: 1, 23: 1, 41: 1}
+22679 alpha 11339 beta 11339 d 11339 fac {17: 1, 23: 1, 29: 1}
+11369 alpha 5684 beta 11368 d 11368 fac {2: 3, 7: 2, 29: 1}
+22751 alpha 11375 beta 11375 d 11375 fac {5: 3, 7: 1, 13: 1}
+68449 alpha 713 beta 11408 d 11408 fac {2: 4, 23: 1, 31: 1}
+45697 alpha 1428 beta 224 d 11424 fac {2: 5, 3: 1, 7: 1, 17: 1}
+11467 alpha 1638 beta 1274 d 11466 fac {2: 1, 3: 2, 7: 2, 13: 1}
+34501 alpha 11500 beta 5750 d 11500 fac {2: 2, 5: 3, 23: 1}
+11503 alpha 5751 beta 11502 d 11502 fac {2: 1, 3: 4, 71: 1}
+23041 alpha 480 beta 11520 d 11520 fac {2: 8, 3: 2, 5: 1}
+92737 alpha 63 beta 1656 d 11592 fac {2: 3, 3: 2, 7: 1, 23: 1}
+11621 alpha 11620 beta 2324 d 11620 fac {2: 2, 5: 1, 7: 1, 83: 1}
+11657 alpha 1457 beta 11656 d 11656 fac {2: 3, 31: 1, 47: 1}
+11681 alpha 5840 beta 11680 d 11680 fac {2: 5, 5: 1, 73: 1}
+11701 alpha 2340 beta 2925 d 11700 fac {2: 2, 3: 2, 5: 2, 13: 1}
+11719 alpha 5859 beta 3906 d 11718 fac {2: 1, 3: 3, 7: 1, 31: 1}
+11731 alpha 3910 beta 11730 d 11730 fac {2: 1, 3: 1, 5: 1, 17: 1, 23: 1}
+11777 alpha 2944 beta 11776 d 11776 fac {2: 9, 23: 1}
+11801 alpha 1475 beta 11800 d 11800 fac {2: 3, 5: 2, 59: 1}
+11827 alpha 11826 beta 3942 d 11826 fac {2: 1, 3: 4, 73: 1}
+23689 alpha 11844 beta 1692 d 11844 fac {2: 2, 3: 2, 7: 1, 47: 1}
+35803 alpha 3978 beta 11934 d 11934 fac {2: 1, 3: 3, 13: 1, 17: 1}
+11969 alpha 2992 beta 11968 d 11968 fac {2: 6, 11: 1, 17: 1}
+23977 alpha 1998 beta 11988 d 11988 fac {2: 2, 3: 4, 37: 1}
+24001 alpha 12000 beta 4000 d 12000 fac {2: 5, 3: 1, 5: 3}
+24071 alpha 12035 beta 12035 d 12035 fac {5: 1, 29: 1, 83: 1}
+12037 alpha 708 beta 3009 d 12036 fac {2: 2, 3: 1, 17: 1, 59: 1}
+12041 alpha 1505 beta 12040 d 12040 fac {2: 3, 5: 1, 7: 1, 43: 1}
+24121 alpha 3015 beta 1340 d 12060 fac {2: 2, 3: 2, 5: 1, 67: 1}
+24169 alpha 12084 beta 53 d 12084 fac {2: 2, 3: 1, 19: 1, 53: 1}
+48337 alpha 12084 beta 1007 d 12084 fac {2: 2, 3: 1, 19: 1, 53: 1}
+12101 alpha 1100 beta 12100 d 12100 fac {2: 2, 5: 2, 11: 2}
+72817 alpha 6068 beta 12136 d 12136 fac {2: 3, 37: 1, 41: 1}
+12161 alpha 3040 beta 12160 d 12160 fac {2: 7, 5: 1, 19: 1}
+48673 alpha 4056 beta 1521 d 12168 fac {2: 3, 3: 2, 13: 2}
+36583 alpha 6097 beta 12194 d 12194 fac {2: 1, 7: 1, 13: 1, 67: 1}
+12211 alpha 12210 beta 12210 d 12210 fac {2: 1, 3: 1, 5: 1, 11: 1, 37: 1}
+36637 alpha 12212 beta 3053 d 12212 fac {2: 2, 43: 1, 71: 1}
+24481 alpha 12240 beta 4080 d 12240 fac {2: 4, 3: 2, 5: 1, 17: 1}
+12251 alpha 12250 beta 1225 d 12250 fac {2: 1, 5: 3, 7: 2}
+49057 alpha 4088 beta 12264 d 12264 fac {2: 3, 3: 1, 7: 1, 73: 1}
+12277 alpha 12276 beta 6138 d 12276 fac {2: 2, 3: 2, 11: 1, 31: 1}
+12301 alpha 12300 beta 3075 d 12300 fac {2: 2, 3: 1, 5: 2, 41: 1}
+12329 alpha 3082 beta 12328 d 12328 fac {2: 3, 23: 1, 67: 1}
+24697 alpha 12348 beta 343 d 12348 fac {2: 2, 3: 2, 7: 3}
+49393 alpha 6174 beta 12348 d 12348 fac {2: 2, 3: 2, 7: 3}
+12377 alpha 3094 beta 952 d 12376 fac {2: 3, 7: 1, 13: 1, 17: 1}
+24767 alpha 12383 beta 12383 d 12383 fac {7: 1, 29: 1, 61: 1}
+12401 alpha 6200 beta 12400 d 12400 fac {2: 4, 5: 2, 31: 1}
+49681 alpha 540 beta 2484 d 12420 fac {2: 2, 3: 3, 5: 1, 23: 1}
+24889 alpha 4148 beta 3111 d 12444 fac {2: 2, 3: 1, 17: 1, 61: 1}
+12451 alpha 4150 beta 12450 d 12450 fac {2: 1, 3: 1, 5: 2, 83: 1}
+12497 alpha 3124 beta 12496 d 12496 fac {2: 4, 11: 1, 71: 1}
+37507 alpha 12502 beta 12502 d 12502 fac {2: 1, 7: 1, 19: 1, 47: 1}
+25057 alpha 6264 beta 12528 d 12528 fac {2: 4, 3: 3, 29: 1}
+12541 alpha 2508 beta 3135 d 12540 fac {2: 2, 3: 1, 5: 1, 11: 1, 19: 1}
+12547 alpha 12546 beta 12546 d 12546 fac {2: 1, 3: 2, 17: 1, 41: 1}
+62731 alpha 12546 beta 4182 d 12546 fac {2: 1, 3: 2, 17: 1, 41: 1}
+62921 alpha 6292 beta 12584 d 12584 fac {2: 3, 11: 2, 13: 1}
+75577 alpha 12596 beta 12596 d 12596 fac {2: 2, 47: 1, 67: 1}
+12637 alpha 12636 beta 6318 d 12636 fac {2: 2, 3: 5, 13: 1}
+12641 alpha 395 beta 12640 d 12640 fac {2: 5, 5: 1, 79: 1}
+12689 alpha 6344 beta 12688 d 12688 fac {2: 4, 13: 1, 61: 1}
+12703 alpha 2117 beta 12702 d 12702 fac {2: 1, 3: 1, 29: 1, 73: 1}
+25439 alpha 12719 beta 12719 d 12719 fac {7: 1, 23: 1, 79: 1}
+76561 alpha 3190 beta 12760 d 12760 fac {2: 3, 5: 1, 11: 1, 29: 1}
+25537 alpha 1596 beta 12768 d 12768 fac {2: 5, 3: 1, 7: 1, 19: 1}
+12781 alpha 12780 beta 6390 d 12780 fac {2: 2, 3: 2, 5: 1, 71: 1}
+25561 alpha 2556 beta 6390 d 12780 fac {2: 2, 3: 2, 5: 1, 71: 1}
+51241 alpha 2562 beta 2135 d 12810 fac {2: 1, 3: 1, 5: 1, 7: 1, 61: 1}
+25801 alpha 12900 beta 1075 d 12900 fac {2: 2, 3: 1, 5: 2, 43: 1}
+12923 alpha 12922 beta 6461 d 12922 fac {2: 1, 7: 1, 13: 1, 71: 1}
+25873 alpha 12936 beta 12936 d 12936 fac {2: 3, 3: 1, 7: 2, 11: 1}
+13001 alpha 6500 beta 13000 d 13000 fac {2: 3, 5: 3, 13: 1}
+26041 alpha 930 beta 2604 d 13020 fac {2: 2, 3: 1, 5: 1, 7: 1, 31: 1}
+26113 alpha 13056 beta 4352 d 13056 fac {2: 8, 3: 1, 17: 1}
+26183 alpha 13091 beta 13091 d 13091 fac {13: 1, 19: 1, 53: 1}
+13099 alpha 354 beta 13098 d 13098 fac {2: 1, 3: 1, 37: 1, 59: 1}
+13159 alpha 6579 beta 13158 d 13158 fac {2: 1, 3: 2, 17: 1, 43: 1}
+13217 alpha 3304 beta 13216 d 13216 fac {2: 5, 7: 1, 59: 1}
+26449 alpha 13224 beta 3306 d 13224 fac {2: 3, 3: 1, 19: 1, 29: 1}
+79561 alpha 13260 beta 2210 d 13260 fac {2: 2, 3: 1, 5: 1, 13: 1, 17: 1}
+13267 alpha 4422 beta 13266 d 13266 fac {2: 1, 3: 2, 11: 1, 67: 1}
+13313 alpha 6656 beta 13312 d 13312 fac {2: 10, 13: 1}
+26641 alpha 13320 beta 888 d 13320 fac {2: 3, 3: 2, 5: 1, 37: 1}
+13331 alpha 13330 beta 1333 d 13330 fac {2: 1, 5: 1, 31: 1, 43: 1}
+13339 alpha 13338 beta 1026 d 13338 fac {2: 1, 3: 3, 13: 1, 19: 1}
+26713 alpha 13356 beta 6678 d 13356 fac {2: 2, 3: 2, 7: 1, 53: 1}
+13399 alpha 2233 beta 13398 d 13398 fac {2: 1, 3: 1, 7: 1, 11: 1, 29: 1}
+26833 alpha 13416 beta 2236 d 13416 fac {2: 3, 3: 1, 13: 1, 43: 1}
+26881 alpha 960 beta 4480 d 13440 fac {2: 7, 3: 1, 5: 1, 7: 1}
+13469 alpha 13468 beta 13468 d 13468 fac {2: 2, 7: 1, 13: 1, 37: 1}
+26951 alpha 13475 beta 13475 d 13475 fac {5: 2, 7: 2, 11: 1}
+54001 alpha 180 beta 13500 d 13500 fac {2: 2, 3: 3, 5: 3}
+67651 alpha 4510 beta 2706 d 13530 fac {2: 1, 3: 1, 5: 1, 11: 1, 41: 1}
+27073 alpha 6768 beta 13536 d 13536 fac {2: 5, 3: 2, 47: 1}
+13553 alpha 616 beta 13552 d 13552 fac {2: 4, 7: 1, 11: 2}
+13567 alpha 6783 beta 13566 d 13566 fac {2: 1, 3: 1, 7: 1, 17: 1, 19: 1}
+13613 alpha 13612 beta 13612 d 13612 fac {2: 2, 41: 1, 83: 1}
+13669 alpha 204 beta 2278 d 13668 fac {2: 2, 3: 1, 17: 1, 67: 1}
+27337 alpha 13668 beta 13668 d 13668 fac {2: 2, 3: 1, 17: 1, 67: 1}
+68371 alpha 13674 beta 4558 d 13674 fac {2: 1, 3: 1, 43: 1, 53: 1}
+13721 alpha 6860 beta 13720 d 13720 fac {2: 3, 5: 1, 7: 3}
+27457 alpha 6864 beta 4576 d 13728 fac {2: 5, 3: 1, 11: 1, 13: 1}
+27529 alpha 13764 beta 13764 d 13764 fac {2: 2, 3: 1, 31: 1, 37: 1}
+13807 alpha 6903 beta 4602 d 13806 fac {2: 1, 3: 2, 13: 1, 59: 1}
+13859 alpha 13858 beta 6929 d 13858 fac {2: 1, 13: 2, 41: 1}
+27817 alpha 4636 beta 3477 d 13908 fac {2: 2, 3: 1, 19: 1, 61: 1}
+55633 alpha 183 beta 13908 d 13908 fac {2: 2, 3: 1, 19: 1, 61: 1}
+13913 alpha 3478 beta 13912 d 13912 fac {2: 3, 37: 1, 47: 1}
+55681 alpha 13920 beta 3480 d 13920 fac {2: 5, 3: 1, 5: 1, 29: 1}
+13933 alpha 13932 beta 3483 d 13932 fac {2: 2, 3: 4, 43: 1}
+41851 alpha 13950 beta 2790 d 13950 fac {2: 1, 3: 2, 5: 2, 31: 1}
+28081 alpha 14040 beta 1755 d 14040 fac {2: 3, 3: 3, 5: 1, 13: 1}
+42181 alpha 14060 beta 3515 d 14060 fac {2: 2, 5: 1, 19: 1, 37: 1}
+14081 alpha 7040 beta 14080 d 14080 fac {2: 8, 5: 1, 11: 1}
+28201 alpha 7050 beta 14100 d 14100 fac {2: 2, 3: 1, 5: 2, 47: 1}
+14153 alpha 7076 beta 14152 d 14152 fac {2: 3, 29: 1, 61: 1}
+85009 alpha 506 beta 14168 d 14168 fac {2: 3, 7: 1, 11: 1, 23: 1}
+14221 alpha 14220 beta 474 d 14220 fac {2: 2, 3: 2, 5: 1, 79: 1}
+14251 alpha 2850 beta 14250 d 14250 fac {2: 1, 3: 1, 5: 3, 19: 1}
+14323 alpha 462 beta 4774 d 14322 fac {2: 1, 3: 1, 7: 1, 11: 1, 31: 1}
+28729 alpha 3591 beta 2052 d 14364 fac {2: 2, 3: 3, 7: 1, 19: 1}
+28751 alpha 14375 beta 2875 d 14375 fac {5: 4, 23: 1}
+57529 alpha 14382 beta 423 d 14382 fac {2: 1, 3: 2, 17: 1, 47: 1}
+57601 alpha 2400 beta 2880 d 14400 fac {2: 6, 3: 2, 5: 2}
+14431 alpha 1443 beta 14430 d 14430 fac {2: 1, 3: 1, 5: 1, 13: 1, 37: 1}
+58057 alpha 14514 beta 7257 d 14514 fac {2: 1, 3: 1, 41: 1, 59: 1}
+14537 alpha 1817 beta 14536 d 14536 fac {2: 3, 23: 1, 79: 1}
+14561 alpha 7280 beta 224 d 14560 fac {2: 5, 5: 1, 7: 1, 13: 1}
+43711 alpha 7285 beta 2914 d 14570 fac {2: 1, 5: 1, 31: 1, 47: 1}
+29231 alpha 14615 beta 14615 d 14615 fac {5: 1, 37: 1, 79: 1}
+14621 alpha 14620 beta 14620 d 14620 fac {2: 2, 5: 1, 17: 1, 43: 1}
+14629 alpha 14628 beta 2438 d 14628 fac {2: 2, 3: 1, 23: 1, 53: 1}
+14633 alpha 1829 beta 14632 d 14632 fac {2: 3, 31: 1, 59: 1}
+29303 alpha 14651 beta 14651 d 14651 fac {7: 2, 13: 1, 23: 1}
+14653 alpha 14652 beta 3663 d 14652 fac {2: 2, 3: 2, 11: 1, 37: 1}
+29327 alpha 1333 beta 14663 d 14663 fac {11: 1, 31: 1, 43: 1}
+58657 alpha 14664 beta 7332 d 14664 fac {2: 3, 3: 1, 13: 1, 47: 1}
+88129 alpha 2448 beta 14688 d 14688 fac {2: 5, 3: 3, 17: 1}
+29401 alpha 14700 beta 2940 d 14700 fac {2: 2, 3: 1, 5: 2, 7: 2}
+14741 alpha 14740 beta 14740 d 14740 fac {2: 2, 5: 1, 11: 1, 67: 1}
+29569 alpha 1232 beta 14784 d 14784 fac {2: 6, 3: 1, 7: 1, 11: 1}
+14821 alpha 14820 beta 1235 d 14820 fac {2: 2, 3: 1, 5: 1, 13: 1, 19: 1}
+29641 alpha 14820 beta 780 d 14820 fac {2: 2, 3: 1, 5: 1, 13: 1, 19: 1}
+14851 alpha 14850 beta 14850 d 14850 fac {2: 1, 3: 3, 5: 2, 11: 1}
+14869 alpha 14868 beta 3717 d 14868 fac {2: 2, 3: 2, 7: 1, 59: 1}
+59473 alpha 14868 beta 1062 d 14868 fac {2: 2, 3: 2, 7: 1, 59: 1}
+44623 alpha 7437 beta 14874 d 14874 fac {2: 1, 3: 1, 37: 1, 67: 1}
+14897 alpha 931 beta 14896 d 14896 fac {2: 4, 7: 2, 19: 1}
+29881 alpha 14940 beta 2988 d 14940 fac {2: 2, 3: 2, 5: 1, 83: 1}
+14947 alpha 14946 beta 14946 d 14946 fac {2: 1, 3: 1, 47: 1, 53: 1}
+30097 alpha 15048 beta 5016 d 15048 fac {2: 3, 3: 2, 11: 1, 19: 1}
+15053 alpha 15052 beta 15052 d 15052 fac {2: 2, 53: 1, 71: 1}
+15107 alpha 15106 beta 7553 d 15106 fac {2: 1, 7: 1, 13: 1, 83: 1}
+15137 alpha 7568 beta 15136 d 15136 fac {2: 5, 11: 1, 43: 1}
+60889 alpha 5074 beta 7611 d 15222 fac {2: 1, 3: 1, 43: 1, 59: 1}
+15233 alpha 1088 beta 15232 d 15232 fac {2: 7, 7: 1, 17: 1}
+15277 alpha 5092 beta 3819 d 15276 fac {2: 2, 3: 1, 19: 1, 67: 1}
+30553 alpha 15276 beta 15276 d 15276 fac {2: 2, 3: 1, 19: 1, 67: 1}
+30577 alpha 5096 beta 273 d 15288 fac {2: 3, 3: 1, 7: 2, 13: 1}
+15319 alpha 7659 beta 15318 d 15318 fac {2: 1, 3: 2, 23: 1, 37: 1}
+15331 alpha 15330 beta 2190 d 15330 fac {2: 1, 3: 1, 5: 1, 7: 1, 73: 1}
+15373 alpha 15372 beta 3843 d 15372 fac {2: 2, 3: 2, 7: 1, 61: 1}
+15391 alpha 7695 beta 5130 d 15390 fac {2: 1, 3: 4, 5: 1, 19: 1}
+15401 alpha 7700 beta 440 d 15400 fac {2: 3, 5: 2, 7: 1, 11: 1}
+15439 alpha 2573 beta 15438 d 15438 fac {2: 1, 3: 1, 31: 1, 83: 1}
+15467 alpha 814 beta 7733 d 15466 fac {2: 1, 11: 1, 19: 1, 37: 1}
+15511 alpha 7755 beta 15510 d 15510 fac {2: 1, 3: 1, 5: 1, 11: 1, 47: 1}
+15541 alpha 3108 beta 2590 d 15540 fac {2: 2, 3: 1, 5: 1, 7: 1, 37: 1}
+31081 alpha 2220 beta 1295 d 15540 fac {2: 2, 3: 1, 5: 1, 7: 1, 37: 1}
+31153 alpha 708 beta 15576 d 15576 fac {2: 3, 3: 1, 11: 1, 59: 1}
+15581 alpha 15580 beta 15580 d 15580 fac {2: 2, 5: 1, 19: 1, 41: 1}
+15583 alpha 1113 beta 294 d 15582 fac {2: 1, 3: 1, 7: 2, 53: 1}
+15607 alpha 7803 beta 15606 d 15606 fac {2: 1, 3: 3, 17: 2}
+31271 alpha 15635 beta 15635 d 15635 fac {5: 1, 53: 1, 59: 1}
+15641 alpha 7820 beta 15640 d 15640 fac {2: 3, 5: 1, 17: 1, 23: 1}
+15661 alpha 15660 beta 7830 d 15660 fac {2: 2, 3: 3, 5: 1, 29: 1}
+31321 alpha 7830 beta 15660 d 15660 fac {2: 2, 3: 3, 5: 1, 29: 1}
+78401 alpha 3920 beta 2240 d 15680 fac {2: 6, 5: 1, 7: 2}
+31391 alpha 3139 beta 15695 d 15695 fac {5: 1, 43: 1, 73: 1}
+15731 alpha 15730 beta 7865 d 15730 fac {2: 1, 5: 1, 11: 2, 13: 1}
+15733 alpha 5244 beta 7866 d 15732 fac {2: 2, 3: 2, 19: 1, 23: 1}
+62929 alpha 3933 beta 15732 d 15732 fac {2: 2, 3: 2, 19: 1, 23: 1}
+15739 alpha 15738 beta 5246 d 15738 fac {2: 1, 3: 1, 43: 1, 61: 1}
+31489 alpha 15744 beta 7872 d 15744 fac {2: 7, 3: 1, 41: 1}
+47251 alpha 15750 beta 15750 d 15750 fac {2: 1, 3: 2, 5: 3, 7: 1}
+15809 alpha 247 beta 15808 d 15808 fac {2: 6, 13: 1, 19: 1}
+15877 alpha 5292 beta 7938 d 15876 fac {2: 2, 3: 4, 7: 2}
+47629 alpha 15876 beta 3969 d 15876 fac {2: 2, 3: 4, 7: 2}
+47653 alpha 1444 beta 7942 d 15884 fac {2: 2, 11: 1, 19: 2}
+15901 alpha 5300 beta 7950 d 15900 fac {2: 2, 3: 1, 5: 2, 53: 1}
+31873 alpha 5312 beta 15936 d 15936 fac {2: 6, 3: 1, 83: 1}
+15991 alpha 7995 beta 3198 d 15990 fac {2: 1, 3: 1, 5: 1, 13: 1, 41: 1}
+16001 alpha 8000 beta 16000 d 16000 fac {2: 7, 5: 3}
+96001 alpha 500 beta 16000 d 16000 fac {2: 7, 5: 3}
+32063 alpha 16031 beta 16031 d 16031 fac {17: 1, 23: 1, 41: 1}
+80191 alpha 729 beta 16038 d 16038 fac {2: 1, 3: 6, 11: 1}
+16061 alpha 1460 beta 3212 d 16060 fac {2: 2, 5: 1, 11: 1, 73: 1}
+16073 alpha 1148 beta 16072 d 16072 fac {2: 3, 7: 2, 41: 1}
+32257 alpha 16128 beta 8064 d 16128 fac {2: 8, 3: 2, 7: 1}
+16183 alpha 279 beta 16182 d 16182 fac {2: 1, 3: 2, 29: 1, 31: 1}
+16189 alpha 16188 beta 4047 d 16188 fac {2: 2, 3: 1, 19: 1, 71: 1}
+32377 alpha 57 beta 5396 d 16188 fac {2: 2, 3: 1, 19: 1, 71: 1}
+16193 alpha 4048 beta 704 d 16192 fac {2: 6, 11: 1, 23: 1}
+32401 alpha 3240 beta 8100 d 16200 fac {2: 3, 3: 4, 5: 2}
+32423 alpha 16211 beta 16211 d 16211 fac {13: 1, 29: 1, 43: 1}
+32569 alpha 16284 beta 4071 d 16284 fac {2: 2, 3: 1, 23: 1, 59: 1}
+98041 alpha 8170 beta 3268 d 16340 fac {2: 2, 5: 1, 19: 1, 43: 1}
+16349 alpha 16348 beta 16348 d 16348 fac {2: 2, 61: 1, 67: 1}
+16381 alpha 16380 beta 1170 d 16380 fac {2: 2, 3: 2, 5: 1, 7: 1, 13: 1}
+65521 alpha 1170 beta 5460 d 16380 fac {2: 2, 3: 2, 5: 1, 7: 1, 13: 1}
+32831 alpha 16415 beta 16415 d 16415 fac {5: 1, 7: 2, 67: 1}
+32833 alpha 1824 beta 16416 d 16416 fac {2: 5, 3: 3, 19: 1}
+16433 alpha 2054 beta 16432 d 16432 fac {2: 4, 13: 1, 79: 1}
+65881 alpha 16470 beta 305 d 16470 fac {2: 1, 3: 3, 5: 1, 61: 1}
+16493 alpha 16492 beta 28 d 16492 fac {2: 2, 7: 1, 19: 1, 31: 1}
+49477 alpha 124 beta 8246 d 16492 fac {2: 2, 7: 1, 19: 1, 31: 1}
+33023 alpha 16511 beta 16511 d 16511 fac {11: 1, 19: 1, 79: 1}
+33049 alpha 5508 beta 4131 d 16524 fac {2: 2, 3: 5, 17: 1}
+33289 alpha 16644 beta 16644 d 16644 fac {2: 2, 3: 1, 19: 1, 73: 1}
+16651 alpha 16650 beta 16650 d 16650 fac {2: 1, 3: 2, 5: 2, 37: 1}
+16699 alpha 5566 beta 16698 d 16698 fac {2: 1, 3: 1, 11: 2, 23: 1}
+33409 alpha 16704 beta 1856 d 16704 fac {2: 6, 3: 2, 29: 1}
+33457 alpha 16728 beta 16728 d 16728 fac {2: 3, 3: 1, 17: 1, 41: 1}
+16741 alpha 5580 beta 837 d 16740 fac {2: 2, 3: 3, 5: 1, 31: 1}
+50221 alpha 16740 beta 8370 d 16740 fac {2: 2, 3: 3, 5: 1, 31: 1}
+16759 alpha 8379 beta 16758 d 16758 fac {2: 1, 3: 2, 7: 2, 19: 1}
+16763 alpha 16762 beta 8381 d 16762 fac {2: 1, 17: 2, 29: 1}
+33601 alpha 5600 beta 16800 d 16800 fac {2: 5, 3: 1, 5: 2, 7: 1}
+16831 alpha 765 beta 5610 d 16830 fac {2: 1, 3: 2, 5: 1, 11: 1, 17: 1}
+67489 alpha 4218 beta 5624 d 16872 fac {2: 3, 3: 1, 19: 1, 37: 1}
+33769 alpha 5628 beta 603 d 16884 fac {2: 2, 3: 2, 7: 1, 67: 1}
+16901 alpha 16900 beta 3380 d 16900 fac {2: 2, 5: 2, 13: 2}
+16927 alpha 2821 beta 2418 d 16926 fac {2: 1, 3: 1, 7: 1, 13: 1, 31: 1}
+16937 alpha 8468 beta 16936 d 16936 fac {2: 3, 29: 1, 73: 1}
+17011 alpha 17010 beta 17010 d 17010 fac {2: 1, 3: 5, 5: 1, 7: 1}
+34031 alpha 3403 beta 17015 d 17015 fac {5: 1, 41: 1, 83: 1}
+17021 alpha 17020 beta 3404 d 17020 fac {2: 2, 5: 1, 23: 1, 37: 1}
+34057 alpha 17028 beta 4257 d 17028 fac {2: 2, 3: 2, 11: 1, 43: 1}
+17053 alpha 17052 beta 1421 d 17052 fac {2: 2, 3: 1, 7: 2, 29: 1}
+34129 alpha 8532 beta 5688 d 17064 fac {2: 3, 3: 3, 79: 1}
+34273 alpha 1008 beta 5712 d 17136 fac {2: 4, 3: 2, 7: 1, 17: 1}
+17203 alpha 17202 beta 17202 d 17202 fac {2: 1, 3: 1, 47: 1, 61: 1}
+17239 alpha 8619 beta 5746 d 17238 fac {2: 1, 3: 1, 13: 2, 17: 1}
+17291 alpha 3458 beta 1235 d 17290 fac {2: 1, 5: 1, 7: 1, 13: 1, 19: 1}
+51871 alpha 8645 beta 3458 d 17290 fac {2: 1, 5: 1, 7: 1, 13: 1, 19: 1}
+17317 alpha 17316 beta 1443 d 17316 fac {2: 2, 3: 2, 13: 1, 37: 1}
+17341 alpha 5780 beta 4335 d 17340 fac {2: 2, 3: 1, 5: 1, 17: 2}
+17389 alpha 17388 beta 8694 d 17388 fac {2: 2, 3: 3, 7: 1, 23: 1}
+69697 alpha 17424 beta 2904 d 17424 fac {2: 4, 3: 2, 11: 2}
+17431 alpha 8715 beta 17430 d 17430 fac {2: 1, 3: 1, 5: 1, 7: 1, 83: 1}
+17443 alpha 17442 beta 17442 d 17442 fac {2: 1, 3: 3, 17: 1, 19: 1}
+87211 alpha 54 beta 5814 d 17442 fac {2: 1, 3: 3, 17: 1, 19: 1}
+34919 alpha 17459 beta 17459 d 17459 fac {13: 1, 17: 1, 79: 1}
+17467 alpha 426 beta 17466 d 17466 fac {2: 1, 3: 1, 41: 1, 71: 1}
+17491 alpha 1166 beta 17490 d 17490 fac {2: 1, 3: 1, 5: 1, 11: 1, 53: 1}
+52501 alpha 3500 beta 4375 d 17500 fac {2: 2, 5: 4, 7: 1}
+17539 alpha 222 beta 17538 d 17538 fac {2: 1, 3: 1, 37: 1, 79: 1}
+87691 alpha 17538 beta 17538 d 17538 fac {2: 1, 3: 1, 37: 1, 79: 1}
+35089 alpha 8772 beta 17544 d 17544 fac {2: 3, 3: 1, 17: 1, 43: 1}
+17551 alpha 2925 beta 17550 d 17550 fac {2: 1, 3: 3, 5: 2, 13: 1}
+17579 alpha 17578 beta 8789 d 17578 fac {2: 1, 11: 1, 17: 1, 47: 1}
+17597 alpha 17596 beta 17596 d 17596 fac {2: 2, 53: 1, 83: 1}
+17609 alpha 4402 beta 17608 d 17608 fac {2: 3, 31: 1, 71: 1}
+70657 alpha 5888 beta 8832 d 17664 fac {2: 8, 3: 1, 23: 1}
+17681 alpha 1768 beta 17680 d 17680 fac {2: 4, 5: 1, 13: 1, 17: 1}
+35401 alpha 2950 beta 3540 d 17700 fac {2: 2, 3: 1, 5: 2, 59: 1}
+17749 alpha 17748 beta 1479 d 17748 fac {2: 2, 3: 2, 17: 1, 29: 1}
+35569 alpha 5928 beta 17784 d 17784 fac {2: 3, 3: 2, 13: 1, 19: 1}
+17837 alpha 17836 beta 17836 d 17836 fac {2: 2, 7: 3, 13: 1}
+17851 alpha 17850 beta 3570 d 17850 fac {2: 1, 3: 1, 5: 2, 7: 1, 17: 1}
+17909 alpha 17908 beta 17908 d 17908 fac {2: 2, 11: 2, 37: 1}
+17921 alpha 8960 beta 17920 d 17920 fac {2: 9, 5: 1, 7: 1}
+17959 alpha 8979 beta 5986 d 17958 fac {2: 1, 3: 1, 41: 1, 73: 1}
+17981 alpha 17980 beta 17980 d 17980 fac {2: 2, 5: 1, 29: 1, 31: 1}
+18013 alpha 18012 beta 9006 d 18012 fac {2: 2, 3: 1, 19: 1, 79: 1}
+18041 alpha 451 beta 18040 d 18040 fac {2: 3, 5: 1, 11: 1, 41: 1}
+36097 alpha 9024 beta 18048 d 18048 fac {2: 7, 3: 1, 47: 1}
+18061 alpha 1204 beta 9030 d 18060 fac {2: 2, 3: 1, 5: 1, 7: 1, 43: 1}
+18089 alpha 9044 beta 18088 d 18088 fac {2: 3, 7: 1, 17: 1, 19: 1}
+36191 alpha 18095 beta 18095 d 18095 fac {5: 1, 7: 1, 11: 1, 47: 1}
+54367 alpha 9061 beta 18122 d 18122 fac {2: 1, 13: 1, 17: 1, 41: 1}
+18127 alpha 3021 beta 18126 d 18126 fac {2: 1, 3: 2, 19: 1, 53: 1}
+72577 alpha 18144 beta 4536 d 18144 fac {2: 5, 3: 4, 7: 1}
+54517 alpha 18172 beta 4543 d 18172 fac {2: 2, 7: 1, 11: 1, 59: 1}
+36433 alpha 18216 beta 18216 d 18216 fac {2: 3, 3: 2, 11: 1, 23: 1}
+18229 alpha 18228 beta 1519 d 18228 fac {2: 2, 3: 1, 7: 2, 31: 1}
+36457 alpha 4557 beta 6076 d 18228 fac {2: 2, 3: 1, 7: 2, 31: 1}
+18233 alpha 4558 beta 18232 d 18232 fac {2: 3, 43: 1, 53: 1}
+36479 alpha 18239 beta 18239 d 18239 fac {13: 1, 23: 1, 61: 1}
+18251 alpha 18250 beta 9125 d 18250 fac {2: 1, 5: 3, 73: 1}
+18253 alpha 6084 beta 4563 d 18252 fac {2: 2, 3: 3, 13: 2}
+36551 alpha 18275 beta 18275 d 18275 fac {5: 2, 17: 1, 43: 1}
+18301 alpha 6100 beta 9150 d 18300 fac {2: 2, 3: 1, 5: 2, 61: 1}
+18329 alpha 9164 beta 18328 d 18328 fac {2: 3, 29: 1, 79: 1}
+18353 alpha 4588 beta 18352 d 18352 fac {2: 4, 31: 1, 37: 1}
+36721 alpha 3060 beta 18360 d 18360 fac {2: 3, 3: 3, 5: 1, 17: 1}
+18397 alpha 6132 beta 4599 d 18396 fac {2: 2, 3: 2, 7: 1, 73: 1}
+36793 alpha 1533 beta 2628 d 18396 fac {2: 2, 3: 2, 7: 1, 73: 1}
+18401 alpha 1840 beta 18400 d 18400 fac {2: 5, 5: 2, 23: 1}
+18427 alpha 18426 beta 74 d 18426 fac {2: 1, 3: 1, 37: 1, 83: 1}
+18451 alpha 738 beta 18450 d 18450 fac {2: 1, 3: 2, 5: 2, 41: 1}
+55351 alpha 9225 beta 18450 d 18450 fac {2: 1, 3: 2, 5: 2, 41: 1}
+18461 alpha 18460 beta 3692 d 18460 fac {2: 2, 5: 1, 13: 1, 71: 1}
+18493 alpha 18492 beta 1541 d 18492 fac {2: 2, 3: 1, 23: 1, 67: 1}
+18523 alpha 6174 beta 18522 d 18522 fac {2: 1, 3: 3, 7: 3}
+18539 alpha 806 beta 713 d 18538 fac {2: 1, 13: 1, 23: 1, 31: 1}
+18593 alpha 1162 beta 18592 d 18592 fac {2: 5, 7: 1, 83: 1}
+55837 alpha 18612 beta 423 d 18612 fac {2: 2, 3: 2, 11: 1, 47: 1}
+74449 alpha 18612 beta 6204 d 18612 fac {2: 2, 3: 2, 11: 1, 47: 1}
+18701 alpha 18700 beta 18700 d 18700 fac {2: 2, 5: 2, 11: 1, 17: 1}
+37441 alpha 1440 beta 234 d 18720 fac {2: 5, 3: 2, 5: 1, 13: 1}
+37511 alpha 18755 beta 18755 d 18755 fac {5: 1, 11: 2, 31: 1}
+37537 alpha 391 beta 18768 d 18768 fac {2: 4, 3: 1, 17: 1, 23: 1}
+18773 alpha 18772 beta 18772 d 18772 fac {2: 2, 13: 1, 19: 2}
+18803 alpha 2686 beta 9401 d 18802 fac {2: 1, 7: 1, 17: 1, 79: 1}
+56611 alpha 6290 beta 18870 d 18870 fac {2: 1, 3: 1, 5: 1, 17: 1, 37: 1}
+18973 alpha 18972 beta 4743 d 18972 fac {2: 2, 3: 2, 17: 1, 31: 1}
+19001 alpha 9500 beta 19000 d 19000 fac {2: 3, 5: 3, 19: 1}
+38039 alpha 1729 beta 19019 d 19019 fac {7: 1, 11: 1, 13: 1, 19: 1}
+19141 alpha 19140 beta 4785 d 19140 fac {2: 2, 3: 1, 5: 1, 11: 1, 29: 1}
+38281 alpha 9570 beta 6380 d 19140 fac {2: 2, 3: 1, 5: 1, 11: 1, 29: 1}
+19163 alpha 19162 beta 737 d 19162 fac {2: 1, 11: 1, 13: 1, 67: 1}
+38351 alpha 767 beta 19175 d 19175 fac {5: 2, 13: 1, 59: 1}
+38377 alpha 4797 beta 6396 d 19188 fac {2: 2, 3: 2, 13: 1, 41: 1}
+19267 alpha 1482 beta 19266 d 19266 fac {2: 1, 3: 1, 13: 2, 19: 1}
+57829 alpha 19276 beta 9638 d 19276 fac {2: 2, 61: 1, 79: 1}
+38593 alpha 19296 beta 6432 d 19296 fac {2: 5, 3: 2, 67: 1}
+19381 alpha 3876 beta 4845 d 19380 fac {2: 2, 3: 1, 5: 1, 17: 1, 19: 1}
+77617 alpha 19404 beta 9702 d 19404 fac {2: 2, 3: 2, 7: 2, 11: 1}
+19423 alpha 9711 beta 19422 d 19422 fac {2: 1, 3: 2, 13: 1, 83: 1}
+19457 alpha 4864 beta 19456 d 19456 fac {2: 10, 19: 1}
+38977 alpha 6496 beta 4872 d 19488 fac {2: 5, 3: 1, 7: 1, 29: 1}
+19501 alpha 19500 beta 4875 d 19500 fac {2: 2, 3: 1, 5: 3, 13: 1}
+19553 alpha 9776 beta 19552 d 19552 fac {2: 5, 13: 1, 47: 1}
+19597 alpha 19596 beta 9798 d 19596 fac {2: 2, 3: 1, 23: 1, 71: 1}
+19603 alpha 19602 beta 19602 d 19602 fac {2: 1, 3: 4, 11: 2}
+98011 alpha 19602 beta 19602 d 19602 fac {2: 1, 3: 4, 11: 2}
+58831 alpha 9805 beta 3922 d 19610 fac {2: 1, 5: 1, 37: 1, 53: 1}
+39313 alpha 19656 beta 6552 d 19656 fac {2: 3, 3: 3, 7: 1, 13: 1}
+78721 alpha 19680 beta 1968 d 19680 fac {2: 5, 3: 1, 5: 1, 41: 1}
+59053 alpha 19684 beta 4921 d 19684 fac {2: 2, 7: 1, 19: 1, 37: 1}
+19717 alpha 19716 beta 4929 d 19716 fac {2: 2, 3: 1, 31: 1, 53: 1}
+59509 alpha 19836 beta 1653 d 19836 fac {2: 2, 3: 2, 19: 1, 29: 1}
+19841 alpha 4960 beta 19840 d 19840 fac {2: 7, 5: 1, 31: 1}
+19867 alpha 19866 beta 19866 d 19866 fac {2: 1, 3: 1, 7: 1, 11: 1, 43: 1}
+19891 alpha 19890 beta 19890 d 19890 fac {2: 1, 3: 2, 5: 1, 13: 1, 17: 1}
+19927 alpha 9963 beta 54 d 19926 fac {2: 1, 3: 5, 41: 1}
+59779 alpha 19926 beta 486 d 19926 fac {2: 1, 3: 5, 41: 1}
+39887 alpha 19943 beta 19943 d 19943 fac {7: 2, 11: 1, 37: 1}
+79801 alpha 19950 beta 570 d 19950 fac {2: 1, 3: 1, 5: 2, 7: 1, 19: 1}
+39937 alpha 6656 beta 19968 d 19968 fac {2: 9, 3: 1, 13: 1}
+20011 alpha 6670 beta 4002 d 20010 fac {2: 1, 3: 1, 5: 1, 23: 1, 29: 1}
+20021 alpha 4004 beta 20020 d 20020 fac {2: 2, 5: 1, 7: 1, 11: 1, 13: 1}
+20023 alpha 10011 beta 20022 d 20022 fac {2: 1, 3: 1, 47: 1, 71: 1}
+40129 alpha 20064 beta 20064 d 20064 fac {2: 5, 3: 1, 11: 1, 19: 1}
+40151 alpha 1825 beta 20075 d 20075 fac {5: 2, 11: 1, 73: 1}
+20101 alpha 6700 beta 10050 d 20100 fac {2: 2, 3: 1, 5: 2, 67: 1}
+20129 alpha 10064 beta 20128 d 20128 fac {2: 5, 17: 1, 37: 1}
+20149 alpha 20148 beta 73 d 20148 fac {2: 2, 3: 1, 23: 1, 73: 1}
+80809 alpha 10101 beta 6734 d 20202 fac {2: 1, 3: 1, 7: 1, 13: 1, 37: 1}
+20287 alpha 10143 beta 6762 d 20286 fac {2: 1, 3: 2, 7: 2, 23: 1}
+20297 alpha 2537 beta 20296 d 20296 fac {2: 3, 43: 1, 59: 1}
+40609 alpha 20304 beta 20304 d 20304 fac {2: 4, 3: 3, 47: 1}
+20333 alpha 1196 beta 20332 d 20332 fac {2: 2, 13: 1, 17: 1, 23: 1}
+20369 alpha 5092 beta 20368 d 20368 fac {2: 4, 19: 1, 67: 1}
+40801 alpha 20400 beta 816 d 20400 fac {2: 4, 3: 1, 5: 2, 17: 1}
+40849 alpha 20424 beta 2553 d 20424 fac {2: 3, 3: 1, 23: 1, 37: 1}
+20441 alpha 1460 beta 20440 d 20440 fac {2: 3, 5: 1, 7: 1, 73: 1}
+40897 alpha 20448 beta 5112 d 20448 fac {2: 5, 3: 2, 71: 1}
+20483 alpha 2926 beta 539 d 20482 fac {2: 1, 7: 2, 11: 1, 19: 1}
+41039 alpha 20519 beta 20519 d 20519 fac {17: 2, 71: 1}
+20533 alpha 20532 beta 3422 d 20532 fac {2: 2, 3: 1, 29: 1, 59: 1}
+41161 alpha 735 beta 6860 d 20580 fac {2: 2, 3: 1, 5: 1, 7: 3}
+41231 alpha 20615 beta 20615 d 20615 fac {5: 1, 7: 1, 19: 1, 31: 1}
+41281 alpha 20640 beta 10320 d 20640 fac {2: 5, 3: 1, 5: 1, 43: 1}
+20681 alpha 10340 beta 20680 d 20680 fac {2: 3, 5: 1, 11: 1, 47: 1}
+62119 alpha 10353 beta 20706 d 20706 fac {2: 1, 3: 1, 7: 1, 17: 1, 29: 1}
+20747 alpha 902 beta 10373 d 20746 fac {2: 1, 11: 1, 23: 1, 41: 1}
+20749 alpha 20748 beta 1729 d 20748 fac {2: 2, 3: 1, 7: 1, 13: 1, 19: 1}
+20771 alpha 20770 beta 10385 d 20770 fac {2: 1, 5: 1, 31: 1, 67: 1}
+41617 alpha 2312 beta 10404 d 20808 fac {2: 3, 3: 2, 17: 2}
+41737 alpha 20868 beta 3478 d 20868 fac {2: 2, 3: 1, 37: 1, 47: 1}
+20899 alpha 20898 beta 20898 d 20898 fac {2: 1, 3: 5, 43: 1}
+41809 alpha 6968 beta 2613 d 20904 fac {2: 3, 3: 1, 13: 1, 67: 1}
+20939 alpha 20938 beta 10469 d 20938 fac {2: 1, 19: 2, 29: 1}
+41903 alpha 20951 beta 20951 d 20951 fac {7: 1, 41: 1, 73: 1}
+41953 alpha 20976 beta 6992 d 20976 fac {2: 4, 3: 1, 19: 1, 23: 1}
+41999 alpha 20999 beta 20999 d 20999 fac {11: 1, 23: 1, 83: 1}
+21017 alpha 2627 beta 21016 d 21016 fac {2: 3, 37: 1, 71: 1}
+21157 alpha 21156 beta 1763 d 21156 fac {2: 2, 3: 1, 41: 1, 43: 1}
+42337 alpha 21168 beta 21168 d 21168 fac {2: 4, 3: 3, 7: 2}
+42409 alpha 21204 beta 5301 d 21204 fac {2: 2, 3: 2, 19: 1, 31: 1}
+42457 alpha 7076 beta 5307 d 21228 fac {2: 2, 3: 1, 29: 1, 61: 1}
+63901 alpha 300 beta 2130 d 21300 fac {2: 2, 3: 1, 5: 2, 71: 1}
+21319 alpha 10659 beta 1254 d 21318 fac {2: 1, 3: 1, 11: 1, 17: 1, 19: 1}
+42719 alpha 21359 beta 21359 d 21359 fac {13: 1, 31: 1, 53: 1}
+42743 alpha 3053 beta 21371 d 21371 fac {7: 1, 43: 1, 71: 1}
+21391 alpha 10695 beta 4278 d 21390 fac {2: 1, 3: 1, 5: 1, 23: 1, 31: 1}
+42841 alpha 476 beta 1530 d 21420 fac {2: 2, 3: 2, 5: 1, 7: 1, 17: 1}
+64783 alpha 3599 beta 21594 d 21594 fac {2: 1, 3: 1, 59: 1, 61: 1}
+43201 alpha 7200 beta 10800 d 21600 fac {2: 5, 3: 3, 5: 2}
+21661 alpha 21660 beta 1083 d 21660 fac {2: 2, 3: 1, 5: 1, 19: 2}
+43321 alpha 7220 beta 5415 d 21660 fac {2: 2, 3: 1, 5: 1, 19: 2}
+21701 alpha 21700 beta 4340 d 21700 fac {2: 2, 5: 2, 7: 1, 31: 1}
+21713 alpha 1357 beta 21712 d 21712 fac {2: 4, 23: 1, 59: 1}
+21727 alpha 3621 beta 21726 d 21726 fac {2: 1, 3: 2, 17: 1, 71: 1}
+21737 alpha 10868 beta 1976 d 21736 fac {2: 3, 11: 1, 13: 1, 19: 1}
+21751 alpha 10875 beta 21750 d 21750 fac {2: 1, 3: 1, 5: 3, 29: 1}
+21757 alpha 3108 beta 5439 d 21756 fac {2: 2, 3: 1, 7: 2, 37: 1}
+43609 alpha 10902 beta 948 d 21804 fac {2: 2, 3: 1, 23: 1, 79: 1}
+21851 alpha 1150 beta 2185 d 21850 fac {2: 1, 5: 2, 19: 1, 23: 1}
+21871 alpha 10935 beta 810 d 21870 fac {2: 1, 3: 7, 5: 1}
+43777 alpha 3648 beta 21888 d 21888 fac {2: 7, 3: 2, 19: 1}
+87553 alpha 21888 beta 2432 d 21888 fac {2: 7, 3: 2, 19: 1}
+43801 alpha 21900 beta 21900 d 21900 fac {2: 2, 3: 1, 5: 2, 73: 1}
+21943 alpha 10971 beta 7314 d 21942 fac {2: 1, 3: 2, 23: 1, 53: 1}
+21977 alpha 2747 beta 21976 d 21976 fac {2: 3, 41: 1, 67: 1}
+43991 alpha 21995 beta 21995 d 21995 fac {5: 1, 53: 1, 83: 1}
+44087 alpha 22043 beta 22043 d 22043 fac {7: 1, 47: 1, 67: 1}
+22051 alpha 882 beta 22050 d 22050 fac {2: 1, 3: 2, 5: 2, 7: 2}
+22067 alpha 22066 beta 11033 d 22066 fac {2: 1, 11: 1, 17: 1, 59: 1}
+22111 alpha 201 beta 7370 d 22110 fac {2: 1, 3: 1, 5: 1, 11: 1, 67: 1}
+44281 alpha 22140 beta 1845 d 22140 fac {2: 2, 3: 3, 5: 1, 41: 1}
+22193 alpha 11096 beta 22192 d 22192 fac {2: 4, 19: 1, 73: 1}
+22279 alpha 11139 beta 22278 d 22278 fac {2: 1, 3: 1, 47: 1, 79: 1}
+22303 alpha 1593 beta 7434 d 22302 fac {2: 1, 3: 3, 7: 1, 59: 1}
+44617 alpha 22308 beta 7436 d 22308 fac {2: 2, 3: 1, 11: 1, 13: 2}
+44641 alpha 22320 beta 5580 d 22320 fac {2: 4, 3: 2, 5: 1, 31: 1}
+22447 alpha 11223 beta 22446 d 22446 fac {2: 1, 3: 2, 29: 1, 43: 1}
+22501 alpha 22500 beta 11250 d 22500 fac {2: 2, 3: 2, 5: 4}
+22541 alpha 4508 beta 22540 d 22540 fac {2: 2, 5: 1, 7: 2, 23: 1}
+22543 alpha 11271 beta 22542 d 22542 fac {2: 1, 3: 1, 13: 1, 17: 2}
+45121 alpha 22560 beta 7520 d 22560 fac {2: 5, 3: 1, 5: 1, 47: 1}
+22571 alpha 4514 beta 11285 d 22570 fac {2: 1, 5: 1, 37: 1, 61: 1}
+22573 alpha 1188 beta 5643 d 22572 fac {2: 2, 3: 3, 11: 1, 19: 1}
+22621 alpha 22620 beta 11310 d 22620 fac {2: 2, 3: 1, 5: 1, 13: 1, 29: 1}
+45263 alpha 3233 beta 22631 d 22631 fac {7: 1, 53: 1, 61: 1}
+22639 alpha 3773 beta 3234 d 22638 fac {2: 1, 3: 1, 7: 3, 11: 1}
+45289 alpha 11322 beta 22644 d 22644 fac {2: 2, 3: 2, 17: 1, 37: 1}
+45361 alpha 22680 beta 2268 d 22680 fac {2: 3, 3: 4, 5: 1, 7: 1}
+22721 alpha 5680 beta 22720 d 22720 fac {2: 6, 5: 1, 71: 1}
+45553 alpha 1752 beta 22776 d 22776 fac {2: 3, 3: 1, 13: 1, 73: 1}
+22817 alpha 11408 beta 22816 d 22816 fac {2: 5, 23: 1, 31: 1}
+22877 alpha 22876 beta 22876 d 22876 fac {2: 2, 7: 1, 19: 1, 43: 1}
+45817 alpha 7636 beta 5727 d 22908 fac {2: 2, 3: 1, 23: 1, 83: 1}
+22937 alpha 11468 beta 22936 d 22936 fac {2: 3, 47: 1, 61: 1}
+68821 alpha 22940 beta 11470 d 22940 fac {2: 2, 5: 1, 31: 1, 37: 1}
+22961 alpha 11480 beta 3280 d 22960 fac {2: 4, 5: 1, 7: 1, 41: 1}
+23003 alpha 23002 beta 11501 d 23002 fac {2: 1, 7: 1, 31: 1, 53: 1}
+23059 alpha 2562 beta 23058 d 23058 fac {2: 1, 3: 3, 7: 1, 61: 1}
+92233 alpha 11529 beta 23058 d 23058 fac {2: 1, 3: 3, 7: 1, 61: 1}
+92353 alpha 888 beta 23088 d 23088 fac {2: 4, 3: 1, 13: 1, 37: 1}
+92569 alpha 23142 beta 11571 d 23142 fac {2: 1, 3: 1, 7: 1, 19: 1, 29: 1}
+23167 alpha 11583 beta 23166 d 23166 fac {2: 1, 3: 4, 11: 1, 13: 1}
+23189 alpha 23188 beta 23188 d 23188 fac {2: 2, 11: 1, 17: 1, 31: 1}
+23201 alpha 11600 beta 23200 d 23200 fac {2: 5, 5: 2, 29: 1}
+23227 alpha 7742 beta 23226 d 23226 fac {2: 1, 3: 1, 7: 2, 79: 1}
+23251 alpha 23250 beta 23250 d 23250 fac {2: 1, 3: 1, 5: 3, 31: 1}
+23297 alpha 11648 beta 23296 d 23296 fac {2: 8, 7: 1, 13: 1}
+23311 alpha 45 beta 23310 d 23310 fac {2: 1, 3: 2, 5: 1, 7: 1, 37: 1}
+46633 alpha 23316 beta 5829 d 23316 fac {2: 2, 3: 1, 29: 1, 67: 1}
+23321 alpha 11660 beta 23320 d 23320 fac {2: 3, 5: 1, 11: 1, 53: 1}
+23371 alpha 23370 beta 7790 d 23370 fac {2: 1, 3: 1, 5: 1, 19: 1, 41: 1}
+46751 alpha 23375 beta 23375 d 23375 fac {5: 3, 11: 1, 17: 1}
+93601 alpha 23400 beta 1300 d 23400 fac {2: 3, 3: 2, 5: 2, 13: 1}
+23431 alpha 3905 beta 23430 d 23430 fac {2: 1, 3: 1, 5: 1, 11: 1, 71: 1}
+47041 alpha 23520 beta 147 d 23520 fac {2: 5, 3: 1, 5: 1, 7: 2}
+23561 alpha 5890 beta 23560 d 23560 fac {2: 3, 5: 1, 19: 1, 31: 1}
+23563 alpha 23562 beta 2618 d 23562 fac {2: 1, 3: 2, 7: 1, 11: 1, 17: 1}
+23599 alpha 1311 beta 23598 d 23598 fac {2: 1, 3: 3, 19: 1, 23: 1}
+94849 alpha 624 beta 7904 d 23712 fac {2: 5, 3: 1, 13: 1, 19: 1}
+23719 alpha 11859 beta 7906 d 23718 fac {2: 1, 3: 1, 59: 1, 67: 1}
+47521 alpha 880 beta 2376 d 23760 fac {2: 4, 3: 3, 5: 1, 11: 1}
+23801 alpha 2975 beta 23800 d 23800 fac {2: 3, 5: 2, 7: 1, 17: 1}
+71443 alpha 7938 beta 23814 d 23814 fac {2: 1, 3: 5, 7: 2}
+23827 alpha 23826 beta 7942 d 23826 fac {2: 1, 3: 1, 11: 1, 19: 2}
+47713 alpha 1491 beta 23856 d 23856 fac {2: 4, 3: 1, 7: 1, 71: 1}
+23869 alpha 23868 beta 3978 d 23868 fac {2: 2, 3: 3, 13: 1, 17: 1}
+47737 alpha 663 beta 23868 d 23868 fac {2: 2, 3: 3, 13: 1, 17: 1}
+47807 alpha 23903 beta 451 d 23903 fac {11: 1, 41: 1, 53: 1}
+47809 alpha 23904 beta 23904 d 23904 fac {2: 5, 3: 2, 83: 1}
+95617 alpha 23904 beta 2988 d 23904 fac {2: 5, 3: 2, 83: 1}
+23971 alpha 4794 beta 7990 d 23970 fac {2: 1, 3: 1, 5: 1, 17: 1, 47: 1}
+48049 alpha 8008 beta 6006 d 24024 fac {2: 3, 3: 1, 7: 1, 11: 1, 13: 1}
+24109 alpha 24108 beta 2009 d 24108 fac {2: 2, 3: 1, 7: 2, 41: 1}
+24151 alpha 4025 beta 210 d 24150 fac {2: 1, 3: 1, 5: 2, 7: 1, 23: 1}
+24181 alpha 8060 beta 12090 d 24180 fac {2: 2, 3: 1, 5: 1, 13: 1, 31: 1}
+96769 alpha 24192 beta 1152 d 24192 fac {2: 7, 3: 3, 7: 1}
+72727 alpha 12121 beta 24242 d 24242 fac {2: 1, 17: 1, 23: 1, 31: 1}
+72931 alpha 24310 beta 1870 d 24310 fac {2: 1, 5: 1, 11: 1, 13: 1, 17: 1}
+73141 alpha 24380 beta 12190 d 24380 fac {2: 2, 5: 1, 23: 1, 53: 1}
+24473 alpha 3059 beta 24472 d 24472 fac {2: 3, 7: 1, 19: 1, 23: 1}
+24593 alpha 12296 beta 24592 d 24592 fac {2: 4, 29: 1, 53: 1}
+49201 alpha 615 beta 8200 d 24600 fac {2: 3, 3: 1, 5: 2, 41: 1}
+24683 alpha 24682 beta 12341 d 24682 fac {2: 1, 7: 1, 41: 1, 43: 1}
+24709 alpha 24708 beta 12354 d 24708 fac {2: 2, 3: 1, 29: 1, 71: 1}
+49537 alpha 24768 beta 12384 d 24768 fac {2: 6, 3: 2, 43: 1}
+24781 alpha 24780 beta 885 d 24780 fac {2: 2, 3: 1, 5: 1, 7: 1, 59: 1}
+74413 alpha 24804 beta 12402 d 24804 fac {2: 2, 3: 2, 13: 1, 53: 1}
+24821 alpha 24820 beta 24820 d 24820 fac {2: 2, 5: 1, 17: 1, 73: 1}
+24851 alpha 24850 beta 12425 d 24850 fac {2: 1, 5: 2, 7: 1, 71: 1}
+49801 alpha 6225 beta 24900 d 24900 fac {2: 2, 3: 1, 5: 2, 83: 1}
+49921 alpha 1920 beta 4992 d 24960 fac {2: 7, 3: 1, 5: 1, 13: 1}
+24967 alpha 12483 beta 24966 d 24966 fac {2: 1, 3: 2, 19: 1, 73: 1}
+25013 alpha 25012 beta 25012 d 25012 fac {2: 2, 13: 2, 37: 1}
+25111 alpha 2511 beta 25110 d 25110 fac {2: 1, 3: 4, 5: 1, 31: 1}
+25117 alpha 1932 beta 12558 d 25116 fac {2: 2, 3: 1, 7: 1, 13: 1, 23: 1}
+25169 alpha 3146 beta 25168 d 25168 fac {2: 4, 11: 2, 13: 1}
+25229 alpha 25228 beta 25228 d 25228 fac {2: 2, 7: 1, 17: 1, 53: 1}
+75703 alpha 12617 beta 25234 d 25234 fac {2: 1, 11: 1, 31: 1, 37: 1}
+50593 alpha 4216 beta 25296 d 25296 fac {2: 4, 3: 1, 17: 1, 31: 1}
+25301 alpha 1012 beta 25300 d 25300 fac {2: 2, 5: 2, 11: 1, 23: 1}
+25411 alpha 8470 beta 66 d 25410 fac {2: 1, 3: 1, 5: 1, 7: 1, 11: 2}
+25457 alpha 6364 beta 25456 d 25456 fac {2: 4, 37: 1, 43: 1}
+51001 alpha 1020 beta 8500 d 25500 fac {2: 2, 3: 1, 5: 3, 17: 1}
+25579 alpha 25578 beta 3654 d 25578 fac {2: 1, 3: 2, 7: 2, 29: 1}
+51169 alpha 25584 beta 123 d 25584 fac {2: 4, 3: 1, 13: 1, 41: 1}
+51193 alpha 25596 beta 25596 d 25596 fac {2: 2, 3: 4, 79: 1}
+25601 alpha 400 beta 25600 d 25600 fac {2: 10, 5: 2}
+51263 alpha 25631 beta 25631 d 25631 fac {19: 2, 71: 1}
+25741 alpha 572 beta 6435 d 25740 fac {2: 2, 3: 2, 5: 1, 11: 1, 13: 1}
+51481 alpha 260 beta 25740 d 25740 fac {2: 2, 3: 2, 5: 1, 11: 1, 13: 1}
+25759 alpha 1431 beta 25758 d 25758 fac {2: 1, 3: 5, 53: 1}
+25793 alpha 1612 beta 25792 d 25792 fac {2: 6, 13: 1, 31: 1}
+51647 alpha 3689 beta 25823 d 25823 fac {7: 2, 17: 1, 31: 1}
+25841 alpha 12920 beta 25840 d 25840 fac {2: 4, 5: 1, 17: 1, 19: 1}
+77527 alpha 12921 beta 25842 d 25842 fac {2: 1, 3: 1, 59: 1, 73: 1}
+25913 alpha 3239 beta 25912 d 25912 fac {2: 3, 41: 1, 79: 1}
+52081 alpha 13020 beta 26040 d 26040 fac {2: 3, 3: 1, 5: 1, 7: 1, 31: 1}
+52201 alpha 13050 beta 26100 d 26100 fac {2: 2, 3: 2, 5: 2, 29: 1}
+52391 alpha 26195 beta 845 d 26195 fac {5: 1, 13: 2, 31: 1}
+26227 alpha 558 beta 26226 d 26226 fac {2: 1, 3: 2, 31: 1, 47: 1}
+78691 alpha 26230 beta 5246 d 26230 fac {2: 1, 5: 1, 43: 1, 61: 1}
+26251 alpha 26250 beta 150 d 26250 fac {2: 1, 3: 1, 5: 4, 7: 1}
+52561 alpha 1752 beta 26280 d 26280 fac {2: 3, 3: 2, 5: 1, 73: 1}
+26317 alpha 68 beta 6579 d 26316 fac {2: 2, 3: 2, 17: 1, 43: 1}
+26321 alpha 13160 beta 26320 d 26320 fac {2: 4, 5: 1, 7: 1, 47: 1}
+26489 alpha 13244 beta 26488 d 26488 fac {2: 3, 7: 1, 11: 1, 43: 1}
+26501 alpha 26500 beta 26500 d 26500 fac {2: 2, 5: 3, 53: 1}
+53089 alpha 26544 beta 8848 d 26544 fac {2: 4, 3: 1, 7: 1, 79: 1}
+26561 alpha 3320 beta 26560 d 26560 fac {2: 6, 5: 1, 83: 1}
+26573 alpha 26572 beta 3796 d 26572 fac {2: 2, 7: 1, 13: 1, 73: 1}
+53281 alpha 26640 beta 13320 d 26640 fac {2: 4, 3: 2, 5: 1, 37: 1}
+53353 alpha 26676 beta 702 d 26676 fac {2: 2, 3: 3, 13: 1, 19: 1}
+26681 alpha 13340 beta 5336 d 26680 fac {2: 3, 5: 1, 23: 1, 29: 1}
+26731 alpha 2970 beta 26730 d 26730 fac {2: 1, 3: 5, 5: 1, 11: 1}
+53569 alpha 8928 beta 26784 d 26784 fac {2: 5, 3: 3, 31: 1}
+53593 alpha 26796 beta 3828 d 26796 fac {2: 2, 3: 1, 7: 1, 11: 1, 29: 1}
+26801 alpha 13400 beta 26800 d 26800 fac {2: 4, 5: 2, 67: 1}
+26839 alpha 13419 beta 26838 d 26838 fac {2: 1, 3: 3, 7: 1, 71: 1}
+26861 alpha 26860 beta 26860 d 26860 fac {2: 2, 5: 1, 17: 1, 79: 1}
+26863 alpha 13431 beta 8954 d 26862 fac {2: 1, 3: 1, 11: 2, 37: 1}
+53857 alpha 26928 beta 26928 d 26928 fac {2: 4, 3: 2, 11: 1, 17: 1}
+53951 alpha 26975 beta 5395 d 26975 fac {5: 2, 13: 1, 83: 1}
+26981 alpha 5396 beta 26980 d 26980 fac {2: 2, 5: 1, 19: 1, 71: 1}
+27011 alpha 27010 beta 13505 d 27010 fac {2: 1, 5: 1, 37: 1, 73: 1}
+27031 alpha 2703 beta 9010 d 27030 fac {2: 1, 3: 1, 5: 1, 17: 1, 53: 1}
+27061 alpha 27060 beta 1353 d 27060 fac {2: 2, 3: 1, 5: 1, 11: 1, 41: 1}
+54121 alpha 9020 beta 27060 d 27060 fac {2: 2, 3: 1, 5: 1, 11: 1, 41: 1}
+54167 alpha 3869 beta 27083 d 27083 fac {7: 1, 53: 1, 73: 1}
+27091 alpha 27090 beta 258 d 27090 fac {2: 1, 3: 2, 5: 1, 7: 1, 43: 1}
+81421 alpha 27140 beta 6785 d 27140 fac {2: 2, 5: 1, 23: 1, 59: 1}
+27259 alpha 27258 beta 1298 d 27258 fac {2: 1, 3: 1, 7: 1, 11: 1, 59: 1}
+27281 alpha 3410 beta 2480 d 27280 fac {2: 4, 5: 1, 11: 1, 31: 1}
+54601 alpha 27300 beta 2730 d 27300 fac {2: 2, 3: 1, 5: 2, 7: 1, 13: 1}
+27329 alpha 6832 beta 27328 d 27328 fac {2: 6, 7: 1, 61: 1}
+54673 alpha 9112 beta 13668 d 27336 fac {2: 3, 3: 1, 17: 1, 67: 1}
+54721 alpha 380 beta 27360 d 27360 fac {2: 5, 3: 2, 5: 1, 19: 1}
+27449 alpha 6862 beta 27448 d 27448 fac {2: 3, 47: 1, 73: 1}
+55057 alpha 27528 beta 27528 d 27528 fac {2: 3, 3: 1, 31: 1, 37: 1}
+55343 alpha 3953 beta 27671 d 27671 fac {7: 1, 59: 1, 67: 1}
+27691 alpha 9230 beta 27690 d 27690 fac {2: 1, 3: 1, 5: 1, 13: 1, 71: 1}
+27739 alpha 3082 beta 27738 d 27738 fac {2: 1, 3: 2, 23: 1, 67: 1}
+83221 alpha 27740 beta 2774 d 27740 fac {2: 2, 5: 1, 19: 1, 73: 1}
+27751 alpha 555 beta 27750 d 27750 fac {2: 1, 3: 1, 5: 3, 37: 1}
+55511 alpha 27755 beta 27755 d 27755 fac {5: 1, 7: 1, 13: 1, 61: 1}
+27779 alpha 27778 beta 13889 d 27778 fac {2: 1, 17: 1, 19: 1, 43: 1}
+27809 alpha 1738 beta 27808 d 27808 fac {2: 5, 11: 1, 79: 1}
+27847 alpha 13923 beta 9282 d 27846 fac {2: 1, 3: 2, 7: 1, 13: 1, 17: 1}
+27901 alpha 27900 beta 6975 d 27900 fac {2: 2, 3: 2, 5: 2, 31: 1}
+27919 alpha 13959 beta 27918 d 27918 fac {2: 1, 3: 3, 11: 1, 47: 1}
+27967 alpha 4661 beta 27966 d 27966 fac {2: 1, 3: 1, 59: 1, 79: 1}
+28001 alpha 500 beta 28000 d 28000 fac {2: 5, 5: 3, 7: 1}
+28051 alpha 28050 beta 9350 d 28050 fac {2: 1, 3: 1, 5: 2, 11: 1, 17: 1}
+28183 alpha 4697 beta 28182 d 28182 fac {2: 1, 3: 1, 7: 1, 11: 1, 61: 1}
+56377 alpha 28188 beta 7047 d 28188 fac {2: 2, 3: 5, 29: 1}
+56401 alpha 28200 beta 28200 d 28200 fac {2: 3, 3: 1, 5: 2, 47: 1}
+28211 alpha 28210 beta 14105 d 28210 fac {2: 1, 5: 1, 7: 1, 13: 1, 31: 1}
+28289 alpha 14144 beta 2176 d 28288 fac {2: 7, 13: 1, 17: 1}
+28351 alpha 2835 beta 1350 d 28350 fac {2: 1, 3: 4, 5: 2, 7: 1}
+28387 alpha 28386 beta 28386 d 28386 fac {2: 1, 3: 2, 19: 1, 83: 1}
+28409 alpha 7102 beta 28408 d 28408 fac {2: 3, 53: 1, 67: 1}
+56951 alpha 28475 beta 28475 d 28475 fac {5: 2, 17: 1, 67: 1}
+57073 alpha 14268 beta 28536 d 28536 fac {2: 3, 3: 1, 29: 1, 41: 1}
+28549 alpha 28548 beta 14274 d 28548 fac {2: 2, 3: 2, 13: 1, 61: 1}
+57097 alpha 28548 beta 793 d 28548 fac {2: 2, 3: 2, 13: 1, 61: 1}
+57191 alpha 28595 beta 4085 d 28595 fac {5: 1, 7: 1, 19: 1, 43: 1}
+57241 alpha 28620 beta 4770 d 28620 fac {2: 2, 3: 3, 5: 1, 53: 1}
+86011 alpha 28670 beta 28670 d 28670 fac {2: 1, 5: 1, 47: 1, 61: 1}
+28711 alpha 14355 beta 28710 d 28710 fac {2: 1, 3: 2, 5: 1, 11: 1, 29: 1}
+57457 alpha 513 beta 28728 d 28728 fac {2: 3, 3: 3, 7: 1, 19: 1}
+28793 alpha 14396 beta 28792 d 28792 fac {2: 3, 59: 1, 61: 1}
+28843 alpha 28842 beta 2622 d 28842 fac {2: 1, 3: 1, 11: 1, 19: 1, 23: 1}
+28901 alpha 5780 beta 28900 d 28900 fac {2: 2, 5: 2, 17: 2}
+28909 alpha 28908 beta 2409 d 28908 fac {2: 2, 3: 2, 11: 1, 73: 1}
+29009 alpha 14504 beta 29008 d 29008 fac {2: 4, 7: 2, 37: 1}
+29147 alpha 29146 beta 14573 d 29146 fac {2: 1, 13: 1, 19: 1, 59: 1}
+58321 alpha 29160 beta 729 d 29160 fac {2: 3, 3: 6, 5: 1}
+29173 alpha 29172 beta 4862 d 29172 fac {2: 2, 3: 1, 11: 1, 13: 1, 17: 1}
+58369 alpha 14592 beta 29184 d 29184 fac {2: 9, 3: 1, 19: 1}
+29201 alpha 3650 beta 29200 d 29200 fac {2: 4, 5: 2, 73: 1}
+29251 alpha 29250 beta 5850 d 29250 fac {2: 1, 3: 2, 5: 3, 13: 1}
+29347 alpha 9782 beta 29346 d 29346 fac {2: 1, 3: 1, 67: 1, 73: 1}
+29383 alpha 14691 beta 9794 d 29382 fac {2: 1, 3: 1, 59: 1, 83: 1}
+29389 alpha 29388 beta 14694 d 29388 fac {2: 2, 3: 1, 31: 1, 79: 1}
+29501 alpha 29500 beta 29500 d 29500 fac {2: 2, 5: 3, 59: 1}
+29527 alpha 4921 beta 29526 d 29526 fac {2: 1, 3: 1, 7: 1, 19: 1, 37: 1}
+29537 alpha 14768 beta 29536 d 29536 fac {2: 5, 13: 1, 71: 1}
+29581 alpha 348 beta 7395 d 29580 fac {2: 2, 3: 1, 5: 1, 17: 1, 29: 1}
+29611 alpha 1410 beta 29610 d 29610 fac {2: 1, 3: 2, 5: 1, 7: 1, 47: 1}
+29671 alpha 14835 beta 9890 d 29670 fac {2: 1, 3: 1, 5: 1, 23: 1, 43: 1}
+29717 alpha 29716 beta 29716 d 29716 fac {2: 2, 17: 1, 19: 1, 23: 1}
+59497 alpha 9916 beta 14874 d 29748 fac {2: 2, 3: 1, 37: 1, 67: 1}
+59567 alpha 29783 beta 2291 d 29783 fac {13: 1, 29: 1, 79: 1}
+59617 alpha 29808 beta 29808 d 29808 fac {2: 4, 3: 4, 23: 1}
+29921 alpha 14960 beta 29920 d 29920 fac {2: 5, 5: 1, 11: 1, 17: 1}
+59879 alpha 29939 beta 29939 d 29939 fac {7: 2, 13: 1, 47: 1}
+29947 alpha 4278 beta 29946 d 29946 fac {2: 1, 3: 1, 7: 1, 23: 1, 31: 1}
+89839 alpha 14973 beta 434 d 29946 fac {2: 1, 3: 1, 7: 1, 23: 1, 31: 1}
+29989 alpha 29988 beta 2499 d 29988 fac {2: 2, 3: 2, 7: 2, 17: 1}
+30013 alpha 30012 beta 7503 d 30012 fac {2: 2, 3: 1, 41: 1, 61: 1}
+30133 alpha 10044 beta 7533 d 30132 fac {2: 2, 3: 5, 31: 1}
+30161 alpha 7540 beta 30160 d 30160 fac {2: 4, 5: 1, 13: 1, 29: 1}
+30211 alpha 30210 beta 30210 d 30210 fac {2: 1, 3: 1, 5: 1, 19: 1, 53: 1}
+30223 alpha 5037 beta 30222 d 30222 fac {2: 1, 3: 2, 23: 1, 73: 1}
+30269 alpha 92 beta 30268 d 30268 fac {2: 2, 7: 1, 23: 1, 47: 1}
+60649 alpha 7581 beta 30324 d 30324 fac {2: 2, 3: 1, 7: 1, 19: 2}
+30341 alpha 30340 beta 30340 d 30340 fac {2: 2, 5: 1, 37: 1, 41: 1}
+30493 alpha 2772 beta 15246 d 30492 fac {2: 2, 3: 2, 7: 1, 11: 2}
+61007 alpha 30503 beta 30503 d 30503 fac {11: 1, 47: 1, 59: 1}
+61057 alpha 30528 beta 3392 d 30528 fac {2: 6, 3: 2, 53: 1}
+61153 alpha 30576 beta 15288 d 30576 fac {2: 4, 3: 1, 7: 2, 13: 1}
+30637 alpha 30636 beta 15318 d 30636 fac {2: 2, 3: 2, 23: 1, 37: 1}
+30661 alpha 30660 beta 2190 d 30660 fac {2: 2, 3: 1, 5: 1, 7: 1, 73: 1}
+30703 alpha 15351 beta 30702 d 30702 fac {2: 1, 3: 1, 7: 1, 17: 1, 43: 1}
+61441 alpha 5120 beta 30720 d 30720 fac {2: 11, 3: 1, 5: 1}
+30781 alpha 30780 beta 15390 d 30780 fac {2: 2, 3: 4, 5: 1, 19: 1}
+30871 alpha 15435 beta 30870 d 30870 fac {2: 1, 3: 2, 5: 1, 7: 3}
+61751 alpha 30875 beta 1235 d 30875 fac {5: 3, 13: 1, 19: 1}
+30941 alpha 30940 beta 30940 d 30940 fac {2: 2, 5: 1, 7: 1, 13: 1, 17: 1}
+30977 alpha 1936 beta 30976 d 30976 fac {2: 8, 11: 2}
+62017 alpha 31008 beta 31008 d 31008 fac {2: 5, 3: 1, 17: 1, 19: 1}
+31051 alpha 1242 beta 10350 d 31050 fac {2: 1, 3: 3, 5: 2, 23: 1}
+31123 alpha 4446 beta 31122 d 31122 fac {2: 1, 3: 2, 7: 1, 13: 1, 19: 1}
+62351 alpha 31175 beta 31175 d 31175 fac {5: 2, 29: 1, 43: 1}
+62401 alpha 31200 beta 31200 d 31200 fac {2: 5, 3: 1, 5: 2, 13: 1}
+31357 alpha 31356 beta 603 d 31356 fac {2: 2, 3: 2, 13: 1, 67: 1}
+31477 alpha 10492 beta 15738 d 31476 fac {2: 2, 3: 1, 43: 1, 61: 1}
+94447 alpha 477 beta 31482 d 31482 fac {2: 1, 3: 3, 11: 1, 53: 1}
+63073 alpha 31536 beta 10512 d 31536 fac {2: 4, 3: 3, 73: 1}
+31541 alpha 6308 beta 31540 d 31540 fac {2: 2, 5: 1, 19: 1, 83: 1}
+31601 alpha 3950 beta 31600 d 31600 fac {2: 4, 5: 2, 79: 1}
+31649 alpha 989 beta 31648 d 31648 fac {2: 5, 23: 1, 43: 1}
+63337 alpha 31668 beta 31668 d 31668 fac {2: 2, 3: 1, 7: 1, 13: 1, 29: 1}
+63361 alpha 6336 beta 31680 d 31680 fac {2: 6, 3: 2, 5: 1, 11: 1}
+31769 alpha 3971 beta 152 d 31768 fac {2: 3, 11: 1, 19: 2}
+63601 alpha 15900 beta 6360 d 31800 fac {2: 3, 3: 1, 5: 2, 53: 1}
+63649 alpha 10608 beta 1989 d 31824 fac {2: 4, 3: 2, 13: 1, 17: 1}
+31907 alpha 31906 beta 15953 d 31906 fac {2: 1, 7: 1, 43: 1, 53: 1}
+31981 alpha 6396 beta 205 d 31980 fac {2: 2, 3: 1, 5: 1, 13: 1, 41: 1}
+64033 alpha 10672 beta 8004 d 32016 fac {2: 4, 3: 1, 23: 1, 29: 1}
+32077 alpha 32076 beta 5346 d 32076 fac {2: 2, 3: 6, 11: 1}
+64153 alpha 10692 beta 16038 d 32076 fac {2: 2, 3: 6, 11: 1}
+32117 alpha 32116 beta 32116 d 32116 fac {2: 2, 7: 1, 31: 1, 37: 1}
+32191 alpha 16095 beta 6438 d 32190 fac {2: 1, 3: 1, 5: 1, 29: 1, 37: 1}
+32251 alpha 2150 beta 32250 d 32250 fac {2: 1, 3: 1, 5: 3, 43: 1}
+64513 alpha 32256 beta 576 d 32256 fac {2: 9, 3: 2, 7: 1}
+32341 alpha 32340 beta 245 d 32340 fac {2: 2, 3: 1, 5: 1, 7: 2, 11: 1}
+32369 alpha 16184 beta 4624 d 32368 fac {2: 4, 7: 1, 17: 2}
+32371 alpha 32370 beta 6474 d 32370 fac {2: 1, 3: 1, 5: 1, 13: 1, 83: 1}
+97171 alpha 32390 beta 6478 d 32390 fac {2: 1, 5: 1, 41: 1, 79: 1}
+32413 alpha 10804 beta 8103 d 32412 fac {2: 2, 3: 1, 37: 1, 73: 1}
+32429 alpha 2948 beta 32428 d 32428 fac {2: 2, 11: 2, 67: 1}
+32491 alpha 32490 beta 10830 d 32490 fac {2: 1, 3: 2, 5: 1, 19: 2}
+97501 alpha 32500 beta 16250 d 32500 fac {2: 2, 5: 4, 13: 1}
+32537 alpha 16268 beta 32536 d 32536 fac {2: 3, 7: 2, 83: 1}
+32561 alpha 16280 beta 2960 d 32560 fac {2: 4, 5: 1, 11: 1, 37: 1}
+32563 alpha 32562 beta 402 d 32562 fac {2: 1, 3: 5, 67: 1}
+32707 alpha 10902 beta 32706 d 32706 fac {2: 1, 3: 2, 23: 1, 79: 1}
+32719 alpha 16359 beta 32718 d 32718 fac {2: 1, 3: 1, 7: 1, 19: 1, 41: 1}
+65519 alpha 32759 beta 32759 d 32759 fac {17: 1, 41: 1, 47: 1}
+32801 alpha 3280 beta 32800 d 32800 fac {2: 5, 5: 2, 41: 1}
+32803 alpha 4686 beta 2982 d 32802 fac {2: 1, 3: 1, 7: 1, 11: 1, 71: 1}
+98491 alpha 32830 beta 32830 d 32830 fac {2: 1, 5: 1, 7: 2, 67: 1}
+32869 alpha 10956 beta 8217 d 32868 fac {2: 2, 3: 2, 11: 1, 83: 1}
+32887 alpha 16443 beta 32886 d 32886 fac {2: 1, 3: 4, 7: 1, 29: 1}
+32941 alpha 32940 beta 16470 d 32940 fac {2: 2, 3: 3, 5: 1, 61: 1}
+33151 alpha 5525 beta 33150 d 33150 fac {2: 1, 3: 1, 5: 2, 13: 1, 17: 1}
+33181 alpha 11060 beta 8295 d 33180 fac {2: 2, 3: 1, 5: 1, 7: 1, 79: 1}
+66361 alpha 33180 beta 158 d 33180 fac {2: 2, 3: 1, 5: 1, 7: 1, 79: 1}
+33211 alpha 33210 beta 33210 d 33210 fac {2: 1, 3: 4, 5: 1, 41: 1}
+66431 alpha 4745 beta 33215 d 33215 fac {5: 1, 7: 1, 13: 1, 73: 1}
+66457 alpha 213 beta 33228 d 33228 fac {2: 2, 3: 2, 13: 1, 71: 1}
+66529 alpha 3024 beta 16632 d 33264 fac {2: 4, 3: 3, 7: 1, 11: 1}
+66553 alpha 33276 beta 33276 d 33276 fac {2: 2, 3: 1, 47: 1, 59: 1}
+33301 alpha 33300 beta 16650 d 33300 fac {2: 2, 3: 2, 5: 2, 37: 1}
+66601 alpha 33300 beta 16650 d 33300 fac {2: 2, 3: 2, 5: 2, 37: 1}
+33391 alpha 2385 beta 6678 d 33390 fac {2: 1, 3: 2, 5: 1, 7: 1, 53: 1}
+33581 alpha 33580 beta 33580 d 33580 fac {2: 2, 5: 1, 23: 1, 73: 1}
+33713 alpha 8428 beta 33712 d 33712 fac {2: 4, 7: 2, 43: 1}
+33749 alpha 33748 beta 33748 d 33748 fac {2: 2, 11: 1, 13: 1, 59: 1}
+33751 alpha 1875 beta 1350 d 33750 fac {2: 1, 3: 3, 5: 4}
+33797 alpha 1988 beta 33796 d 33796 fac {2: 2, 7: 1, 17: 1, 71: 1}
+33931 alpha 33930 beta 2262 d 33930 fac {2: 1, 3: 2, 5: 1, 13: 1, 29: 1}
+33967 alpha 16983 beta 33966 d 33966 fac {2: 1, 3: 3, 17: 1, 37: 1}
+68041 alpha 34020 beta 34020 d 34020 fac {2: 2, 3: 5, 5: 1, 7: 1}
+34039 alpha 279 beta 34038 d 34038 fac {2: 1, 3: 2, 31: 1, 61: 1}
+68113 alpha 34056 beta 1419 d 34056 fac {2: 3, 3: 2, 11: 1, 43: 1}
+68161 alpha 17040 beta 34080 d 34080 fac {2: 5, 3: 1, 5: 1, 71: 1}
+34123 alpha 34122 beta 34122 d 34122 fac {2: 1, 3: 1, 11: 2, 47: 1}
+68329 alpha 34164 beta 34164 d 34164 fac {2: 2, 3: 2, 13: 1, 73: 1}
+34171 alpha 34170 beta 34170 d 34170 fac {2: 1, 3: 1, 5: 1, 17: 1, 67: 1}
+34217 alpha 4277 beta 34216 d 34216 fac {2: 3, 7: 1, 13: 1, 47: 1}
+34301 alpha 6860 beta 34300 d 34300 fac {2: 2, 5: 2, 7: 3}
+34337 alpha 17168 beta 34336 d 34336 fac {2: 5, 29: 1, 37: 1}
+68881 alpha 11480 beta 17220 d 34440 fac {2: 3, 3: 1, 5: 1, 7: 1, 41: 1}
+34457 alpha 8614 beta 34456 d 34456 fac {2: 3, 59: 1, 73: 1}
+69001 alpha 3450 beta 34500 d 34500 fac {2: 2, 3: 1, 5: 3, 23: 1}
+69191 alpha 34595 beta 34595 d 34595 fac {5: 1, 11: 1, 17: 1, 37: 1}
+34603 alpha 34602 beta 34602 d 34602 fac {2: 1, 3: 1, 73: 1, 79: 1}
+34649 alpha 17324 beta 34648 d 34648 fac {2: 3, 61: 1, 71: 1}
+34651 alpha 34650 beta 1386 d 34650 fac {2: 1, 3: 2, 5: 2, 7: 1, 11: 1}
+69313 alpha 34656 beta 2888 d 34656 fac {2: 5, 3: 1, 19: 2}
+34687 alpha 17343 beta 11562 d 34686 fac {2: 1, 3: 2, 41: 1, 47: 1}
+34693 alpha 11564 beta 8673 d 34692 fac {2: 2, 3: 1, 7: 2, 59: 1}
+34721 alpha 4340 beta 34720 d 34720 fac {2: 5, 5: 1, 7: 1, 31: 1}
+34781 alpha 34780 beta 34780 d 34780 fac {2: 2, 5: 1, 37: 1, 47: 1}
+34841 alpha 4355 beta 34840 d 34840 fac {2: 3, 5: 1, 13: 1, 67: 1}
+34961 alpha 2185 beta 34960 d 34960 fac {2: 4, 5: 1, 19: 1, 23: 1}
+34981 alpha 34980 beta 1166 d 34980 fac {2: 2, 3: 1, 5: 1, 11: 1, 53: 1}
+70177 alpha 35088 beta 8772 d 35088 fac {2: 4, 3: 1, 17: 1, 43: 1}
+70201 alpha 35100 beta 11700 d 35100 fac {2: 2, 3: 3, 5: 2, 13: 1}
+35201 alpha 1100 beta 35200 d 35200 fac {2: 7, 5: 2, 11: 1}
+35251 alpha 11750 beta 35250 d 35250 fac {2: 1, 3: 1, 5: 3, 47: 1}
+70753 alpha 35376 beta 2211 d 35376 fac {2: 4, 3: 1, 11: 1, 67: 1}
+35381 alpha 7076 beta 35380 d 35380 fac {2: 2, 5: 1, 29: 1, 61: 1}
+35393 alpha 17696 beta 35392 d 35392 fac {2: 6, 7: 1, 79: 1}
+70849 alpha 35424 beta 1312 d 35424 fac {2: 5, 3: 3, 41: 1}
+35491 alpha 2730 beta 5070 d 35490 fac {2: 1, 3: 1, 5: 1, 7: 1, 13: 2}
+35531 alpha 7106 beta 17765 d 35530 fac {2: 1, 5: 1, 11: 1, 17: 1, 19: 1}
+35533 alpha 35532 beta 2961 d 35532 fac {2: 2, 3: 3, 7: 1, 47: 1}
+71209 alpha 35604 beta 8901 d 35604 fac {2: 2, 3: 2, 23: 1, 43: 1}
+35671 alpha 17835 beta 35670 d 35670 fac {2: 1, 3: 1, 5: 1, 29: 1, 41: 1}
+35729 alpha 17864 beta 35728 d 35728 fac {2: 4, 7: 1, 11: 1, 29: 1}
+35771 alpha 5110 beta 3577 d 35770 fac {2: 1, 5: 1, 7: 2, 73: 1}
+35837 alpha 35836 beta 35836 d 35836 fac {2: 2, 17: 2, 31: 1}
+71713 alpha 35856 beta 17928 d 35856 fac {2: 4, 3: 3, 83: 1}
+35869 alpha 11956 beta 17934 d 35868 fac {2: 2, 3: 1, 7: 2, 61: 1}
+71809 alpha 11968 beta 35904 d 35904 fac {2: 6, 3: 1, 11: 1, 17: 1}
+35911 alpha 17955 beta 11970 d 35910 fac {2: 1, 3: 3, 5: 1, 7: 1, 19: 1}
+36037 alpha 36036 beta 9009 d 36036 fac {2: 2, 3: 2, 7: 1, 11: 1, 13: 1}
+72073 alpha 36036 beta 36036 d 36036 fac {2: 2, 3: 2, 7: 1, 11: 1, 13: 1}
+36109 alpha 36108 beta 9027 d 36108 fac {2: 2, 3: 2, 17: 1, 59: 1}
+36209 alpha 2263 beta 36208 d 36208 fac {2: 4, 31: 1, 73: 1}
+36251 alpha 36250 beta 18125 d 36250 fac {2: 1, 5: 4, 29: 1}
+72671 alpha 36335 beta 7267 d 36335 fac {5: 1, 13: 2, 43: 1}
+36341 alpha 36340 beta 36340 d 36340 fac {2: 2, 5: 1, 23: 1, 79: 1}
+36353 alpha 18176 beta 36352 d 36352 fac {2: 9, 71: 1}
+36451 alpha 7290 beta 12150 d 36450 fac {2: 1, 3: 6, 5: 2}
+73009 alpha 12168 beta 18252 d 36504 fac {2: 3, 3: 3, 13: 2}
+36541 alpha 4060 beta 9135 d 36540 fac {2: 2, 3: 2, 5: 1, 7: 1, 29: 1}
+36571 alpha 36570 beta 36570 d 36570 fac {2: 1, 3: 1, 5: 1, 23: 1, 53: 1}
+36653 alpha 36652 beta 36652 d 36652 fac {2: 2, 7: 2, 11: 1, 17: 1}
+36709 alpha 36708 beta 2622 d 36708 fac {2: 2, 3: 1, 7: 1, 19: 1, 23: 1}
+36779 alpha 36778 beta 18389 d 36778 fac {2: 1, 7: 1, 37: 1, 71: 1}
+73751 alpha 36875 beta 36875 d 36875 fac {5: 4, 59: 1}
+36901 alpha 36900 beta 18450 d 36900 fac {2: 2, 3: 2, 5: 2, 41: 1}
+36947 alpha 36946 beta 1421 d 36946 fac {2: 1, 7: 2, 13: 1, 29: 1}
+36973 alpha 36972 beta 18486 d 36972 fac {2: 2, 3: 2, 13: 1, 79: 1}
+74257 alpha 18564 beta 5304 d 37128 fac {2: 3, 3: 1, 7: 1, 13: 1, 17: 1}
+37171 alpha 118 beta 37170 d 37170 fac {2: 1, 3: 2, 5: 1, 7: 1, 59: 1}
+37181 alpha 37180 beta 37180 d 37180 fac {2: 2, 5: 1, 11: 1, 13: 2}
+74521 alpha 3726 beta 37260 d 37260 fac {2: 2, 3: 4, 5: 1, 23: 1}
+37313 alpha 9328 beta 37312 d 37312 fac {2: 6, 11: 1, 53: 1}
+37423 alpha 6237 beta 5346 d 37422 fac {2: 1, 3: 5, 7: 1, 11: 1}
+37571 alpha 37570 beta 18785 d 37570 fac {2: 1, 5: 1, 13: 1, 17: 2}
+75167 alpha 5369 beta 37583 d 37583 fac {7: 2, 13: 1, 59: 1}
+75169 alpha 1392 beta 37584 d 37584 fac {2: 4, 3: 4, 29: 1}
+37643 alpha 37642 beta 18821 d 37642 fac {2: 1, 11: 1, 29: 1, 59: 1}
+75337 alpha 18834 beta 37668 d 37668 fac {2: 2, 3: 1, 43: 1, 73: 1}
+37889 alpha 18944 beta 37888 d 37888 fac {2: 10, 37: 1}
+37951 alpha 18975 beta 37950 d 37950 fac {2: 1, 3: 1, 5: 2, 11: 1, 23: 1}
+37963 alpha 37962 beta 37962 d 37962 fac {2: 1, 3: 3, 19: 1, 37: 1}
+37997 alpha 37996 beta 37996 d 37996 fac {2: 2, 7: 1, 23: 1, 59: 1}
+76129 alpha 19032 beta 38064 d 38064 fac {2: 4, 3: 1, 13: 1, 61: 1}
+38149 alpha 3468 beta 6358 d 38148 fac {2: 2, 3: 1, 11: 1, 17: 2}
+76343 alpha 38171 beta 38171 d 38171 fac {7: 2, 19: 1, 41: 1}
+76441 alpha 38220 beta 38220 d 38220 fac {2: 2, 3: 1, 5: 1, 7: 2, 13: 1}
+38237 alpha 38236 beta 3476 d 38236 fac {2: 2, 11: 2, 79: 1}
+38273 alpha 2392 beta 38272 d 38272 fac {2: 7, 13: 1, 23: 1}
+76753 alpha 9594 beta 38376 d 38376 fac {2: 3, 3: 2, 13: 1, 41: 1}
+76801 alpha 38400 beta 96 d 38400 fac {2: 9, 3: 1, 5: 2}
+38431 alpha 549 beta 12810 d 38430 fac {2: 1, 3: 2, 5: 1, 7: 1, 61: 1}
+38459 alpha 38458 beta 2747 d 38458 fac {2: 1, 7: 1, 41: 1, 67: 1}
+76943 alpha 38471 beta 38471 d 38471 fac {17: 1, 31: 1, 73: 1}
+38501 alpha 38500 beta 1540 d 38500 fac {2: 2, 5: 3, 7: 1, 11: 1}
+38557 alpha 38556 beta 19278 d 38556 fac {2: 2, 3: 4, 7: 1, 17: 1}
+38611 alpha 12870 beta 38610 d 38610 fac {2: 1, 3: 3, 5: 1, 11: 1, 13: 1}
+38629 alpha 38628 beta 19314 d 38628 fac {2: 2, 3: 2, 29: 1, 37: 1}
+77351 alpha 7735 beta 38675 d 38675 fac {5: 2, 7: 1, 13: 1, 17: 1}
+77377 alpha 12896 beta 38688 d 38688 fac {2: 5, 3: 1, 13: 1, 31: 1}
+77521 alpha 38760 beta 38760 d 38760 fac {2: 3, 3: 1, 5: 1, 17: 1, 19: 1}
+38767 alpha 19383 beta 12922 d 38766 fac {2: 1, 3: 1, 7: 1, 13: 1, 71: 1}
+77689 alpha 19422 beta 38844 d 38844 fac {2: 2, 3: 2, 13: 1, 83: 1}
+38851 alpha 12950 beta 38850 d 38850 fac {2: 1, 3: 1, 5: 2, 7: 1, 37: 1}
+77761 alpha 38880 beta 38880 d 38880 fac {2: 5, 3: 5, 5: 1}
+38917 alpha 12972 beta 19458 d 38916 fac {2: 2, 3: 2, 23: 1, 47: 1}
+39041 alpha 19520 beta 39040 d 39040 fac {2: 7, 5: 1, 61: 1}
+78121 alpha 5580 beta 4340 d 39060 fac {2: 2, 3: 2, 5: 1, 7: 1, 31: 1}
+78167 alpha 39083 beta 2299 d 39083 fac {11: 2, 17: 1, 19: 1}
+39103 alpha 19551 beta 5586 d 39102 fac {2: 1, 3: 1, 7: 3, 19: 1}
+39209 alpha 19604 beta 39208 d 39208 fac {2: 3, 13: 2, 29: 1}
+39293 alpha 39292 beta 39292 d 39292 fac {2: 2, 11: 1, 19: 1, 47: 1}
+39343 alpha 19671 beta 39342 d 39342 fac {2: 1, 3: 1, 79: 1, 83: 1}
+39397 alpha 39396 beta 19698 d 39396 fac {2: 2, 3: 1, 7: 2, 67: 1}
+39443 alpha 39442 beta 19721 d 39442 fac {2: 1, 13: 1, 37: 1, 41: 1}
+39509 alpha 2324 beta 39508 d 39508 fac {2: 2, 7: 1, 17: 1, 83: 1}
+39521 alpha 9880 beta 39520 d 39520 fac {2: 5, 5: 1, 13: 1, 19: 1}
+79201 alpha 3600 beta 19800 d 39600 fac {2: 4, 3: 2, 5: 2, 11: 1}
+39607 alpha 943 beta 39606 d 39606 fac {2: 1, 3: 1, 7: 1, 23: 1, 41: 1}
+39619 alpha 39618 beta 13206 d 39618 fac {2: 1, 3: 2, 31: 1, 71: 1}
+39733 alpha 39732 beta 2838 d 39732 fac {2: 2, 3: 1, 7: 1, 11: 1, 43: 1}
+39761 alpha 2485 beta 39760 d 39760 fac {2: 4, 5: 1, 7: 1, 71: 1}
+39799 alpha 2211 beta 39798 d 39798 fac {2: 1, 3: 3, 11: 1, 67: 1}
+79633 alpha 39816 beta 19908 d 39816 fac {2: 3, 3: 2, 7: 1, 79: 1}
+39857 alpha 4982 beta 39856 d 39856 fac {2: 4, 47: 1, 53: 1}
+39883 alpha 13294 beta 39882 d 39882 fac {2: 1, 3: 1, 17: 2, 23: 1}
+39901 alpha 39900 beta 190 d 39900 fac {2: 2, 3: 1, 5: 2, 7: 1, 19: 1}
+79847 alpha 39923 beta 39923 d 39923 fac {13: 1, 37: 1, 83: 1}
+39929 alpha 19964 beta 39928 d 39928 fac {2: 3, 7: 1, 23: 1, 31: 1}
+79873 alpha 39936 beta 1536 d 39936 fac {2: 10, 3: 1, 13: 1}
+80447 alpha 40223 beta 40223 d 40223 fac {19: 1, 29: 1, 73: 1}
+40357 alpha 13452 beta 10089 d 40356 fac {2: 2, 3: 2, 19: 1, 59: 1}
+80713 alpha 40356 beta 40356 d 40356 fac {2: 2, 3: 2, 19: 1, 59: 1}
+40427 alpha 40426 beta 20213 d 40426 fac {2: 1, 17: 1, 29: 1, 41: 1}
+40433 alpha 2527 beta 2128 d 40432 fac {2: 4, 7: 1, 19: 2}
+40471 alpha 1349 beta 40470 d 40470 fac {2: 1, 3: 1, 5: 1, 19: 1, 71: 1}
+81001 alpha 2025 beta 4500 d 40500 fac {2: 2, 3: 4, 5: 3}
+81071 alpha 40535 beta 605 d 40535 fac {5: 1, 11: 2, 67: 1}
+40627 alpha 40626 beta 40626 d 40626 fac {2: 1, 3: 2, 37: 1, 61: 1}
+40699 alpha 40698 beta 40698 d 40698 fac {2: 1, 3: 2, 7: 1, 17: 1, 19: 1}
+81409 alpha 10176 beta 13568 d 40704 fac {2: 8, 3: 1, 53: 1}
+81649 alpha 20412 beta 40824 d 40824 fac {2: 3, 3: 6, 7: 1}
+81839 alpha 40919 beta 40919 d 40919 fac {17: 1, 29: 1, 83: 1}
+82009 alpha 4556 beta 2412 d 41004 fac {2: 2, 3: 2, 17: 1, 67: 1}
+41023 alpha 20511 beta 4558 d 41022 fac {2: 1, 3: 2, 43: 1, 53: 1}
+82129 alpha 696 beta 20532 d 41064 fac {2: 3, 3: 1, 29: 1, 59: 1}
+41081 alpha 5135 beta 41080 d 41080 fac {2: 3, 5: 1, 13: 1, 79: 1}
+41141 alpha 41140 beta 41140 d 41140 fac {2: 2, 5: 1, 11: 2, 17: 1}
+82561 alpha 41280 beta 6880 d 41280 fac {2: 6, 3: 1, 5: 1, 43: 1}
+41341 alpha 41340 beta 10335 d 41340 fac {2: 2, 3: 1, 5: 1, 13: 1, 53: 1}
+41413 alpha 13804 beta 20706 d 41412 fac {2: 2, 3: 1, 7: 1, 17: 1, 29: 1}
+41539 alpha 13846 beta 41538 d 41538 fac {2: 1, 3: 1, 7: 1, 23: 1, 43: 1}
+41549 alpha 3196 beta 41548 d 41548 fac {2: 2, 13: 1, 17: 1, 47: 1}
+41603 alpha 41602 beta 1891 d 41602 fac {2: 1, 11: 1, 31: 1, 61: 1}
+41611 alpha 41610 beta 8322 d 41610 fac {2: 1, 3: 1, 5: 1, 19: 1, 73: 1}
+83231 alpha 41615 beta 41615 d 41615 fac {5: 1, 7: 1, 29: 1, 41: 1}
+41651 alpha 41650 beta 20825 d 41650 fac {2: 1, 5: 2, 7: 2, 17: 1}
+83399 alpha 41699 beta 41699 d 41699 fac {7: 2, 23: 1, 37: 1}
+83497 alpha 41748 beta 41748 d 41748 fac {2: 2, 3: 1, 7: 2, 71: 1}
+41801 alpha 20900 beta 41800 d 41800 fac {2: 3, 5: 2, 11: 1, 19: 1}
+83617 alpha 13936 beta 41808 d 41808 fac {2: 4, 3: 1, 13: 1, 67: 1}
+83639 alpha 41819 beta 1349 d 41819 fac {19: 1, 31: 1, 71: 1}
+83641 alpha 13940 beta 10455 d 41820 fac {2: 2, 3: 1, 5: 1, 17: 1, 41: 1}
+41959 alpha 20979 beta 13986 d 41958 fac {2: 1, 3: 4, 7: 1, 37: 1}
+41969 alpha 10492 beta 41968 d 41968 fac {2: 4, 43: 1, 61: 1}
+42043 alpha 3822 beta 14014 d 42042 fac {2: 1, 3: 1, 7: 2, 11: 1, 13: 1}
+84457 alpha 4692 beta 10557 d 42228 fac {2: 2, 3: 3, 17: 1, 23: 1}
+84481 alpha 21120 beta 42240 d 42240 fac {2: 8, 3: 1, 5: 1, 11: 1}
+42283 alpha 42282 beta 42282 d 42282 fac {2: 1, 3: 6, 29: 1}
+42331 alpha 2822 beta 42330 d 42330 fac {2: 1, 3: 1, 5: 1, 17: 1, 83: 1}
+84913 alpha 21228 beta 14152 d 42456 fac {2: 3, 3: 1, 29: 1, 61: 1}
+84961 alpha 472 beta 42480 d 42480 fac {2: 4, 3: 2, 5: 1, 59: 1}
+42533 alpha 42532 beta 42532 d 42532 fac {2: 2, 7: 3, 31: 1}
+42571 alpha 42570 beta 3870 d 42570 fac {2: 1, 3: 2, 5: 1, 11: 1, 43: 1}
+42589 alpha 42588 beta 819 d 42588 fac {2: 2, 3: 2, 7: 1, 13: 2}
+85201 alpha 14200 beta 10650 d 42600 fac {2: 3, 3: 1, 5: 2, 71: 1}
+42641 alpha 520 beta 42640 d 42640 fac {2: 4, 5: 1, 13: 1, 41: 1}
+42689 alpha 21344 beta 42688 d 42688 fac {2: 6, 23: 1, 29: 1}
+42701 alpha 1220 beta 42700 d 42700 fac {2: 2, 5: 2, 7: 1, 61: 1}
+42751 alpha 21375 beta 14250 d 42750 fac {2: 1, 3: 2, 5: 3, 19: 1}
+42773 alpha 2516 beta 42772 d 42772 fac {2: 2, 17: 2, 37: 1}
+42829 alpha 42828 beta 10707 d 42828 fac {2: 2, 3: 1, 43: 1, 83: 1}
+85751 alpha 6125 beta 42875 d 42875 fac {5: 3, 7: 3}
+42901 alpha 14300 beta 825 d 42900 fac {2: 2, 3: 1, 5: 2, 11: 1, 13: 1}
+42953 alpha 1534 beta 42952 d 42952 fac {2: 3, 7: 1, 13: 1, 59: 1}
+42967 alpha 21483 beta 42966 d 42966 fac {2: 1, 3: 2, 7: 1, 11: 1, 31: 1}
+42979 alpha 14326 beta 42978 d 42978 fac {2: 1, 3: 1, 13: 1, 19: 1, 29: 1}
+86017 alpha 43008 beta 10752 d 43008 fac {2: 11, 3: 1, 7: 1}
+43037 alpha 43036 beta 43036 d 43036 fac {2: 2, 7: 1, 29: 1, 53: 1}
+43051 alpha 43050 beta 43050 d 43050 fac {2: 1, 3: 1, 5: 2, 7: 1, 41: 1}
+86113 alpha 117 beta 43056 d 43056 fac {2: 4, 3: 2, 13: 1, 23: 1}
+43093 alpha 14364 beta 10773 d 43092 fac {2: 2, 3: 4, 7: 1, 19: 1}
+43189 alpha 43188 beta 3599 d 43188 fac {2: 2, 3: 1, 59: 1, 61: 1}
+43283 alpha 43282 beta 21641 d 43282 fac {2: 1, 17: 1, 19: 1, 67: 1}
+43291 alpha 14430 beta 43290 d 43290 fac {2: 1, 3: 2, 5: 1, 13: 1, 37: 1}
+86689 alpha 43344 beta 3612 d 43344 fac {2: 4, 3: 2, 7: 1, 43: 1}
+86711 alpha 43355 beta 43355 d 43355 fac {5: 1, 13: 1, 23: 1, 29: 1}
+43451 alpha 43450 beta 21725 d 43450 fac {2: 1, 5: 2, 11: 1, 79: 1}
+86951 alpha 8695 beta 43475 d 43475 fac {5: 2, 37: 1, 47: 1}
+43517 alpha 43516 beta 43516 d 43516 fac {2: 2, 11: 1, 23: 1, 43: 1}
+87049 alpha 10881 beta 43524 d 43524 fac {2: 2, 3: 3, 13: 1, 31: 1}
+43543 alpha 21771 beta 43542 d 43542 fac {2: 1, 3: 2, 41: 1, 59: 1}
+87121 alpha 8712 beta 21780 d 43560 fac {2: 3, 3: 2, 5: 1, 11: 2}
+43649 alpha 2728 beta 43648 d 43648 fac {2: 7, 11: 1, 31: 1}
+43661 alpha 43660 beta 43660 d 43660 fac {2: 2, 5: 1, 37: 1, 59: 1}
+87481 alpha 14580 beta 43740 d 43740 fac {2: 2, 3: 7, 5: 1}
+43759 alpha 7293 beta 43758 d 43758 fac {2: 1, 3: 2, 11: 1, 13: 1, 17: 1}
+43793 alpha 5474 beta 43792 d 43792 fac {2: 4, 7: 1, 17: 1, 23: 1}
+87649 alpha 14608 beta 21912 d 43824 fac {2: 4, 3: 1, 11: 1, 83: 1}
+87697 alpha 7308 beta 43848 d 43848 fac {2: 3, 3: 3, 7: 1, 29: 1}
+87721 alpha 14620 beta 43860 d 43860 fac {2: 2, 3: 1, 5: 1, 17: 1, 43: 1}
+43891 alpha 2926 beta 43890 d 43890 fac {2: 1, 3: 1, 5: 1, 7: 1, 11: 1, 19: 1}
+87793 alpha 43896 beta 472 d 43896 fac {2: 3, 3: 1, 31: 1, 59: 1}
+44021 alpha 44020 beta 44020 d 44020 fac {2: 2, 5: 1, 31: 1, 71: 1}
+44101 alpha 4900 beta 22050 d 44100 fac {2: 2, 3: 2, 5: 2, 7: 2}
+44119 alpha 22059 beta 14706 d 44118 fac {2: 1, 3: 3, 19: 1, 43: 1}
+88321 alpha 44160 beta 22080 d 44160 fac {2: 7, 3: 1, 5: 1, 23: 1}
+44201 alpha 2210 beta 3400 d 44200 fac {2: 3, 5: 2, 13: 1, 17: 1}
+44221 alpha 44220 beta 22110 d 44220 fac {2: 2, 3: 1, 5: 1, 11: 1, 67: 1}
+44269 alpha 44268 beta 22134 d 44268 fac {2: 2, 3: 1, 7: 1, 17: 1, 31: 1}
+88609 alpha 44304 beta 44304 d 44304 fac {2: 4, 3: 1, 13: 1, 71: 1}
+44371 alpha 44370 beta 14790 d 44370 fac {2: 1, 3: 2, 5: 1, 17: 1, 29: 1}
+88801 alpha 44400 beta 8880 d 44400 fac {2: 4, 3: 1, 5: 2, 37: 1}
+44507 alpha 44506 beta 289 d 44506 fac {2: 1, 7: 1, 11: 1, 17: 2}
+89041 alpha 44520 beta 14840 d 44520 fac {2: 3, 3: 1, 5: 1, 7: 1, 53: 1}
+44531 alpha 44530 beta 22265 d 44530 fac {2: 1, 5: 1, 61: 1, 73: 1}
+44549 alpha 44548 beta 44548 d 44548 fac {2: 2, 7: 1, 37: 1, 43: 1}
+89113 alpha 22278 beta 14852 d 44556 fac {2: 2, 3: 1, 47: 1, 79: 1}
+89209 alpha 44604 beta 44604 d 44604 fac {2: 2, 3: 3, 7: 1, 59: 1}
+44651 alpha 44650 beta 22325 d 44650 fac {2: 1, 5: 2, 19: 1, 47: 1}
+44771 alpha 4070 beta 4477 d 44770 fac {2: 1, 5: 1, 11: 2, 37: 1}
+44773 alpha 3444 beta 11193 d 44772 fac {2: 2, 3: 1, 7: 1, 13: 1, 41: 1}
+89591 alpha 44795 beta 44795 d 44795 fac {5: 1, 17: 2, 31: 1}
+44839 alpha 22419 beta 14946 d 44838 fac {2: 1, 3: 2, 47: 1, 53: 1}
+89783 alpha 44891 beta 44891 d 44891 fac {7: 1, 11: 2, 53: 1}
+44893 alpha 14964 beta 22446 d 44892 fac {2: 2, 3: 2, 29: 1, 43: 1}
+44983 alpha 22491 beta 44982 d 44982 fac {2: 1, 3: 3, 7: 2, 17: 1}
+90001 alpha 15000 beta 5625 d 45000 fac {2: 3, 3: 2, 5: 4}
+45013 alpha 45012 beta 22506 d 45012 fac {2: 2, 3: 1, 11: 2, 31: 1}
+45137 alpha 403 beta 45136 d 45136 fac {2: 4, 7: 1, 13: 1, 31: 1}
+90289 alpha 456 beta 22572 d 45144 fac {2: 3, 3: 3, 11: 1, 19: 1}
+90313 alpha 45156 beta 212 d 45156 fac {2: 2, 3: 1, 53: 1, 71: 1}
+90481 alpha 9048 beta 22620 d 45240 fac {2: 3, 3: 1, 5: 1, 13: 1, 29: 1}
+90529 alpha 45264 beta 5658 d 45264 fac {2: 4, 3: 1, 23: 1, 41: 1}
+45293 alpha 45292 beta 45292 d 45292 fac {2: 2, 13: 2, 67: 1}
+45319 alpha 3237 beta 45318 d 45318 fac {2: 1, 3: 1, 7: 1, 13: 1, 83: 1}
+45403 alpha 15134 beta 45402 d 45402 fac {2: 1, 3: 1, 7: 1, 23: 1, 47: 1}
+45497 alpha 22748 beta 45496 d 45496 fac {2: 3, 11: 2, 47: 1}
+91009 alpha 45504 beta 45504 d 45504 fac {2: 6, 3: 2, 79: 1}
+45541 alpha 4140 beta 11385 d 45540 fac {2: 2, 3: 2, 5: 1, 11: 1, 23: 1}
+91081 alpha 7590 beta 4140 d 45540 fac {2: 2, 3: 2, 5: 1, 11: 1, 23: 1}
+45631 alpha 22815 beta 3510 d 45630 fac {2: 1, 3: 3, 5: 1, 13: 2}
+45667 alpha 45666 beta 45666 d 45666 fac {2: 1, 3: 2, 43: 1, 59: 1}
+91369 alpha 45684 beta 11421 d 45684 fac {2: 2, 3: 5, 47: 1}
+91393 alpha 15232 beta 22848 d 45696 fac {2: 7, 3: 1, 7: 1, 17: 1}
+45751 alpha 4575 beta 45750 d 45750 fac {2: 1, 3: 1, 5: 3, 61: 1}
+45757 alpha 45756 beta 22878 d 45756 fac {2: 2, 3: 2, 31: 1, 41: 1}
+91513 alpha 45756 beta 45756 d 45756 fac {2: 2, 3: 2, 31: 1, 41: 1}
+91631 alpha 45815 beta 6545 d 45815 fac {5: 1, 7: 2, 11: 1, 17: 1}
+45821 alpha 45820 beta 45820 d 45820 fac {2: 2, 5: 1, 29: 1, 79: 1}
+91801 alpha 9180 beta 11475 d 45900 fac {2: 2, 3: 3, 5: 2, 17: 1}
+91873 alpha 2552 beta 45936 d 45936 fac {2: 4, 3: 2, 11: 1, 29: 1}
+45943 alpha 22971 beta 15314 d 45942 fac {2: 1, 3: 1, 13: 1, 19: 1, 31: 1}
+46021 alpha 46020 beta 11505 d 46020 fac {2: 2, 3: 1, 5: 1, 13: 1, 59: 1}
+92041 alpha 3835 beta 9204 d 46020 fac {2: 2, 3: 1, 5: 1, 13: 1, 59: 1}
+46061 alpha 46060 beta 9212 d 46060 fac {2: 2, 5: 1, 7: 2, 47: 1}
+46171 alpha 15390 beta 46170 d 46170 fac {2: 1, 3: 5, 5: 1, 19: 1}
+92401 alpha 46200 beta 1925 d 46200 fac {2: 3, 3: 1, 5: 2, 7: 1, 11: 1}
+46399 alpha 23199 beta 46398 d 46398 fac {2: 1, 3: 1, 11: 1, 19: 1, 37: 1}
+46411 alpha 15470 beta 46410 d 46410 fac {2: 1, 3: 1, 5: 1, 7: 1, 13: 1, 17: 1}
+92857 alpha 23214 beta 46428 d 46428 fac {2: 2, 3: 1, 53: 1, 73: 1}
+92951 alpha 46475 beta 46475 d 46475 fac {5: 2, 11: 1, 13: 2}
+93001 alpha 46500 beta 1550 d 46500 fac {2: 2, 3: 1, 5: 3, 31: 1}
+93241 alpha 1665 beta 46620 d 46620 fac {2: 2, 3: 2, 5: 1, 7: 1, 37: 1}
+46691 alpha 46690 beta 23345 d 46690 fac {2: 1, 5: 1, 7: 1, 23: 1, 29: 1}
+93481 alpha 15580 beta 23370 d 46740 fac {2: 2, 3: 1, 5: 1, 19: 1, 41: 1}
+46747 alpha 46746 beta 46746 d 46746 fac {2: 1, 3: 2, 7: 2, 53: 1}
+46769 alpha 2923 beta 46768 d 46768 fac {2: 4, 37: 1, 79: 1}
+46817 alpha 11704 beta 46816 d 46816 fac {2: 5, 7: 1, 11: 1, 19: 1}
+46819 alpha 46818 beta 46818 d 46818 fac {2: 1, 3: 4, 17: 2}
+46853 alpha 46852 beta 46852 d 46852 fac {2: 2, 13: 1, 17: 1, 53: 1}
+46861 alpha 4260 beta 11715 d 46860 fac {2: 2, 3: 1, 5: 1, 11: 1, 71: 1}
+46901 alpha 9380 beta 6700 d 46900 fac {2: 2, 5: 2, 7: 1, 67: 1}
+46957 alpha 516 beta 11739 d 46956 fac {2: 2, 3: 1, 7: 1, 13: 1, 43: 1}
+93913 alpha 46956 beta 15652 d 46956 fac {2: 2, 3: 1, 7: 1, 13: 1, 43: 1}
+47059 alpha 47058 beta 47058 d 47058 fac {2: 1, 3: 1, 11: 1, 23: 1, 31: 1}
+47287 alpha 23643 beta 5254 d 47286 fac {2: 1, 3: 2, 37: 1, 71: 1}
+47387 alpha 47386 beta 23693 d 47386 fac {2: 1, 19: 1, 29: 1, 43: 1}
+47431 alpha 23715 beta 9486 d 47430 fac {2: 1, 3: 2, 5: 1, 17: 1, 31: 1}
+94873 alpha 15812 beta 47436 d 47436 fac {2: 2, 3: 1, 59: 1, 67: 1}
+47501 alpha 9500 beta 47500 d 47500 fac {2: 2, 5: 4, 19: 1}
+47581 alpha 47580 beta 23790 d 47580 fac {2: 2, 3: 1, 5: 1, 13: 1, 61: 1}
+95233 alpha 47616 beta 15872 d 47616 fac {2: 9, 3: 1, 31: 1}
+95257 alpha 47628 beta 47628 d 47628 fac {2: 2, 3: 5, 7: 2}
+47657 alpha 5957 beta 47656 d 47656 fac {2: 3, 7: 1, 23: 1, 37: 1}
+47659 alpha 47658 beta 15886 d 47658 fac {2: 1, 3: 1, 13: 2, 47: 1}
+47701 alpha 47700 beta 23850 d 47700 fac {2: 2, 3: 2, 5: 2, 53: 1}
+95401 alpha 47700 beta 1325 d 47700 fac {2: 2, 3: 2, 5: 2, 53: 1}
+47741 alpha 9548 beta 47740 d 47740 fac {2: 2, 5: 1, 7: 1, 11: 1, 31: 1}
+95881 alpha 47940 beta 15980 d 47940 fac {2: 2, 3: 1, 5: 1, 17: 1, 47: 1}
+96097 alpha 48048 beta 6864 d 48048 fac {2: 4, 3: 1, 7: 1, 11: 1, 13: 1}
+96289 alpha 2832 beta 48144 d 48144 fac {2: 4, 3: 1, 17: 1, 59: 1}
+48247 alpha 24123 beta 48246 d 48246 fac {2: 1, 3: 1, 11: 1, 17: 1, 43: 1}
+48281 alpha 6035 beta 48280 d 48280 fac {2: 3, 5: 1, 17: 1, 71: 1}
+48299 alpha 48298 beta 24149 d 48298 fac {2: 1, 19: 1, 31: 1, 41: 1}
+96601 alpha 6900 beta 16100 d 48300 fac {2: 2, 3: 1, 5: 2, 7: 1, 23: 1}
+96697 alpha 48348 beta 24174 d 48348 fac {2: 2, 3: 2, 17: 1, 79: 1}
+48413 alpha 48412 beta 48412 d 48412 fac {2: 2, 7: 2, 13: 1, 19: 1}
+48473 alpha 24236 beta 48472 d 48472 fac {2: 3, 73: 1, 83: 1}
+97007 alpha 48503 beta 48503 d 48503 fac {7: 1, 13: 2, 41: 1}
+97151 alpha 48575 beta 48575 d 48575 fac {5: 2, 29: 1, 67: 1}
+48619 alpha 48618 beta 48618 d 48618 fac {2: 1, 3: 2, 37: 1, 73: 1}
+48679 alpha 24339 beta 48678 d 48678 fac {2: 1, 3: 1, 7: 1, 19: 1, 61: 1}
+97441 alpha 16240 beta 48720 d 48720 fac {2: 4, 3: 1, 5: 1, 7: 1, 29: 1}
+48751 alpha 8125 beta 48750 d 48750 fac {2: 1, 3: 1, 5: 4, 13: 1}
+48761 alpha 24380 beta 48760 d 48760 fac {2: 3, 5: 1, 23: 1, 53: 1}
+97609 alpha 24402 beta 48804 d 48804 fac {2: 2, 3: 1, 7: 2, 83: 1}
+48907 alpha 48906 beta 16302 d 48906 fac {2: 1, 3: 2, 11: 1, 13: 1, 19: 1}
+48973 alpha 16324 beta 318 d 48972 fac {2: 2, 3: 1, 7: 1, 11: 1, 53: 1}
+97967 alpha 48983 beta 48983 d 48983 fac {11: 1, 61: 1, 73: 1}
+48991 alpha 4899 beta 230 d 48990 fac {2: 1, 3: 1, 5: 1, 23: 1, 71: 1}
+49037 alpha 49036 beta 49036 d 49036 fac {2: 2, 13: 1, 23: 1, 41: 1}
+49069 alpha 49068 beta 24534 d 49068 fac {2: 2, 3: 2, 29: 1, 47: 1}
+49193 alpha 12298 beta 49192 d 49192 fac {2: 3, 11: 1, 13: 1, 43: 1}
+49211 alpha 49210 beta 24605 d 49210 fac {2: 1, 5: 1, 7: 1, 19: 1, 37: 1}
+98737 alpha 49368 beta 4114 d 49368 fac {2: 3, 3: 1, 11: 2, 17: 1}
+49411 alpha 49410 beta 49410 d 49410 fac {2: 1, 3: 4, 5: 1, 61: 1}
+98953 alpha 49476 beta 49476 d 49476 fac {2: 2, 3: 1, 7: 1, 19: 1, 31: 1}
+99529 alpha 12441 beta 49764 d 49764 fac {2: 2, 3: 1, 11: 1, 13: 1, 29: 1}
+49787 alpha 49786 beta 24893 d 49786 fac {2: 1, 11: 1, 31: 1, 73: 1}
+49843 alpha 49842 beta 49842 d 49842 fac {2: 1, 3: 3, 13: 1, 71: 1}
+99793 alpha 49896 beta 594 d 49896 fac {2: 3, 3: 4, 7: 1, 11: 1}
+49939 alpha 16646 beta 1722 d 49938 fac {2: 1, 3: 1, 7: 1, 29: 1, 41: 1}
+99961 alpha 49980 beta 4165 d 49980 fac {2: 2, 3: 1, 5: 1, 7: 2, 17: 1}
+50021 alpha 50020 beta 50020 d 50020 fac {2: 2, 5: 1, 41: 1, 61: 1}
+50033 alpha 25016 beta 944 d 50032 fac {2: 4, 53: 1, 59: 1}
+50051 alpha 50050 beta 25025 d 50050 fac {2: 1, 5: 2, 7: 1, 11: 1, 13: 1}
+50177 alpha 784 beta 50176 d 50176 fac {2: 10, 7: 2}
+50287 alpha 8381 beta 50286 d 50286 fac {2: 1, 3: 1, 17: 2, 29: 1}
+50311 alpha 25155 beta 50310 d 50310 fac {2: 1, 3: 2, 5: 1, 13: 1, 43: 1}
+50321 alpha 6290 beta 10064 d 50320 fac {2: 4, 5: 1, 17: 1, 37: 1}
+50387 alpha 50386 beta 25193 d 50386 fac {2: 1, 7: 1, 59: 1, 61: 1}
+50513 alpha 25256 beta 50512 d 50512 fac {2: 4, 7: 1, 11: 1, 41: 1}
+50741 alpha 50740 beta 50740 d 50740 fac {2: 2, 5: 1, 43: 1, 59: 1}
+50753 alpha 1586 beta 50752 d 50752 fac {2: 6, 13: 1, 61: 1}
+50821 alpha 50820 beta 165 d 50820 fac {2: 2, 3: 1, 5: 1, 7: 1, 11: 2}
+50923 alpha 50922 beta 2214 d 50922 fac {2: 1, 3: 3, 23: 1, 41: 1}
+51031 alpha 8505 beta 51030 d 51030 fac {2: 1, 3: 6, 5: 1, 7: 1}
+51061 alpha 51060 beta 25530 d 51060 fac {2: 2, 3: 1, 5: 1, 23: 1, 37: 1}
+51137 alpha 3196 beta 51136 d 51136 fac {2: 6, 17: 1, 47: 1}
+51151 alpha 5115 beta 51150 d 51150 fac {2: 1, 3: 1, 5: 2, 11: 1, 31: 1}
+51157 alpha 7308 beta 49 d 51156 fac {2: 2, 3: 2, 7: 2, 29: 1}
+51199 alpha 1113 beta 7314 d 51198 fac {2: 1, 3: 1, 7: 1, 23: 1, 53: 1}
+51283 alpha 51282 beta 2442 d 51282 fac {2: 1, 3: 2, 7: 1, 11: 1, 37: 1}
+51461 alpha 51460 beta 51460 d 51460 fac {2: 2, 5: 1, 31: 1, 83: 1}
+51517 alpha 17172 beta 12879 d 51516 fac {2: 2, 3: 5, 53: 1}
+51521 alpha 6440 beta 51520 d 51520 fac {2: 6, 5: 1, 7: 1, 23: 1}
+51607 alpha 2867 beta 51606 d 51606 fac {2: 1, 3: 2, 47: 1, 61: 1}
+51613 alpha 51612 beta 25806 d 51612 fac {2: 2, 3: 1, 11: 1, 17: 1, 23: 1}
+51679 alpha 25839 beta 522 d 51678 fac {2: 1, 3: 4, 11: 1, 29: 1}
+51859 alpha 17286 beta 51858 d 51858 fac {2: 1, 3: 2, 43: 1, 67: 1}
+51941 alpha 1060 beta 51940 d 51940 fac {2: 2, 5: 1, 7: 2, 53: 1}
+51949 alpha 51948 beta 12987 d 51948 fac {2: 2, 3: 3, 13: 1, 37: 1}
+51973 alpha 51972 beta 25986 d 51972 fac {2: 2, 3: 1, 61: 1, 71: 1}
+52021 alpha 52020 beta 2890 d 52020 fac {2: 2, 3: 2, 5: 1, 17: 2}
+52027 alpha 52026 beta 1794 d 52026 fac {2: 1, 3: 1, 13: 1, 23: 1, 29: 1}
+52259 alpha 52258 beta 26129 d 52258 fac {2: 1, 17: 1, 29: 1, 53: 1}
+52289 alpha 6536 beta 52288 d 52288 fac {2: 6, 19: 1, 43: 1}
+52291 alpha 2490 beta 10458 d 52290 fac {2: 1, 3: 2, 5: 1, 7: 1, 83: 1}
+52361 alpha 26180 beta 10472 d 52360 fac {2: 3, 5: 1, 7: 1, 11: 1, 17: 1}
+52453 alpha 52452 beta 13113 d 52452 fac {2: 2, 3: 2, 31: 1, 47: 1}
+52457 alpha 26228 beta 52456 d 52456 fac {2: 3, 79: 1, 83: 1}
+52529 alpha 26264 beta 52528 d 52528 fac {2: 4, 7: 2, 67: 1}
+52541 alpha 52540 beta 52540 d 52540 fac {2: 2, 5: 1, 37: 1, 71: 1}
+52837 alpha 52836 beta 13209 d 52836 fac {2: 2, 3: 1, 7: 1, 17: 1, 37: 1}
+52973 alpha 52972 beta 52972 d 52972 fac {2: 2, 17: 1, 19: 1, 41: 1}
+52999 alpha 26499 beta 52998 d 52998 fac {2: 1, 3: 1, 11: 2, 73: 1}
+53101 alpha 53100 beta 4425 d 53100 fac {2: 2, 3: 2, 5: 2, 59: 1}
+53197 alpha 53196 beta 286 d 53196 fac {2: 2, 3: 1, 11: 1, 13: 1, 31: 1}
+53201 alpha 3325 beta 53200 d 53200 fac {2: 4, 5: 2, 7: 1, 19: 1}
+53299 alpha 53298 beta 53298 d 53298 fac {2: 1, 3: 4, 7: 1, 47: 1}
+53407 alpha 26703 beta 17802 d 53406 fac {2: 1, 3: 3, 23: 1, 43: 1}
+53437 alpha 53436 beta 4453 d 53436 fac {2: 2, 3: 1, 61: 1, 73: 1}
+53453 alpha 53452 beta 53452 d 53452 fac {2: 2, 7: 1, 23: 1, 83: 1}
+53551 alpha 26775 beta 53550 d 53550 fac {2: 1, 3: 2, 5: 2, 7: 1, 17: 1}
+53681 alpha 5368 beta 53680 d 53680 fac {2: 4, 5: 1, 11: 1, 61: 1}
+54037 alpha 54036 beta 13509 d 54036 fac {2: 2, 3: 2, 19: 1, 79: 1}
+54151 alpha 27075 beta 18050 d 54150 fac {2: 1, 3: 1, 5: 2, 19: 2}
+54163 alpha 54162 beta 918 d 54162 fac {2: 1, 3: 3, 17: 1, 59: 1}
+54181 alpha 54180 beta 4515 d 54180 fac {2: 2, 3: 2, 5: 1, 7: 1, 43: 1}
+54251 alpha 54250 beta 27125 d 54250 fac {2: 1, 5: 3, 7: 1, 31: 1}
+54401 alpha 6800 beta 54400 d 54400 fac {2: 7, 5: 2, 17: 1}
+54419 alpha 54418 beta 27209 d 54418 fac {2: 1, 7: 1, 13: 2, 23: 1}
+54449 alpha 13612 beta 54448 d 54448 fac {2: 4, 41: 1, 83: 1}
+54521 alpha 27260 beta 54520 d 54520 fac {2: 3, 5: 1, 29: 1, 47: 1}
+54539 alpha 54538 beta 27269 d 54538 fac {2: 1, 11: 1, 37: 1, 67: 1}
+54751 alpha 27375 beta 18250 d 54750 fac {2: 1, 3: 1, 5: 3, 73: 1}
+54869 alpha 54868 beta 54868 d 54868 fac {2: 2, 11: 1, 29: 1, 43: 1}
+54881 alpha 13720 beta 54880 d 54880 fac {2: 5, 5: 1, 7: 3}
+54941 alpha 54940 beta 10988 d 54940 fac {2: 2, 5: 1, 41: 1, 67: 1}
+54979 alpha 18326 beta 54978 d 54978 fac {2: 1, 3: 1, 7: 2, 11: 1, 17: 1}
+55001 alpha 2750 beta 55000 d 55000 fac {2: 3, 5: 4, 11: 1}
+55217 alpha 3451 beta 55216 d 55216 fac {2: 4, 7: 1, 17: 1, 29: 1}
+55243 alpha 55242 beta 55242 d 55242 fac {2: 1, 3: 4, 11: 1, 31: 1}
+55333 alpha 18444 beta 27666 d 55332 fac {2: 2, 3: 2, 29: 1, 53: 1}
+55381 alpha 11076 beta 9230 d 55380 fac {2: 2, 3: 1, 5: 1, 13: 1, 71: 1}
+55501 alpha 18500 beta 2775 d 55500 fac {2: 2, 3: 1, 5: 3, 37: 1}
+55661 alpha 55660 beta 55660 d 55660 fac {2: 2, 5: 1, 11: 2, 23: 1}
+55901 alpha 55900 beta 55900 d 55900 fac {2: 2, 5: 2, 13: 1, 43: 1}
+55931 alpha 11186 beta 27965 d 55930 fac {2: 1, 5: 1, 7: 1, 17: 1, 47: 1}
+55933 alpha 55932 beta 13983 d 55932 fac {2: 2, 3: 1, 59: 1, 79: 1}
+55987 alpha 55986 beta 55986 d 55986 fac {2: 1, 3: 1, 7: 1, 31: 1, 43: 1}
+56167 alpha 9361 beta 56166 d 56166 fac {2: 1, 3: 1, 11: 1, 23: 1, 37: 1}
+56393 alpha 28196 beta 56392 d 56392 fac {2: 3, 7: 1, 19: 1, 53: 1}
+56417 alpha 1763 beta 56416 d 56416 fac {2: 5, 41: 1, 43: 1}
+56431 alpha 5643 beta 56430 d 56430 fac {2: 1, 3: 3, 5: 1, 11: 1, 19: 1}
+56503 alpha 28251 beta 56502 d 56502 fac {2: 1, 3: 2, 43: 1, 73: 1}
+56629 alpha 56628 beta 9438 d 56628 fac {2: 2, 3: 2, 11: 2, 13: 1}
+56659 alpha 56658 beta 56658 d 56658 fac {2: 1, 3: 1, 7: 1, 19: 1, 71: 1}
+56701 alpha 56700 beta 14175 d 56700 fac {2: 2, 3: 4, 5: 2, 7: 1}
+56731 alpha 56730 beta 56730 d 56730 fac {2: 1, 3: 1, 5: 1, 31: 1, 61: 1}
+56773 alpha 56772 beta 14193 d 56772 fac {2: 2, 3: 2, 19: 1, 83: 1}
+56827 alpha 56826 beta 56826 d 56826 fac {2: 1, 3: 2, 7: 1, 11: 1, 41: 1}
+56941 alpha 56940 beta 28470 d 56940 fac {2: 2, 3: 1, 5: 1, 13: 1, 73: 1}
+57041 alpha 14260 beta 2480 d 57040 fac {2: 4, 5: 1, 23: 1, 31: 1}
+57223 alpha 28611 beta 57222 d 57222 fac {2: 1, 3: 2, 11: 1, 17: 2}
+57271 alpha 1909 beta 57270 d 57270 fac {2: 1, 3: 1, 5: 1, 23: 1, 83: 1}
+57331 alpha 57330 beta 57330 d 57330 fac {2: 1, 3: 2, 5: 1, 7: 2, 13: 1}
+57349 alpha 57348 beta 14337 d 57348 fac {2: 2, 3: 5, 59: 1}
+57487 alpha 9581 beta 4422 d 57486 fac {2: 1, 3: 1, 11: 1, 13: 1, 67: 1}
+57653 alpha 57652 beta 57652 d 57652 fac {2: 2, 7: 1, 29: 1, 71: 1}
+57751 alpha 28875 beta 2750 d 57750 fac {2: 1, 3: 1, 5: 3, 7: 1, 11: 1}
+57943 alpha 28971 beta 6438 d 57942 fac {2: 1, 3: 3, 29: 1, 37: 1}
+58073 alpha 7259 beta 3416 d 58072 fac {2: 3, 7: 1, 17: 1, 61: 1}
+58411 alpha 58410 beta 3894 d 58410 fac {2: 1, 3: 2, 5: 1, 11: 1, 59: 1}
+58481 alpha 29240 beta 3440 d 58480 fac {2: 4, 5: 1, 17: 1, 43: 1}
+58549 alpha 58548 beta 14637 d 58548 fac {2: 2, 3: 1, 7: 1, 17: 1, 41: 1}
+58693 alpha 58692 beta 29346 d 58692 fac {2: 2, 3: 1, 67: 1, 73: 1}
+58787 alpha 58786 beta 29393 d 58786 fac {2: 1, 7: 1, 13: 1, 17: 1, 19: 1}
+58789 alpha 58788 beta 14697 d 58788 fac {2: 2, 3: 2, 23: 1, 71: 1}
+58901 alpha 58900 beta 11780 d 58900 fac {2: 2, 5: 2, 19: 1, 31: 1}
+58997 alpha 8428 beta 58996 d 58996 fac {2: 2, 7: 3, 43: 1}
+59093 alpha 3476 beta 59092 d 59092 fac {2: 2, 11: 1, 17: 1, 79: 1}
+59149 alpha 59148 beta 14787 d 59148 fac {2: 2, 3: 2, 31: 1, 53: 1}
+59221 alpha 59220 beta 29610 d 59220 fac {2: 2, 3: 2, 5: 1, 7: 1, 47: 1}
+59263 alpha 29631 beta 59262 d 59262 fac {2: 1, 3: 1, 7: 1, 17: 1, 83: 1}
+59341 alpha 19780 beta 645 d 59340 fac {2: 2, 3: 1, 5: 1, 23: 1, 43: 1}
+59357 alpha 59356 beta 59356 d 59356 fac {2: 2, 11: 1, 19: 1, 71: 1}
+59393 alpha 232 beta 2048 d 59392 fac {2: 11, 29: 1}
+59467 alpha 59466 beta 59466 d 59466 fac {2: 1, 3: 1, 11: 1, 17: 1, 53: 1}
+59671 alpha 29835 beta 11934 d 59670 fac {2: 1, 3: 3, 5: 1, 13: 1, 17: 1}
+60017 alpha 30008 beta 60016 d 60016 fac {2: 4, 11: 2, 31: 1}
+60041 alpha 6004 beta 60040 d 60040 fac {2: 3, 5: 1, 19: 1, 79: 1}
+60089 alpha 7511 beta 60088 d 60088 fac {2: 3, 7: 1, 29: 1, 37: 1}
+60103 alpha 30051 beta 20034 d 60102 fac {2: 1, 3: 4, 7: 1, 53: 1}
+60161 alpha 30080 beta 60160 d 60160 fac {2: 8, 5: 1, 47: 1}
+60209 alpha 30104 beta 60208 d 60208 fac {2: 4, 53: 1, 71: 1}
+60259 alpha 20086 beta 60258 d 60258 fac {2: 1, 3: 1, 11: 2, 83: 1}
+60271 alpha 10045 beta 60270 d 60270 fac {2: 1, 3: 1, 5: 1, 7: 2, 41: 1}
+60353 alpha 15088 beta 60352 d 60352 fac {2: 6, 23: 1, 41: 1}
+60373 alpha 60372 beta 30186 d 60372 fac {2: 2, 3: 3, 13: 1, 43: 1}
+60589 alpha 60588 beta 15147 d 60588 fac {2: 2, 3: 4, 11: 1, 17: 1}
+60607 alpha 30303 beta 60606 d 60606 fac {2: 1, 3: 2, 7: 1, 13: 1, 37: 1}
+60611 alpha 5510 beta 30305 d 60610 fac {2: 1, 5: 1, 11: 1, 19: 1, 29: 1}
+60631 alpha 10105 beta 12126 d 60630 fac {2: 1, 3: 1, 5: 1, 43: 1, 47: 1}
+60737 alpha 30368 beta 60736 d 60736 fac {2: 6, 13: 1, 73: 1}
+60757 alpha 60756 beta 15189 d 60756 fac {2: 2, 3: 1, 61: 1, 83: 1}
+60761 alpha 30380 beta 12152 d 60760 fac {2: 3, 5: 1, 7: 2, 31: 1}
+60763 alpha 20254 beta 60762 d 60762 fac {2: 1, 3: 1, 13: 1, 19: 1, 41: 1}
+60859 alpha 20286 beta 60858 d 60858 fac {2: 1, 3: 3, 7: 2, 23: 1}
+60901 alpha 60900 beta 30450 d 60900 fac {2: 2, 3: 1, 5: 2, 7: 1, 29: 1}
+60919 alpha 2769 beta 60918 d 60918 fac {2: 1, 3: 1, 11: 1, 13: 1, 71: 1}
+61001 alpha 6100 beta 61000 d 61000 fac {2: 3, 5: 3, 61: 1}
+61051 alpha 12210 beta 61050 d 61050 fac {2: 1, 3: 1, 5: 2, 11: 1, 37: 1}
+61381 alpha 12276 beta 15345 d 61380 fac {2: 2, 3: 2, 5: 1, 11: 1, 31: 1}
+61507 alpha 61506 beta 61506 d 61506 fac {2: 1, 3: 3, 17: 1, 67: 1}
+61643 alpha 61642 beta 30821 d 61642 fac {2: 1, 7: 2, 17: 1, 37: 1}
+61909 alpha 2948 beta 30954 d 61908 fac {2: 2, 3: 1, 7: 1, 11: 1, 67: 1}
+62011 alpha 62010 beta 6890 d 62010 fac {2: 1, 3: 2, 5: 1, 13: 1, 53: 1}
+62311 alpha 31155 beta 4154 d 62310 fac {2: 1, 3: 1, 5: 1, 31: 1, 67: 1}
+62323 alpha 62322 beta 20774 d 62322 fac {2: 1, 3: 1, 13: 1, 17: 1, 47: 1}
+62417 alpha 15604 beta 62416 d 62416 fac {2: 4, 47: 1, 83: 1}
+62701 alpha 62700 beta 5225 d 62700 fac {2: 2, 3: 1, 5: 2, 11: 1, 19: 1}
+62753 alpha 31376 beta 62752 d 62752 fac {2: 5, 37: 1, 53: 1}
+62791 alpha 4485 beta 62790 d 62790 fac {2: 1, 3: 1, 5: 1, 7: 1, 13: 1, 23: 1}
+62869 alpha 62868 beta 31434 d 62868 fac {2: 2, 3: 1, 13: 2, 31: 1}
+62981 alpha 62980 beta 62980 d 62980 fac {2: 2, 5: 1, 47: 1, 67: 1}
+63113 alpha 31556 beta 63112 d 63112 fac {2: 3, 7: 3, 23: 1}
+63197 alpha 63196 beta 63196 d 63196 fac {2: 2, 7: 1, 37: 1, 61: 1}
+63211 alpha 12642 beta 21070 d 63210 fac {2: 1, 3: 1, 5: 1, 7: 2, 43: 1}
+63389 alpha 63388 beta 63388 d 63388 fac {2: 2, 13: 1, 23: 1, 53: 1}
+63493 alpha 63492 beta 10582 d 63492 fac {2: 2, 3: 1, 11: 1, 13: 1, 37: 1}
+63617 alpha 31808 beta 63616 d 63616 fac {2: 7, 7: 1, 71: 1}
+63727 alpha 31863 beta 1634 d 63726 fac {2: 1, 3: 1, 13: 1, 19: 1, 43: 1}
+63799 alpha 31899 beta 21266 d 63798 fac {2: 1, 3: 1, 7: 3, 31: 1}
+63803 alpha 63802 beta 31901 d 63802 fac {2: 1, 19: 1, 23: 1, 73: 1}
+64091 alpha 64090 beta 6409 d 64090 fac {2: 1, 5: 1, 13: 1, 17: 1, 29: 1}
+64109 alpha 64108 beta 64108 d 64108 fac {2: 2, 11: 1, 31: 1, 47: 1}
+64373 alpha 64372 beta 64372 d 64372 fac {2: 2, 7: 1, 11: 2, 19: 1}
+64381 alpha 64380 beta 32190 d 64380 fac {2: 2, 3: 1, 5: 1, 29: 1, 37: 1}
+64601 alpha 8075 beta 64600 d 64600 fac {2: 3, 5: 2, 17: 1, 19: 1}
+64661 alpha 64660 beta 12932 d 64660 fac {2: 2, 5: 1, 53: 1, 61: 1}
+64781 alpha 64780 beta 64780 d 64780 fac {2: 2, 5: 1, 41: 1, 79: 1}
+64901 alpha 64900 beta 64900 d 64900 fac {2: 2, 5: 2, 11: 1, 59: 1}
+65027 alpha 65026 beta 32513 d 65026 fac {2: 1, 13: 1, 41: 1, 61: 1}
+65101 alpha 65100 beta 16275 d 65100 fac {2: 2, 3: 1, 5: 2, 7: 1, 31: 1}
+65171 alpha 65170 beta 32585 d 65170 fac {2: 1, 5: 1, 7: 3, 19: 1}
+65179 alpha 65178 beta 65178 d 65178 fac {2: 1, 3: 3, 17: 1, 71: 1}
+65269 alpha 65268 beta 4662 d 65268 fac {2: 2, 3: 2, 7: 2, 37: 1}
+65287 alpha 32643 beta 65286 d 65286 fac {2: 1, 3: 4, 13: 1, 31: 1}
+65393 alpha 32696 beta 65392 d 65392 fac {2: 4, 61: 1, 67: 1}
+65413 alpha 21804 beta 32706 d 65412 fac {2: 2, 3: 2, 23: 1, 79: 1}
+65437 alpha 3116 beta 1722 d 65436 fac {2: 2, 3: 1, 7: 1, 19: 1, 41: 1}
+65551 alpha 10925 beta 13110 d 65550 fac {2: 1, 3: 1, 5: 2, 19: 1, 23: 1}
+65701 alpha 7300 beta 16425 d 65700 fac {2: 2, 3: 2, 5: 2, 73: 1}
+65729 alpha 16432 beta 65728 d 65728 fac {2: 6, 13: 1, 79: 1}
+65827 alpha 65826 beta 7314 d 65826 fac {2: 1, 3: 3, 23: 1, 53: 1}
+65963 alpha 65962 beta 32981 d 65962 fac {2: 1, 13: 1, 43: 1, 59: 1}
+66067 alpha 2002 beta 66066 d 66066 fac {2: 1, 3: 1, 7: 1, 11: 2, 13: 1}
+66083 alpha 66082 beta 33041 d 66082 fac {2: 1, 19: 1, 37: 1, 47: 1}
+66221 alpha 66220 beta 66220 d 66220 fac {2: 2, 5: 1, 7: 1, 11: 1, 43: 1}
+66301 alpha 22100 beta 33150 d 66300 fac {2: 2, 3: 1, 5: 2, 13: 1, 17: 1}
+66403 alpha 66402 beta 66402 d 66402 fac {2: 1, 3: 2, 7: 1, 17: 1, 31: 1}
+66463 alpha 33231 beta 22154 d 66462 fac {2: 1, 3: 1, 11: 1, 19: 1, 53: 1}
+66701 alpha 13340 beta 66700 d 66700 fac {2: 2, 5: 2, 23: 1, 29: 1}
+66733 alpha 66732 beta 11122 d 66732 fac {2: 2, 3: 1, 67: 1, 83: 1}
+66749 alpha 1804 beta 66748 d 66748 fac {2: 2, 11: 1, 37: 1, 41: 1}
+66977 alpha 33488 beta 9568 d 66976 fac {2: 5, 7: 1, 13: 1, 23: 1}
+67049 alpha 8381 beta 67048 d 67048 fac {2: 3, 17: 2, 29: 1}
+67211 alpha 67210 beta 6721 d 67210 fac {2: 1, 5: 1, 11: 1, 13: 1, 47: 1}
+67231 alpha 33615 beta 67230 d 67230 fac {2: 1, 3: 4, 5: 1, 83: 1}
+67261 alpha 67260 beta 5605 d 67260 fac {2: 2, 3: 1, 5: 1, 19: 1, 59: 1}
+67339 alpha 22446 beta 67338 d 67338 fac {2: 1, 3: 3, 29: 1, 43: 1}
+67453 alpha 67452 beta 33726 d 67452 fac {2: 2, 3: 1, 7: 1, 11: 1, 73: 1}
+67523 alpha 67522 beta 33761 d 67522 fac {2: 1, 7: 2, 13: 1, 53: 1}
+67601 alpha 6760 beta 67600 d 67600 fac {2: 4, 5: 2, 13: 2}
+67733 alpha 67732 beta 67732 d 67732 fac {2: 2, 7: 1, 41: 1, 59: 1}
+67783 alpha 11297 beta 67782 d 67782 fac {2: 1, 3: 1, 11: 1, 13: 1, 79: 1}
+67891 alpha 13578 beta 67890 d 67890 fac {2: 1, 3: 1, 5: 1, 31: 1, 73: 1}
+67933 alpha 67932 beta 33966 d 67932 fac {2: 2, 3: 3, 17: 1, 37: 1}
+67939 alpha 22646 beta 67938 d 67938 fac {2: 1, 3: 1, 13: 2, 67: 1}
+68311 alpha 3795 beta 6210 d 68310 fac {2: 1, 3: 3, 5: 1, 11: 1, 23: 1}
+68477 alpha 68476 beta 1292 d 68476 fac {2: 2, 17: 1, 19: 1, 53: 1}
+68729 alpha 8591 beta 68728 d 68728 fac {2: 3, 11: 2, 71: 1}
+68743 alpha 34371 beta 68742 d 68742 fac {2: 1, 3: 3, 19: 1, 67: 1}
+68993 alpha 3136 beta 68992 d 68992 fac {2: 7, 7: 2, 11: 1}
+69031 alpha 34515 beta 69030 d 69030 fac {2: 1, 3: 2, 5: 1, 13: 1, 59: 1}
+69317 alpha 5332 beta 69316 d 69316 fac {2: 2, 13: 1, 31: 1, 43: 1}
+69389 alpha 69388 beta 69388 d 69388 fac {2: 2, 11: 1, 19: 1, 83: 1}
+69427 alpha 69426 beta 69426 d 69426 fac {2: 1, 3: 2, 7: 1, 19: 1, 29: 1}
+69497 alpha 2482 beta 69496 d 69496 fac {2: 3, 7: 1, 17: 1, 73: 1}
+69499 alpha 5346 beta 69498 d 69498 fac {2: 1, 3: 5, 11: 1, 13: 1}
+69661 alpha 13932 beta 17415 d 69660 fac {2: 2, 3: 4, 5: 1, 43: 1}
+69833 alpha 17458 beta 9976 d 69832 fac {2: 3, 7: 1, 29: 1, 43: 1}
+69857 alpha 34928 beta 69856 d 69856 fac {2: 5, 37: 1, 59: 1}
+69931 alpha 1890 beta 69930 d 69930 fac {2: 1, 3: 3, 5: 1, 7: 1, 37: 1}
+70001 alpha 35000 beta 70000 d 70000 fac {2: 4, 5: 4, 7: 1}
+70111 alpha 35055 beta 23370 d 70110 fac {2: 1, 3: 2, 5: 1, 19: 1, 41: 1}
+70123 alpha 70122 beta 70122 d 70122 fac {2: 1, 3: 1, 13: 1, 29: 1, 31: 1}
+70181 alpha 14036 beta 2420 d 70180 fac {2: 2, 5: 1, 11: 2, 29: 1}
+70309 alpha 3348 beta 35154 d 70308 fac {2: 2, 3: 4, 7: 1, 31: 1}
+70313 alpha 35156 beta 70312 d 70312 fac {2: 3, 11: 1, 17: 1, 47: 1}
+70351 alpha 11725 beta 10050 d 70350 fac {2: 1, 3: 1, 5: 2, 7: 1, 67: 1}
+70381 alpha 3060 beta 35190 d 70380 fac {2: 2, 3: 2, 5: 1, 17: 1, 23: 1}
+70501 alpha 70500 beta 17625 d 70500 fac {2: 2, 3: 1, 5: 3, 47: 1}
+70529 alpha 17632 beta 70528 d 70528 fac {2: 7, 19: 1, 29: 1}
+70619 alpha 70618 beta 35309 d 70618 fac {2: 1, 17: 1, 31: 1, 67: 1}
+70687 alpha 35343 beta 7854 d 70686 fac {2: 1, 3: 3, 7: 1, 11: 1, 17: 1}
+70717 alpha 70716 beta 35358 d 70716 fac {2: 2, 3: 1, 71: 1, 83: 1}
+70841 alpha 8855 beta 70840 d 70840 fac {2: 3, 5: 1, 7: 1, 11: 1, 23: 1}
+70877 alpha 70876 beta 70876 d 70876 fac {2: 2, 13: 1, 29: 1, 47: 1}
+70951 alpha 35475 beta 23650 d 70950 fac {2: 1, 3: 1, 5: 2, 11: 1, 43: 1}
+70957 alpha 70956 beta 243 d 70956 fac {2: 2, 3: 5, 73: 1}
+70981 alpha 23660 beta 17745 d 70980 fac {2: 2, 3: 1, 5: 1, 7: 1, 13: 2}
+71249 alpha 8906 beta 71248 d 71248 fac {2: 4, 61: 1, 73: 1}
+71341 alpha 4756 beta 35670 d 71340 fac {2: 2, 3: 1, 5: 1, 29: 1, 41: 1}
+71347 alpha 71346 beta 23782 d 71346 fac {2: 1, 3: 1, 11: 1, 23: 1, 47: 1}
+71479 alpha 35739 beta 23826 d 71478 fac {2: 1, 3: 2, 11: 1, 19: 2}
+71551 alpha 1325 beta 14310 d 71550 fac {2: 1, 3: 3, 5: 2, 53: 1}
+71633 alpha 35816 beta 71632 d 71632 fac {2: 4, 11: 2, 37: 1}
+71707 alpha 71706 beta 1258 d 71706 fac {2: 1, 3: 1, 17: 1, 19: 1, 37: 1}
+71821 alpha 71820 beta 3591 d 71820 fac {2: 2, 3: 3, 5: 1, 7: 1, 19: 1}
+71983 alpha 35991 beta 71982 d 71982 fac {2: 1, 3: 3, 31: 1, 43: 1}
+72161 alpha 36080 beta 6560 d 72160 fac {2: 5, 5: 1, 11: 1, 41: 1}
+72211 alpha 72210 beta 72210 d 72210 fac {2: 1, 3: 1, 5: 1, 29: 1, 83: 1}
+72227 alpha 72226 beta 36113 d 72226 fac {2: 1, 7: 2, 11: 1, 67: 1}
+72271 alpha 3285 beta 72270 d 72270 fac {2: 1, 3: 2, 5: 1, 11: 1, 73: 1}
+72353 alpha 36176 beta 72352 d 72352 fac {2: 5, 7: 1, 17: 1, 19: 1}
+72421 alpha 24140 beta 18105 d 72420 fac {2: 2, 3: 1, 5: 1, 17: 1, 71: 1}
+72469 alpha 2196 beta 36234 d 72468 fac {2: 2, 3: 3, 11: 1, 61: 1}
+72689 alpha 1298 beta 72688 d 72688 fac {2: 4, 7: 1, 11: 1, 59: 1}
+72733 alpha 72732 beta 18183 d 72732 fac {2: 2, 3: 1, 11: 1, 19: 1, 29: 1}
+72901 alpha 72900 beta 12150 d 72900 fac {2: 2, 3: 6, 5: 2}
+72997 alpha 72996 beta 36498 d 72996 fac {2: 2, 3: 1, 7: 1, 11: 1, 79: 1}
+73039 alpha 36519 beta 73038 d 73038 fac {2: 1, 3: 1, 7: 1, 37: 1, 47: 1}
+73063 alpha 4059 beta 73062 d 73062 fac {2: 1, 3: 4, 11: 1, 41: 1}
+73459 alpha 73458 beta 73458 d 73458 fac {2: 1, 3: 2, 7: 1, 11: 1, 53: 1}
+73471 alpha 155 beta 73470 d 73470 fac {2: 1, 3: 1, 5: 1, 31: 1, 79: 1}
+73877 alpha 73876 beta 73876 d 73876 fac {2: 2, 11: 1, 23: 1, 73: 1}
+73883 alpha 73882 beta 2173 d 73882 fac {2: 1, 17: 1, 41: 1, 53: 1}
+73951 alpha 36975 beta 73950 d 73950 fac {2: 1, 3: 1, 5: 2, 17: 1, 29: 1}
+74047 alpha 37023 beta 74046 d 74046 fac {2: 1, 3: 1, 7: 1, 41: 1, 43: 1}
+74101 alpha 74100 beta 18525 d 74100 fac {2: 2, 3: 1, 5: 2, 13: 1, 19: 1}
+74177 alpha 37088 beta 74176 d 74176 fac {2: 6, 19: 1, 61: 1}
+74201 alpha 18550 beta 14840 d 74200 fac {2: 3, 5: 2, 7: 1, 53: 1}
+74383 alpha 37191 beta 24794 d 74382 fac {2: 1, 3: 1, 7: 2, 11: 1, 23: 1}
+74551 alpha 37275 beta 24850 d 74550 fac {2: 1, 3: 1, 5: 2, 7: 1, 71: 1}
+74731 alpha 74730 beta 14946 d 74730 fac {2: 1, 3: 1, 5: 1, 47: 1, 53: 1}
+74821 alpha 24940 beta 87 d 74820 fac {2: 2, 3: 1, 5: 1, 29: 1, 43: 1}
+75013 alpha 75012 beta 18753 d 75012 fac {2: 2, 3: 1, 7: 1, 19: 1, 47: 1}
+75037 alpha 75036 beta 6253 d 75036 fac {2: 2, 3: 1, 13: 2, 37: 1}
+75041 alpha 536 beta 75040 d 75040 fac {2: 5, 5: 1, 7: 1, 67: 1}
+75209 alpha 18802 beta 75208 d 75208 fac {2: 3, 7: 1, 17: 1, 79: 1}
+75277 alpha 75276 beta 12546 d 75276 fac {2: 2, 3: 3, 17: 1, 41: 1}
+75367 alpha 37683 beta 75366 d 75366 fac {2: 1, 3: 2, 53: 1, 79: 1}
+75401 alpha 37700 beta 75400 d 75400 fac {2: 3, 5: 2, 13: 1, 29: 1}
+75403 alpha 25134 beta 75402 d 75402 fac {2: 1, 3: 2, 59: 1, 71: 1}
+75521 alpha 7552 beta 75520 d 75520 fac {2: 8, 5: 1, 59: 1}
+75583 alpha 37791 beta 25194 d 75582 fac {2: 1, 3: 2, 13: 1, 17: 1, 19: 1}
+75629 alpha 75628 beta 10804 d 75628 fac {2: 2, 7: 1, 37: 1, 73: 1}
+75641 alpha 37820 beta 75640 d 75640 fac {2: 3, 5: 1, 31: 1, 61: 1}
+75853 alpha 10836 beta 12642 d 75852 fac {2: 2, 3: 2, 7: 2, 43: 1}
+75979 alpha 75978 beta 8442 d 75978 fac {2: 1, 3: 4, 7: 1, 67: 1}
+76001 alpha 2000 beta 76000 d 76000 fac {2: 5, 5: 3, 19: 1}
+76039 alpha 12673 beta 2622 d 76038 fac {2: 1, 3: 1, 19: 1, 23: 1, 29: 1}
+76147 alpha 76146 beta 25382 d 76146 fac {2: 1, 3: 1, 7: 3, 37: 1}
+76213 alpha 2628 beta 2117 d 76212 fac {2: 2, 3: 2, 29: 1, 73: 1}
+76231 alpha 38115 beta 15246 d 76230 fac {2: 1, 3: 2, 5: 1, 7: 1, 11: 2}
+76261 alpha 76260 beta 3813 d 76260 fac {2: 2, 3: 1, 5: 1, 31: 1, 41: 1}
+76649 alpha 19162 beta 6968 d 76648 fac {2: 3, 11: 1, 13: 1, 67: 1}
+76651 alpha 10950 beta 76650 d 76650 fac {2: 1, 3: 1, 5: 2, 7: 1, 73: 1}
+76819 alpha 25606 beta 354 d 76818 fac {2: 1, 3: 1, 7: 1, 31: 1, 59: 1}
+76913 alpha 19228 beta 76912 d 76912 fac {2: 4, 11: 1, 19: 1, 23: 1}
+76961 alpha 38480 beta 76960 d 76960 fac {2: 5, 5: 1, 13: 1, 37: 1}
+77081 alpha 38540 beta 77080 d 77080 fac {2: 3, 5: 1, 41: 1, 47: 1}
+77141 alpha 15428 beta 77140 d 77140 fac {2: 2, 5: 1, 7: 1, 19: 1, 29: 1}
+77191 alpha 38595 beta 25730 d 77190 fac {2: 1, 3: 1, 5: 1, 31: 1, 83: 1}
+77249 alpha 19312 beta 77248 d 77248 fac {2: 6, 17: 1, 71: 1}
+77419 alpha 77418 beta 25806 d 77418 fac {2: 1, 3: 2, 11: 1, 17: 1, 23: 1}
+77491 alpha 11070 beta 77490 d 77490 fac {2: 1, 3: 3, 5: 1, 7: 1, 41: 1}
+77551 alpha 38775 beta 25850 d 77550 fac {2: 1, 3: 1, 5: 2, 11: 1, 47: 1}
+77573 alpha 77572 beta 7052 d 77572 fac {2: 2, 11: 1, 41: 1, 43: 1}
+78017 alpha 39008 beta 78016 d 78016 fac {2: 6, 23: 1, 53: 1}
+78031 alpha 39015 beta 918 d 78030 fac {2: 1, 3: 3, 5: 1, 17: 2}
+78079 alpha 39039 beta 26026 d 78078 fac {2: 1, 3: 1, 7: 1, 11: 1, 13: 2}
+78101 alpha 78100 beta 78100 d 78100 fac {2: 2, 5: 2, 11: 1, 71: 1}
+78229 alpha 78228 beta 39114 d 78228 fac {2: 2, 3: 2, 41: 1, 53: 1}
+78301 alpha 8700 beta 675 d 78300 fac {2: 2, 3: 3, 5: 2, 29: 1}
+78541 alpha 78540 beta 7854 d 78540 fac {2: 2, 3: 1, 5: 1, 7: 1, 11: 1, 17: 1}
+78569 alpha 9821 beta 78568 d 78568 fac {2: 3, 7: 1, 23: 1, 61: 1}
+78707 alpha 78706 beta 39353 d 78706 fac {2: 1, 23: 1, 29: 1, 59: 1}
+78737 alpha 4921 beta 78736 d 78736 fac {2: 4, 7: 1, 19: 1, 37: 1}
+78989 alpha 78988 beta 78988 d 78988 fac {2: 2, 7: 2, 13: 1, 31: 1}
+79301 alpha 79300 beta 79300 d 79300 fac {2: 2, 5: 2, 13: 1, 61: 1}
+79379 alpha 79378 beta 923 d 79378 fac {2: 1, 13: 1, 43: 1, 71: 1}
+79423 alpha 5673 beta 79422 d 79422 fac {2: 1, 3: 1, 7: 1, 31: 1, 61: 1}
+79769 alpha 9971 beta 79768 d 79768 fac {2: 3, 13: 2, 59: 1}
+79867 alpha 79866 beta 26622 d 79866 fac {2: 1, 3: 4, 17: 1, 29: 1}
+79901 alpha 79900 beta 79900 d 79900 fac {2: 2, 5: 2, 17: 1, 47: 1}
+80107 alpha 80106 beta 6162 d 80106 fac {2: 1, 3: 1, 13: 2, 79: 1}
+80263 alpha 5733 beta 80262 d 80262 fac {2: 1, 3: 2, 7: 3, 13: 1}
+80513 alpha 592 beta 80512 d 80512 fac {2: 7, 17: 1, 37: 1}
+80669 alpha 80668 beta 80668 d 80668 fac {2: 2, 7: 1, 43: 1, 67: 1}
+80677 alpha 80676 beta 1494 d 80676 fac {2: 2, 3: 5, 83: 1}
+80897 alpha 40448 beta 80896 d 80896 fac {2: 10, 79: 1}
+80911 alpha 40455 beta 80910 d 80910 fac {2: 1, 3: 2, 5: 1, 29: 1, 31: 1}
+81017 alpha 40508 beta 81016 d 81016 fac {2: 3, 13: 1, 19: 1, 41: 1}
+81031 alpha 40515 beta 27010 d 81030 fac {2: 1, 3: 1, 5: 1, 37: 1, 73: 1}
+81131 alpha 81130 beta 40565 d 81130 fac {2: 1, 5: 1, 7: 1, 19: 1, 61: 1}
+81181 alpha 16236 beta 40590 d 81180 fac {2: 2, 3: 2, 5: 1, 11: 1, 41: 1}
+81283 alpha 81282 beta 81282 d 81282 fac {2: 1, 3: 1, 19: 1, 23: 1, 31: 1}
+81401 alpha 40700 beta 81400 d 81400 fac {2: 3, 5: 2, 11: 1, 37: 1}
+81509 alpha 81508 beta 81508 d 81508 fac {2: 2, 7: 1, 41: 1, 71: 1}
+81701 alpha 81700 beta 81700 d 81700 fac {2: 2, 5: 2, 19: 1, 43: 1}
+81761 alpha 40880 beta 16352 d 81760 fac {2: 5, 5: 1, 7: 1, 73: 1}
+81901 alpha 81900 beta 525 d 81900 fac {2: 2, 3: 2, 5: 2, 7: 1, 13: 1}
+81919 alpha 40959 beta 81918 d 81918 fac {2: 1, 3: 3, 37: 1, 41: 1}
+81929 alpha 2156 beta 81928 d 81928 fac {2: 3, 7: 2, 11: 1, 19: 1}
+81973 alpha 81972 beta 20493 d 81972 fac {2: 2, 3: 4, 11: 1, 23: 1}
+82171 alpha 82170 beta 82170 d 82170 fac {2: 1, 3: 2, 5: 1, 11: 1, 83: 1}
+82351 alpha 4575 beta 82350 d 82350 fac {2: 1, 3: 3, 5: 2, 61: 1}
+82361 alpha 41180 beta 82360 d 82360 fac {2: 3, 5: 1, 29: 1, 71: 1}
+82601 alpha 5900 beta 82600 d 82600 fac {2: 3, 5: 2, 7: 1, 59: 1}
+82651 alpha 82650 beta 16530 d 82650 fac {2: 1, 3: 1, 5: 2, 19: 1, 29: 1}
+82721 alpha 517 beta 7520 d 82720 fac {2: 5, 5: 1, 11: 1, 47: 1}
+82787 alpha 82786 beta 41393 d 82786 fac {2: 1, 11: 1, 53: 1, 71: 1}
+82811 alpha 82810 beta 41405 d 82810 fac {2: 1, 5: 1, 7: 2, 13: 2}
+82837 alpha 82836 beta 2301 d 82836 fac {2: 2, 3: 3, 13: 1, 59: 1}
+83077 alpha 1932 beta 2967 d 83076 fac {2: 2, 3: 1, 7: 1, 23: 1, 43: 1}
+83267 alpha 83266 beta 41633 d 83266 fac {2: 1, 17: 1, 31: 1, 79: 1}
+83701 alpha 27900 beta 41850 d 83700 fac {2: 2, 3: 3, 5: 2, 31: 1}
+83777 alpha 1309 beta 83776 d 83776 fac {2: 6, 7: 1, 11: 1, 17: 1}
+83791 alpha 399 beta 83790 d 83790 fac {2: 1, 3: 2, 5: 1, 7: 2, 19: 1}
+83969 alpha 20992 beta 83968 d 83968 fac {2: 11, 41: 1}
+84059 alpha 84058 beta 42029 d 84058 fac {2: 1, 13: 1, 53: 1, 61: 1}
+84163 alpha 84162 beta 28054 d 84162 fac {2: 1, 3: 1, 13: 2, 83: 1}
+84181 alpha 84180 beta 7015 d 84180 fac {2: 2, 3: 1, 5: 1, 23: 1, 61: 1}
+84319 alpha 42159 beta 28106 d 84318 fac {2: 1, 3: 1, 13: 1, 23: 1, 47: 1}
+84349 alpha 84348 beta 4686 d 84348 fac {2: 2, 3: 3, 11: 1, 71: 1}
+84389 alpha 84388 beta 84388 d 84388 fac {2: 2, 17: 2, 73: 1}
+84421 alpha 84420 beta 42210 d 84420 fac {2: 2, 3: 2, 5: 1, 7: 1, 67: 1}
+84449 alpha 21112 beta 84448 d 84448 fac {2: 5, 7: 1, 13: 1, 29: 1}
+84589 alpha 84588 beta 21147 d 84588 fac {2: 2, 3: 1, 7: 1, 19: 1, 53: 1}
+84631 alpha 42315 beta 4030 d 84630 fac {2: 1, 3: 1, 5: 1, 7: 1, 13: 1, 31: 1}
+84701 alpha 84700 beta 84700 d 84700 fac {2: 2, 5: 2, 7: 1, 11: 2}
+84827 alpha 84826 beta 6059 d 84826 fac {2: 1, 7: 1, 73: 1, 83: 1}
+84871 alpha 42435 beta 84870 d 84870 fac {2: 1, 3: 2, 5: 1, 23: 1, 41: 1}
+84967 alpha 42483 beta 84966 d 84966 fac {2: 1, 3: 1, 7: 2, 17: 2}
+85121 alpha 21280 beta 4480 d 85120 fac {2: 7, 5: 1, 7: 1, 19: 1}
+85159 alpha 42579 beta 85158 d 85158 fac {2: 1, 3: 3, 19: 1, 83: 1}
+85313 alpha 42656 beta 85312 d 85312 fac {2: 6, 31: 1, 43: 1}
+85331 alpha 85330 beta 6095 d 85330 fac {2: 1, 5: 1, 7: 1, 23: 1, 53: 1}
+85411 alpha 85410 beta 85410 d 85410 fac {2: 1, 3: 2, 5: 1, 13: 1, 73: 1}
+85627 alpha 85626 beta 85626 d 85626 fac {2: 1, 3: 2, 67: 1, 71: 1}
+85669 alpha 85668 beta 42834 d 85668 fac {2: 2, 3: 1, 11: 2, 59: 1}
+85691 alpha 85690 beta 42845 d 85690 fac {2: 1, 5: 1, 11: 1, 19: 1, 41: 1}
+85889 alpha 42944 beta 85888 d 85888 fac {2: 7, 11: 1, 61: 1}
+85933 alpha 12276 beta 21483 d 85932 fac {2: 2, 3: 2, 7: 1, 11: 1, 31: 1}
+86131 alpha 86130 beta 86130 d 86130 fac {2: 1, 3: 3, 5: 1, 11: 1, 29: 1}
+86269 alpha 2212 beta 43134 d 86268 fac {2: 2, 3: 1, 7: 1, 13: 1, 79: 1}
+86293 alpha 86292 beta 43146 d 86292 fac {2: 2, 3: 3, 17: 1, 47: 1}
+86297 alpha 10787 beta 86296 d 86296 fac {2: 3, 7: 1, 23: 1, 67: 1}
+86743 alpha 43371 beta 86742 d 86742 fac {2: 1, 3: 2, 61: 1, 79: 1}
+87041 alpha 43520 beta 87040 d 87040 fac {2: 10, 5: 1, 17: 1}
+87151 alpha 14525 beta 87150 d 87150 fac {2: 1, 3: 1, 5: 2, 7: 1, 83: 1}
+87421 alpha 620 beta 4371 d 87420 fac {2: 2, 3: 1, 5: 1, 31: 1, 47: 1}
+87473 alpha 6248 beta 7952 d 87472 fac {2: 4, 7: 1, 11: 1, 71: 1}
+87517 alpha 87516 beta 4862 d 87516 fac {2: 2, 3: 2, 11: 1, 13: 1, 17: 1}
+87557 alpha 12508 beta 87556 d 87556 fac {2: 2, 7: 1, 53: 1, 59: 1}
+87751 alpha 43875 beta 87750 d 87750 fac {2: 1, 3: 3, 5: 3, 13: 1}
+88001 alpha 44000 beta 8000 d 88000 fac {2: 6, 5: 3, 11: 1}
+88237 alpha 88236 beta 14706 d 88236 fac {2: 2, 3: 3, 19: 1, 43: 1}
+88397 alpha 88396 beta 88396 d 88396 fac {2: 2, 7: 2, 11: 1, 41: 1}
+88643 alpha 88642 beta 44321 d 88642 fac {2: 1, 23: 1, 41: 1, 47: 1}
+88661 alpha 88660 beta 6820 d 88660 fac {2: 2, 5: 1, 11: 1, 13: 1, 31: 1}
+88741 alpha 88740 beta 22185 d 88740 fac {2: 2, 3: 2, 5: 1, 17: 1, 29: 1}
+88807 alpha 44403 beta 29602 d 88806 fac {2: 1, 3: 1, 19: 2, 41: 1}
+88817 alpha 44408 beta 88816 d 88816 fac {2: 4, 7: 1, 13: 1, 61: 1}
+88843 alpha 88842 beta 88842 d 88842 fac {2: 1, 3: 1, 13: 1, 17: 1, 67: 1}
+89057 alpha 11132 beta 89056 d 89056 fac {2: 5, 11: 2, 23: 1}
+89101 alpha 89100 beta 22275 d 89100 fac {2: 2, 3: 4, 5: 2, 11: 1}
+89563 alpha 89562 beta 89562 d 89562 fac {2: 1, 3: 1, 11: 1, 23: 1, 59: 1}
+89671 alpha 8967 beta 4270 d 89670 fac {2: 1, 3: 1, 5: 1, 7: 2, 61: 1}
+89681 alpha 2360 beta 89680 d 89680 fac {2: 4, 5: 1, 19: 1, 59: 1}
+89909 alpha 89908 beta 89908 d 89908 fac {2: 2, 7: 1, 13: 2, 19: 1}
+89959 alpha 44979 beta 89958 d 89958 fac {2: 1, 3: 1, 11: 1, 29: 1, 47: 1}
+90271 alpha 45135 beta 90270 d 90270 fac {2: 1, 3: 2, 5: 1, 17: 1, 59: 1}
+90281 alpha 11285 beta 90280 d 90280 fac {2: 3, 5: 1, 37: 1, 61: 1}
+90397 alpha 90396 beta 22599 d 90396 fac {2: 2, 3: 6, 31: 1}
+90403 alpha 30134 beta 90402 d 90402 fac {2: 1, 3: 1, 13: 1, 19: 1, 61: 1}
+90631 alpha 45315 beta 90630 d 90630 fac {2: 1, 3: 2, 5: 1, 19: 1, 53: 1}
+91121 alpha 5695 beta 18224 d 91120 fac {2: 4, 5: 1, 17: 1, 67: 1}
+91141 alpha 30380 beta 45570 d 91140 fac {2: 2, 3: 1, 5: 1, 7: 2, 31: 1}
+91591 alpha 45795 beta 91590 d 91590 fac {2: 1, 3: 1, 5: 1, 43: 1, 71: 1}
+91733 alpha 91732 beta 91732 d 91732 fac {2: 2, 17: 1, 19: 1, 71: 1}
+91771 alpha 91770 beta 2622 d 91770 fac {2: 1, 3: 1, 5: 1, 7: 1, 19: 1, 23: 1}
+91841 alpha 22960 beta 91840 d 91840 fac {2: 6, 5: 1, 7: 1, 41: 1}
+91909 alpha 91908 beta 7659 d 91908 fac {2: 2, 3: 3, 23: 1, 37: 1}
+92009 alpha 23002 beta 92008 d 92008 fac {2: 3, 7: 1, 31: 1, 53: 1}
+92107 alpha 92106 beta 92106 d 92106 fac {2: 1, 3: 2, 7: 1, 17: 1, 43: 1}
+92221 alpha 30740 beta 9222 d 92220 fac {2: 2, 3: 1, 5: 1, 29: 1, 53: 1}
+92251 alpha 92250 beta 18450 d 92250 fac {2: 1, 3: 2, 5: 3, 41: 1}
+92431 alpha 9243 beta 30810 d 92430 fac {2: 1, 3: 2, 5: 1, 13: 1, 79: 1}
+92461 alpha 92460 beta 23115 d 92460 fac {2: 2, 3: 1, 5: 1, 23: 1, 67: 1}
+92753 alpha 5797 beta 92752 d 92752 fac {2: 4, 11: 1, 17: 1, 31: 1}
+92801 alpha 46400 beta 92800 d 92800 fac {2: 7, 5: 2, 29: 1}
+92821 alpha 13260 beta 1547 d 92820 fac {2: 2, 3: 1, 5: 1, 7: 1, 13: 1, 17: 1}
+92863 alpha 46431 beta 4422 d 92862 fac {2: 1, 3: 2, 7: 1, 11: 1, 67: 1}
+93059 alpha 93058 beta 46529 d 93058 fac {2: 1, 7: 1, 17: 2, 23: 1}
+93139 alpha 93138 beta 93138 d 93138 fac {2: 1, 3: 1, 19: 2, 43: 1}
+93151 alpha 46575 beta 93150 d 93150 fac {2: 1, 3: 4, 5: 2, 23: 1}
+93281 alpha 11660 beta 93280 d 93280 fac {2: 5, 5: 1, 11: 1, 53: 1}
+93493 alpha 93492 beta 5194 d 93492 fac {2: 2, 3: 2, 7: 2, 53: 1}
+93497 alpha 23374 beta 93496 d 93496 fac {2: 3, 13: 1, 29: 1, 31: 1}
+93637 alpha 31212 beta 46818 d 93636 fac {2: 2, 3: 4, 17: 2}
+93787 alpha 31262 beta 13398 d 93786 fac {2: 1, 3: 1, 7: 2, 11: 1, 29: 1}
+93809 alpha 46904 beta 93808 d 93808 fac {2: 4, 11: 1, 13: 1, 41: 1}
+93811 alpha 93810 beta 93810 d 93810 fac {2: 1, 3: 1, 5: 1, 53: 1, 59: 1}
+93941 alpha 93940 beta 93940 d 93940 fac {2: 2, 5: 1, 7: 1, 11: 1, 61: 1}
+94117 alpha 94116 beta 23529 d 94116 fac {2: 2, 3: 1, 11: 1, 23: 1, 31: 1}
+94351 alpha 47175 beta 94350 d 94350 fac {2: 1, 3: 1, 5: 2, 17: 1, 37: 1}
+94573 alpha 94572 beta 666 d 94572 fac {2: 2, 3: 2, 37: 1, 71: 1}
+94621 alpha 94620 beta 3154 d 94620 fac {2: 2, 3: 1, 5: 1, 19: 1, 83: 1}
+94771 alpha 31590 beta 18954 d 94770 fac {2: 1, 3: 6, 5: 1, 13: 1}
+94793 alpha 23698 beta 94792 d 94792 fac {2: 3, 17: 2, 41: 1}
+95083 alpha 95082 beta 95082 d 95082 fac {2: 1, 3: 1, 13: 1, 23: 1, 53: 1}
+95203 alpha 95202 beta 95202 d 95202 fac {2: 1, 3: 3, 41: 1, 43: 1}
+95239 alpha 47619 beta 31746 d 95238 fac {2: 1, 3: 2, 11: 1, 13: 1, 37: 1}
+95317 alpha 31772 beta 47658 d 95316 fac {2: 2, 3: 1, 13: 2, 47: 1}
+95419 alpha 1178 beta 95418 d 95418 fac {2: 1, 3: 4, 19: 1, 31: 1}
+95461 alpha 95460 beta 15910 d 95460 fac {2: 2, 3: 1, 5: 1, 37: 1, 43: 1}
+95527 alpha 15921 beta 95526 d 95526 fac {2: 1, 3: 3, 29: 1, 61: 1}
+95581 alpha 95580 beta 23895 d 95580 fac {2: 2, 3: 4, 5: 1, 59: 1}
+95701 alpha 95700 beta 47850 d 95700 fac {2: 2, 3: 1, 5: 2, 11: 1, 29: 1}
+96053 alpha 96052 beta 96052 d 96052 fac {2: 2, 11: 1, 37: 1, 59: 1}
+96223 alpha 48111 beta 32074 d 96222 fac {2: 1, 3: 1, 7: 1, 29: 1, 79: 1}
+96281 alpha 48140 beta 96280 d 96280 fac {2: 3, 5: 1, 29: 1, 83: 1}
+96331 alpha 5070 beta 19266 d 96330 fac {2: 1, 3: 1, 5: 1, 13: 2, 19: 1}
+96461 alpha 96460 beta 96460 d 96460 fac {2: 2, 5: 1, 7: 1, 13: 1, 53: 1}
+96493 alpha 8772 beta 48246 d 96492 fac {2: 2, 3: 1, 11: 1, 17: 1, 43: 1}
+96643 alpha 96642 beta 96642 d 96642 fac {2: 1, 3: 2, 7: 1, 13: 1, 59: 1}
+96749 alpha 96748 beta 5092 d 96748 fac {2: 2, 19: 2, 67: 1}
+96779 alpha 96778 beta 583 d 96778 fac {2: 1, 11: 1, 53: 1, 83: 1}
+96799 alpha 48399 beta 32266 d 96798 fac {2: 1, 3: 1, 13: 1, 17: 1, 73: 1}
+97021 alpha 97020 beta 4851 d 97020 fac {2: 2, 3: 2, 5: 1, 7: 2, 11: 1}
+97241 alpha 48620 beta 97240 d 97240 fac {2: 3, 5: 1, 11: 1, 13: 1, 17: 1}
+97553 alpha 12194 beta 97552 d 97552 fac {2: 4, 7: 1, 13: 1, 67: 1}
+97651 alpha 97650 beta 32550 d 97650 fac {2: 1, 3: 2, 5: 2, 7: 1, 31: 1}
+97687 alpha 729 beta 10854 d 97686 fac {2: 1, 3: 6, 67: 1}
+97813 alpha 97812 beta 8151 d 97812 fac {2: 2, 3: 2, 11: 1, 13: 1, 19: 1}
+97961 alpha 4898 beta 97960 d 97960 fac {2: 3, 5: 1, 31: 1, 79: 1}
+98369 alpha 49184 beta 98368 d 98368 fac {2: 6, 29: 1, 53: 1}
+98407 alpha 7029 beta 32802 d 98406 fac {2: 1, 3: 2, 7: 1, 11: 1, 71: 1}
+98533 alpha 98532 beta 24633 d 98532 fac {2: 2, 3: 2, 7: 1, 17: 1, 23: 1}
+98561 alpha 9856 beta 98560 d 98560 fac {2: 8, 5: 1, 7: 1, 11: 1}
+98717 alpha 98716 beta 98716 d 98716 fac {2: 2, 23: 1, 29: 1, 37: 1}
+98729 alpha 12341 beta 98728 d 98728 fac {2: 3, 7: 1, 41: 1, 43: 1}
+98801 alpha 49400 beta 98800 d 98800 fac {2: 4, 5: 2, 13: 1, 19: 1}
+98893 alpha 98892 beta 24723 d 98892 fac {2: 2, 3: 2, 41: 1, 67: 1}
+99139 alpha 99138 beta 99138 d 99138 fac {2: 1, 3: 1, 13: 1, 31: 1, 41: 1}
+99401 alpha 49700 beta 99400 d 99400 fac {2: 3, 5: 2, 7: 1, 71: 1}
+99713 alpha 49856 beta 99712 d 99712 fac {2: 7, 19: 1, 41: 1}
+99761 alpha 12470 beta 99760 d 99760 fac {2: 4, 5: 1, 29: 1, 43: 1}
+99829 alpha 99828 beta 8319 d 99828 fac {2: 2, 3: 2, 47: 1, 59: 1}
+99877 alpha 99876 beta 1218 d 99876 fac {2: 2, 3: 1, 7: 1, 29: 1, 41: 1}
+99901 alpha 99900 beta 24975 d 99900 fac {2: 2, 3: 3, 5: 2, 37: 1}
+core union bound: 1.974936279
+exact: 1826045431918028741574939229298984242915673011/924609796979111166439493513563217706996480000
