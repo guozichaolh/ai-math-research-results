@@ -8,9 +8,11 @@ For every result file E:/oma/jobs/cubes/o11_*_w*.txt:
 Results are appended to E:/oma/jobs/crosscheck.txt (resumable: already checked cubes are skipped).
 Each cube is solved in a SUBPROCESS with a hard timeout (in-process limits do not work on this machine).
 
-Usage: python crosscheck.py <mode status|all> <sample_solved> <sample_skipped> <timeout_secs> <solver>
+Usage: python crosscheck.py <mode status|all> <solved_per_type> <skipped_per_type> <timeout_secs> <solver>
        python crosscheck.py status                      just the completeness table
-       python crosscheck.py all 40 12 900 glucose42     completeness table + re-solve samples
+       python crosscheck.py all 40 12 900 glucose42     completeness table + re-solve samples (PER TYPE)
+Environment: CC_ONLY=<regex>  re-solve only the types whose tag matches (so several copies can run in parallel)
+             CC_OUT=<file>    result file (default E:/oma/jobs/crosscheck.txt; resumable per file)
 """
 import sys, os, glob, itertools, random, subprocess, time
 
@@ -157,9 +159,13 @@ def solve_subprocess(n, k, part, cells, cv, name, timeout):
 
 def main():
     tags = sorted(set(parse_tag(fn)[4] for fn in glob.glob("%s/o11_*_w*.txt" % D)))
+    out_file = os.environ.get("CC_OUT", OUT)
+    if os.environ.get("CC_ONLY"):
+        import re
+        tags = [t for t in tags if re.search(os.environ["CC_ONLY"], t)]
     done_lines = set()
-    if os.path.exists(OUT):
-        done_lines = set(l.split("\t")[0] for l in open(OUT) if "\t" in l)
+    if os.path.exists(out_file):
+        done_lines = set(l.split("\t")[0] for l in open(out_file) if "\t" in l)
     rnd = random.Random(20261205)
     print("CROSSCHECK %s: %d tags, solver %s, sample %d solved + %d skipped, timeout %ds" % (
         mode, len(tags), solver, n_solved, n_skipped, timo), flush=True)
@@ -178,12 +184,13 @@ def main():
             tag, len(cubes), sum(1 for s in solved.values() if s == "UNSAT"), len(skipped), len(pend),
             len(bad_skip), len(sat), "COMPLETE" if ok else "INCOMPLETE"), flush=True)
         if mode == "all":
-            pool_solved += [(tag, cv) for cv, st in solved.items() if st == "UNSAT"]
-            pool_skipped += [(tag, cv) for cv in skipped]
+            per = [cv for cv, st in solved.items() if st == "UNSAT"]
+            pool_solved += [(tag, cv) for cv in rnd.sample(per, min(n_solved, len(per)))]
+            pool_skipped += [(tag, cv) for cv in rnd.sample(list(skipped), min(n_skipped, len(skipped)))]
     print("SUMMARY: %d types listed; %s" % (len(tags), "ALL LISTED TYPES COMPLETE" if summary_ok else "SOME TYPES INCOMPLETE"), flush=True)
     if mode == "all":
-        sample = [("solved", t, cv) for t, cv in rnd.sample(pool_solved, min(n_solved, len(pool_solved)))] + \
-                 [("skipped", t, cv) for t, cv in rnd.sample(pool_skipped, min(n_skipped, len(pool_skipped)))]
+        sample = [("solved", t, cv) for t, cv in pool_solved] + [("skipped", t, cv) for t, cv in pool_skipped]
+        rnd.shuffle(sample)
         good = 0; total = 0
         for kind, tag, cv in sample:
             key = "%s|%s|%s" % (kind, tag, ",".join(map(str, cv)))
@@ -192,7 +199,7 @@ def main():
             n, k, part, cells, _ = parse_tag("%s/%s_w0.txt" % (D, tag))
             st, secs = solve_subprocess(n, k, part, cells, cv, solver, timo)
             total += 1; good += (st == "UNSAT")
-            with open(OUT, "a") as f:
+            with open(out_file, "a") as f:
                 f.write("%s\t%s\t%.1f\t%s\n" % (key, st, secs, time.strftime("%H:%M:%S"))); f.flush(); os.fsync(f.fileno())
             print("  %-7s %-28s %-14s %s in %.0fs" % (kind, tag, ",".join(map(str, cv)), st, secs), flush=True)
         print("CROSSCHECK DONE: %d cubes re-solved with %s, %d UNSAT, %d other" % (total, solver, good, total - good), flush=True)
